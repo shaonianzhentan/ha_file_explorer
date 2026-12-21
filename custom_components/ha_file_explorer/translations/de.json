@@ -1,0 +1,94 @@
+{
+  "title": "Dateimanager",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Nur für Administratoren sichtbar"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Nur eine Instanz erlaubt."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Administratorberechtigung erforderlich"
+    },
+    "path_outside_config": {
+      "message": "Der Pfad liegt außerhalb des Home-Assistant-Konfigurationsverzeichnisses"
+    },
+    "file_not_found": {
+      "message": "Datei nicht gefunden"
+    },
+    "dir_not_found": {
+      "message": "Verzeichnis nicht gefunden"
+    },
+    "format_not_supported": {
+      "message": "Dieses Dateiformat kann nicht online in der Vorschau angezeigt werden"
+    },
+    "video_too_large": {
+      "message": "Das Video ist größer als 100 MB, bitte zum Abspielen herunterladen"
+    },
+    "image_too_large": {
+      "message": "Das Bild ist größer als 32 MB, bitte zum Ansehen herunterladen"
+    },
+    "invalid_domain": {
+      "message": "Ungültige Integrationsdomain"
+    },
+    "no_local_brand": {
+      "message": "Kein lokales Markenbild gefunden"
+    },
+    "unknown_action": {
+      "message": "Unbekannte Aktion"
+    },
+    "read_failed": {
+      "message": "Lesen fehlgeschlagen: {err}"
+    },
+    "invalid_params": {
+      "message": "Ungültige Parameter"
+    },
+    "name_exists": {
+      "message": "Ein Element mit demselben Namen existiert bereits"
+    },
+    "create_success": {
+      "message": "Erfolgreich erstellt"
+    },
+    "cannot_overwrite_root": {
+      "message": "Das Konfigurations-Stammverzeichnis kann nicht überschrieben werden"
+    },
+    "operation_success": {
+      "message": "Vorgang erfolgreich"
+    },
+    "operation_failed": {
+      "message": "Vorgang fehlgeschlagen: {err}"
+    },
+    "no_file_received": {
+      "message": "Keine Datei empfangen"
+    },
+    "upload_success": {
+      "message": "Erfolgreich hochgeladen"
+    },
+    "upload_failed": {
+      "message": "Hochladen fehlgeschlagen: {err}"
+    },
+    "save_success": {
+      "message": "Erfolgreich gespeichert"
+    },
+    "save_failed": {
+      "message": "Speichern fehlgeschlagen: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Das Konfigurations-Stammverzeichnis kann nicht gelöscht werden"
+    },
+    "delete_success": {
+      "message": "Erfolgreich gelöscht"
+    },
+    "delete_failed": {
+      "message": "Löschen fehlgeschlagen: {err}"
+    }
+  }
+}
