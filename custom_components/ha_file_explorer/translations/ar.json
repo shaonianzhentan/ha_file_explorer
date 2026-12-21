@@ -1,0 +1,94 @@
+{
+  "title": "مستكشف الملفات",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "ظاهر للمسؤولين فقط"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "يُسمح بنسخة واحدة فقط."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "مطلوب إذن المسؤول"
+    },
+    "path_outside_config": {
+      "message": "المسار خارج مجلد إعدادات Home Assistant"
+    },
+    "file_not_found": {
+      "message": "الملف غير موجود"
+    },
+    "dir_not_found": {
+      "message": "المجلد غير موجود"
+    },
+    "format_not_supported": {
+      "message": "لا يمكن معاينة هذا النوع من الملفات عبر الإنترنت"
+    },
+    "video_too_large": {
+      "message": "حجم الفيديو يتجاوز 100 MB، يرجى تنزيله لتشغيله"
+    },
+    "image_too_large": {
+      "message": "حجم الصورة يتجاوز 32 MB، يرجى تنزيلها لعرضها"
+    },
+    "invalid_domain": {
+      "message": "نطاق التكامل غير صالح"
+    },
+    "no_local_brand": {
+      "message": "لم يتم العثور على صورة علامة تجارية محلية"
+    },
+    "unknown_action": {
+      "message": "إجراء غير معروف"
+    },
+    "read_failed": {
+      "message": "فشلت القراءة: {err}"
+    },
+    "invalid_params": {
+      "message": "معلمات غير صالحة"
+    },
+    "name_exists": {
+      "message": "يوجد عنصر بالاسم نفسه بالفعل"
+    },
+    "create_success": {
+      "message": "تم الإنشاء بنجاح"
+    },
+    "cannot_overwrite_root": {
+      "message": "لا يمكن الكتابة فوق المجلد الجذر للإعدادات"
+    },
+    "operation_success": {
+      "message": "تمت العملية بنجاح"
+    },
+    "operation_failed": {
+      "message": "فشلت العملية: {err}"
+    },
+    "no_file_received": {
+      "message": "لم يتم استلام أي ملف"
+    },
+    "upload_success": {
+      "message": "تم الرفع بنجاح"
+    },
+    "upload_failed": {
+      "message": "فشل الرفع: {err}"
+    },
+    "save_success": {
+      "message": "تم الحفظ بنجاح"
+    },
+    "save_failed": {
+      "message": "فشل الحفظ: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "لا يمكن حذف المجلد الجذر للإعدادات"
+    },
+    "delete_success": {
+      "message": "تم الحذف بنجاح"
+    },
+    "delete_failed": {
+      "message": "فشل الحذف: {err}"
+    }
+  }
+}
