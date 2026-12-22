@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Visible només per a administradors"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Només es permet una instància."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Calen permisos d'administrador"
+    },
+    "path_outside_config": {
+      "message": "La ruta és fora del directori de configuració del Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Fitxer no trobat"
+    },
+    "dir_not_found": {
+      "message": "Carpeta no trobada"
+    },
+    "format_not_supported": {
+      "message": "Aquest format de fitxer no es pot previsualitzar en línia"
+    },
+    "video_too_large": {
+      "message": "El vídeo supera els 100 MB, descarrega'l per reproduir-lo"
+    },
+    "image_too_large": {
+      "message": "La imatge supera els 32 MB, descarrega-la per veure-la"
+    },
+    "invalid_domain": {
+      "message": "Domini d'integració no vàlid"
+    },
+    "no_local_brand": {
+      "message": "No s'ha trobat cap imatge de marca local"
+    },
+    "unknown_action": {
+      "message": "Acció desconeguda"
+    },
+    "read_failed": {
+      "message": "Error en llegir: {err}"
+    },
+    "invalid_params": {
+      "message": "Paràmetres no vàlids"
+    },
+    "name_exists": {
+      "message": "Ja existeix un element amb aquest nom"
+    },
+    "create_success": {
+      "message": "Creat correctament"
+    },
+    "cannot_overwrite_root": {
+      "message": "No es pot sobrescriure el directori arrel de configuració"
+    },
+    "operation_success": {
+      "message": "Operació correcta"
+    },
+    "operation_failed": {
+      "message": "Operació fallida: {err}"
+    },
+    "no_file_received": {
+      "message": "No s'ha rebut cap fitxer"
+    },
+    "upload_success": {
+      "message": "Pujada correcta"
+    },
+    "upload_failed": {
+      "message": "Error en pujar: {err}"
+    },
+    "save_success": {
+      "message": "Desat correctament"
+    },
+    "save_failed": {
+      "message": "Error en desar: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "No es pot eliminar el directori arrel de configuració"
+    },
+    "delete_success": {
+      "message": "Eliminat correctament"
+    },
+    "delete_failed": {
+      "message": "Error en eliminar: {err}"
+    }
+  },
+  "common": {
+    "title": "Explorador de fitxers",
+    "file": "fitxer",
+    "folder": "carpeta",
+    "files": "Fitxers",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Carpeta superior",
+    "refresh": "Actualitza",
+    "grid_view": "Mosaics",
+    "list_view": "Llista",
+    "filter_placeholder": "Filtra per nom",
+    "search_placeholder": "Cerca fitxers",
+    "clear_search": "Esborra la cerca",
+    "show_hide_sidebar": "Mostra/amaga la barra lateral del Home Assistant",
+    "hint_touch": "Obre el menú d'un fitxer per editar-lo, previsualitzar-lo, descarregar-lo, canviar-li el nom o eliminar-lo.",
+    "more_options": "Més opcions",
+    "loading": "Carregant…",
+    "load_failed": "No s'ha pogut carregar la carpeta",
+    "retry": "Torna-ho a provar",
+    "no_results": "Cap element coincident",
+    "view_options": "Opcions de vista",
+    "show_size": "Mostra la mida del fitxer",
+    "show_time": "Mostra la data de modificació",
+    "drop_hint": "Deixa anar per pujar a aquesta carpeta",
+    "confirm_upload": "Confirma la pujada",
+    "queue_title": "Cua de pujada ({count})",
+    "queue_added": "{added} afegit(s), {total} a la cua",
+    "queue_folder_meta": "{files} fitxers · {size}",
+    "queue_total": "{rows} elements · {size}",
+    "queue_upload": "Puja-ho tot",
+    "queue_clear": "Buida",
+    "queue_progress": "Pujant {done}/{total}",
+    "queue_open": "Cua de pujada ({count})",
+    "folder_unreadable": "Aquest navegador no ha desplegat la carpeta arrossegada. Fes servir ⋯ → Puja una carpeta.",
+    "folder_unreadable_some": "S'han ignorat {count} carpeta(es) il·legible(s). Fes servir ⋯ → Puja una carpeta.",
+    "remove": "Elimina",
+    "upload_target": "Destí",
+    "upload": "Puja",
+    "upload_total": "{total} fitxers · {size}",
+    "empty_hint": "No hi ha fitxers en aquesta carpeta. Fes servir els botons de dalt per crear o pujar.",
+    "empty_files": "Cap fitxer",
+    "new_file": "Fitxer nou",
+    "new_folder": "Carpeta nova",
+    "upload_files": "Puja fitxers",
+    "upload_folder": "Puja una carpeta",
+    "download_folder": "Descarrega la carpeta",
+    "rename_folder": "Canvia el nom de la carpeta",
+    "delete_folder": "Elimina la carpeta",
+    "open": "Obre",
+    "save": "Desa",
+    "format": "Formata",
+    "format_done": "Formatejat",
+    "format_no_change": "Ja està formatat correctament",
+    "format_unsupported": "No hi ha formatador per a aquest tipus de fitxer",
+    "lint_ok": "Sintaxi correcta",
+    "lint_py_ok": "Espais correctes",
+    "lint_issues_one": "{count} avís",
+    "lint_issues_other": "{count} avisos",
+    "lint_line": "Línia {line}: {message}",
+    "lint_syntax": "no vàlid: {message}",
+    "lint_tab_indent": "tab emprat per a la indentació (el formatat el substitueix per espais)",
+    "lint_trailing_space": "espais al final de la línia",
+    "lint_quote": "cometes sense tancar",
+    "lint_odd_indent": "la indentació de {indent} no és múltiple de 2",
+    "lint_no_colon_space": "falta un espai després de «{key}:»",
+    "lint_duplicate_key": "clau «{key}» duplicada (primera a la línia {line})",
+    "lint_final_newline": "no hi ha salt de línia al final del fitxer",
+    "lint_mixed_indent": "tabs i espais barrejats a la indentació (el formatat no els canvia)",
+    "cancel": "Cancel·la",
+    "confirm": "Confirma",
+    "close": "Tanca",
+    "rename": "Canvia el nom",
+    "delete": "Elimina",
+    "edit": "Edita",
+    "download": "Descarrega",
+    "preview": "Vista prèvia",
+    "preview_fit": "Ajusta a la finestra",
+    "preview_actual": "Mida real",
+    "preview_open": "Obre en una pestanya nova",
+    "preview_prev": "Imatge anterior",
+    "preview_next": "Imatge següent",
+    "preview_loading": "Carregant la imatge…",
+    "preview_failed": "No s'ha pogut obrir aquest fitxer",
+    "preview_play": "Reprodueix",
+    "current_name": "Nom actual",
+    "info": "Info",
+    "info_title": "Informació de l'element",
+    "info_type": "Tipus",
+    "info_size": "Espai utilitzat",
+    "info_contents": "Contingut",
+    "info_files": "fitxers",
+    "info_folders": "carpetes",
+    "info_created": "Creat",
+    "info_modified": "Modificat",
+    "info_accessed": "Obert",
+    "info_permission": "Permisos",
+    "info_path": "Ubicació",
+    "info_unknown": "Desconegut",
+    "info_loading": "S'estan llegint els detalls…",
+    "read_only": "només lectura",
+    "read_write": "lectura/escriptura",
+    "overwrite_hint": "Nota: els fitxers amb el mateix nom se substituiran.",
+    "unsupported_edit": "Aquest format de fitxer no es pot editar com a text.",
+    "saved": "Desat",
+    "saved_error": "Error en desar",
+    "request_failed": "La sol·licitud ha fallat",
+    "no_files": "Selecciona primer els fitxers",
+    "version": "Versió",
+    "author": "Autor",
+    "link": "Enllaç del projecte",
+    "unsaved": "Tens canvis sense desar. Vols descartar-los?",
+    "new_name": "Nom nou per a {type}",
+    "upload_success": "S'han pujat {success} de {total} fitxers",
+    "download_confirm": "Descarregar «{name}»?",
+    "download_confirm_folder": "Descarregar «{name}»? Primer es comprimirà en zip.",
+    "delete_confirm": "Eliminar «{name}»? Aquesta acció no es pot desfer.",
+    "items": "{count} fitxers"
+  }
+}

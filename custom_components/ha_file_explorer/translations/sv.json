@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Endast synlig för administratörer"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Endast en instans tillåten."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Administratörbehörigheter krävs"
+    },
+    "path_outside_config": {
+      "message": "Sökvägen är utanför Home Assistant-konfigurationsmappen"
+    },
+    "file_not_found": {
+      "message": "Filen hittades inte"
+    },
+    "dir_not_found": {
+      "message": "Mappen hittades inte"
+    },
+    "format_not_supported": {
+      "message": "Det här filformatet kan inte förhandsgranskas online"
+    },
+    "video_too_large": {
+      "message": "Videon överstiger 100 MB, ladda ner den för att spela upp"
+    },
+    "image_too_large": {
+      "message": "Bilden överstiger 32 MB, ladda ner den för att visa"
+    },
+    "invalid_domain": {
+      "message": "Ogiltig integrationsdomän"
+    },
+    "no_local_brand": {
+      "message": "Ingen lokal varumärkesbild hittades"
+    },
+    "unknown_action": {
+      "message": "Okänd åtgärd"
+    },
+    "read_failed": {
+      "message": "Läsning misslyckades: {err}"
+    },
+    "invalid_params": {
+      "message": "Ogiltiga parametrar"
+    },
+    "name_exists": {
+      "message": "Ett objekt med det här namnet finns redan"
+    },
+    "create_success": {
+      "message": "Skapades"
+    },
+    "cannot_overwrite_root": {
+      "message": "Kan inte skriva över konfigurationsrotmappen"
+    },
+    "operation_success": {
+      "message": "Åtgärden lyckades"
+    },
+    "operation_failed": {
+      "message": "Åtgärden misslyckades: {err}"
+    },
+    "no_file_received": {
+      "message": "Ingen fil togs emot"
+    },
+    "upload_success": {
+      "message": "Uppladdning lyckades"
+    },
+    "upload_failed": {
+      "message": "Uppladdning misslyckades: {err}"
+    },
+    "save_success": {
+      "message": "Sparades"
+    },
+    "save_failed": {
+      "message": "Sparande misslyckades: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Kan inte ta bort konfigurationsrotmappen"
+    },
+    "delete_success": {
+      "message": "Togs bort"
+    },
+    "delete_failed": {
+      "message": "Borttagning misslyckades: {err}"
+    }
+  },
+  "common": {
+    "title": "Filhanteraren",
+    "file": "fil",
+    "folder": "mapp",
+    "files": "Filer",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Övermapp",
+    "refresh": "Uppdatera",
+    "grid_view": "Rutor",
+    "list_view": "Lista",
+    "filter_placeholder": "Filtrera på namn",
+    "search_placeholder": "Sök efter filer",
+    "clear_search": "Rensa sökning",
+    "show_hide_sidebar": "Visa/dölj Home Assistant-sidopanelen",
+    "hint_touch": "Öppna en fils meny för att redigera, förhandsgranska, ladda ner, byta namn eller ta bort den.",
+    "more_options": "Fler alternativ",
+    "loading": "Laddar…",
+    "load_failed": "Kunde inte ladda mappen",
+    "retry": "Försök igen",
+    "no_results": "Inga matchande objekt",
+    "view_options": "Visningsalternativ",
+    "show_size": "Vis filstorlek",
+    "show_time": "Vis ändringsdatum",
+    "drop_hint": "Släpp för att ladda upp till den här mappen",
+    "confirm_upload": "Bekräfta uppladdning",
+    "queue_title": "Uppladdningskö ({count})",
+    "queue_added": "{added} tillagd, {total} i kön",
+    "queue_folder_meta": "{files} filer · {size}",
+    "queue_total": "{rows} objekt · {size}",
+    "queue_upload": "Ladda upp alla",
+    "queue_clear": "Rensa",
+    "queue_progress": "Laddar upp {done}/{total}",
+    "queue_open": "Uppladdningskö ({count})",
+    "folder_unreadable": "Den här webbläsaren expanderade inte mappen som släpptes. Använd ⋯ → Ladda upp mapp för att välja den.",
+    "folder_unreadable_some": "{count} oläsliga mappar hoppades över. Använd ⋯ → Ladda upp mapp.",
+    "remove": "Ta bort",
+    "upload_target": "Mål",
+    "upload": "Ladda upp",
+    "upload_total": "{total} filer · {size}",
+    "empty_hint": "Inga filer i den här mappen. Använd knapparna ovan för att skapa eller ladda upp.",
+    "empty_files": "Inga filer",
+    "new_file": "Ny fil",
+    "new_folder": "Ny mapp",
+    "upload_files": "Ladda upp filer",
+    "upload_folder": "Ladda upp mapp",
+    "download_folder": "Ladda ner mapp",
+    "rename_folder": "Byt namn på mapp",
+    "delete_folder": "Ta bort mapp",
+    "open": "Öppna",
+    "save": "Spara",
+    "format": "Formatera",
+    "format_done": "Formaterad",
+    "format_no_change": "Redan korrekt formaterad",
+    "format_unsupported": "Ingen formaterare för den här filtypen",
+    "lint_ok": "Syntax OK",
+    "lint_py_ok": "Mellanrum OK",
+    "lint_issues_one": "{count} tips",
+    "lint_issues_other": "{count} tips",
+    "lint_line": "Rad {line}: {message}",
+    "lint_syntax": "ogiltig: {message}",
+    "lint_tab_indent": "tab används för indragning (formateringen ersätter det med mellanrum)",
+    "lint_trailing_space": "mellanrum i slutet av raden",
+    "lint_quote": "oclukkade citattecken",
+    "lint_odd_indent": "indragningen {indent} är inte en multipel av 2",
+    "lint_no_colon_space": "mellanrum saknas efter „{key}:“",
+    "lint_duplicate_key": "nyckeln „{key}“ är dubblerad (först på rad {line})",
+    "lint_final_newline": "ingen radbrytning i slutet av filen",
+    "lint_mixed_indent": "tabbar och mellanrum blandade i indragningen (formateringen ändrar det inte)",
+    "cancel": "Avbryt",
+    "confirm": "Bekräfta",
+    "close": "Stäng",
+    "rename": "Byt namn",
+    "delete": "Ta bort",
+    "edit": "Redigera",
+    "download": "Ladda ner",
+    "preview": "Förhandsvisning",
+    "preview_fit": "Anpassa till fönstret",
+    "preview_actual": "Verklig storlek",
+    "preview_open": "Öppna i ny flik",
+    "preview_prev": "Föregående bild",
+    "preview_next": "Nästa bild",
+    "preview_loading": "Laddar bild…",
+    "preview_failed": "Kunde inte öppna den här filen",
+    "preview_play": "Spela upp",
+    "current_name": "Nuvarande namn",
+    "info": "Info",
+    "info_title": "Objektinformation",
+    "info_type": "Typ",
+    "info_size": "Använt utrymme",
+    "info_contents": "Innehåll",
+    "info_files": "filer",
+    "info_folders": "mappar",
+    "info_created": "Skapad",
+    "info_modified": "Ändrad",
+    "info_accessed": "Öppnad",
+    "info_permission": "Behörigheter",
+    "info_path": "Plats",
+    "info_unknown": "Okänt",
+    "info_loading": "Läser detaljer…",
+    "read_only": "endast läsning",
+    "read_write": "läs/skriv",
+    "overwrite_hint": "Obs: filer med samma namn kommer att skrivas över.",
+    "unsupported_edit": "Det här filformatet kan inte redigeras som text.",
+    "saved": "Sparad",
+    "saved_error": "Sparande misslyckades",
+    "request_failed": "Förfrågan misslyckades",
+    "no_files": "Välj filer först",
+    "version": "Version",
+    "author": "Författare",
+    "link": "Projektlänk",
+    "unsaved": "Du har osparade ändringar. Kasta dem?",
+    "new_name": "Nytt namn för {type}",
+    "upload_success": "{success} av {total} filer uppladdade",
+    "download_confirm": "Ladda ner „{name}“?",
+    "download_confirm_folder": "Ladda ner „{name}“? Den packas först som zip.",
+    "delete_confirm": "Ta bort „{name}“? Detta kan inte ångras.",
+    "items": "{count} filer"
+  }
+}

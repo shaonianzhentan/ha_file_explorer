@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Matoma tik administratoriams"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Leidžiamas tik vienas egzempliorius."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Reikalingos administratoriaus teisės"
+    },
+    "path_outside_config": {
+      "message": "Kelias yra už Home Assistant konfigūracijos katalogo ribų"
+    },
+    "file_not_found": {
+      "message": "Failas nerastas"
+    },
+    "dir_not_found": {
+      "message": "Aplankas nerastas"
+    },
+    "format_not_supported": {
+      "message": "Šio failo formato negalima peržiūrėti internete"
+    },
+    "video_too_large": {
+      "message": "Vaizdo įrašas didesnis nei 100 MB, atsisiųskite jį"
+    },
+    "image_too_large": {
+      "message": "Vaizdas didesnis nei 32 MB, atsisiųskite jį"
+    },
+    "invalid_domain": {
+      "message": "Neteisingas integracijos domenas"
+    },
+    "no_local_brand": {
+      "message": "Vietinis prekės ženklo vaizdas nerastas"
+    },
+    "unknown_action": {
+      "message": "Nežinomas veiksmas"
+    },
+    "read_failed": {
+      "message": "Skaitymas nepavyko: {err}"
+    },
+    "invalid_params": {
+      "message": "Neteisingi parametrai"
+    },
+    "name_exists": {
+      "message": "Elementas su šiuo pavadinimu jau yra"
+    },
+    "create_success": {
+      "message": "Sėkmingai sukurta"
+    },
+    "cannot_overwrite_root": {
+      "message": "Negalima perrašyti konfigūracijos šakninio katalogo"
+    },
+    "operation_success": {
+      "message": "Operacija sėkminga"
+    },
+    "operation_failed": {
+      "message": "Operacija nepavyko: {err}"
+    },
+    "no_file_received": {
+      "message": "Failas negautas"
+    },
+    "upload_success": {
+      "message": "Sėkmingai įkelta"
+    },
+    "upload_failed": {
+      "message": "Įkėlimas nepavyko: {err}"
+    },
+    "save_success": {
+      "message": "Sėkmingai išsaugota"
+    },
+    "save_failed": {
+      "message": "Išsaugojimas nepavyko: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Negalima ištrinti konfigūracijos šakninio katalogo"
+    },
+    "delete_success": {
+      "message": "Sėkmingai ištrinta"
+    },
+    "delete_failed": {
+      "message": "Ištrynimas nepavyko: {err}"
+    }
+  },
+  "common": {
+    "title": "Failų tvarkytuvė",
+    "file": "failas",
+    "folder": "aplankas",
+    "files": "Failai",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Aukštesnis aplankas",
+    "refresh": "Atnaujinti",
+    "grid_view": "Plytelės",
+    "list_view": "Sąrašas",
+    "filter_placeholder": "Filtruoti pagal pavadinimą",
+    "search_placeholder": "Ieškoti failų",
+    "clear_search": "Išvalyti paiešką",
+    "show_hide_sidebar": "Rodyti/slėpti Home Assistant šoninę juostą",
+    "hint_touch": "Atidarykite failo meniu, kad jį redaguotumėte, peržiūrėtumėte, atsisiųstumėte, pervadintumėte ar ištrintumėte.",
+    "more_options": "Daugiau parinkčių",
+    "loading": "Įkeliama…",
+    "load_failed": "Nepavyko įkelti aplanko",
+    "retry": "Bandyti dar kartą",
+    "no_results": "Nėra atitinkančių elementų",
+    "view_options": "Rodymo parinktys",
+    "show_size": "Rodyti failo dydį",
+    "show_time": "Rodyti pakeitimo datą",
+    "drop_hint": "Paleiskite, kad įkeltumėte į šį aplanką",
+    "confirm_upload": "Patvirtinti įkėlimą",
+    "queue_title": "Įkėlimo eilė ({count})",
+    "queue_added": "Pridėta {added}, eilėje {total}",
+    "queue_folder_meta": "{files} failų · {size}",
+    "queue_total": "{rows} elementų · {size}",
+    "queue_upload": "Įkelti viską",
+    "queue_clear": "Išvalyti",
+    "queue_progress": "Įkeliama {done}/{total}",
+    "queue_open": "Įkėlimo eilė ({count})",
+    "folder_unreadable": "Ši naršyklė neišskleidė nutempto aplanko. Naudokite ⋯ → Įkelti aplanką.",
+    "folder_unreadable_some": "Praleista {count} neskaitomų aplankų. Naudokite ⋯ → Įkelti aplanką.",
+    "remove": "Pašalinti",
+    "upload_target": "Paskirtis",
+    "upload": "Įkelti",
+    "upload_total": "{total} failų · {size}",
+    "empty_hint": "Šiame aplanke nėra failų. Naudokite aukščiau esančius mygtukus kūrimui ar įkėlimui.",
+    "empty_files": "Nėra failų",
+    "new_file": "Naujas failas",
+    "new_folder": "Naujas aplankas",
+    "upload_files": "Įkelti failus",
+    "upload_folder": "Įkelti aplanką",
+    "download_folder": "Atsisiųsti aplanką",
+    "rename_folder": "Pervadinti aplanką",
+    "delete_folder": "Ištrinti aplanką",
+    "open": "Atidaryti",
+    "save": "Išsaugoti",
+    "format": "Formatuoti",
+    "format_done": "Sutvarkyta",
+    "format_no_change": "Jau tinkamai suformuota",
+    "format_unsupported": "Šio failo tipo formatuotojo nėra",
+    "lint_ok": "Sintaksė tvarkinga",
+    "lint_py_ok": "Tarpai tvarkingi",
+    "lint_issues_one": "{count} patarimas",
+    "lint_issues_other": "{count} patarimų",
+    "lint_line": "Eilutė {line}: {message}",
+    "lint_syntax": "neteisinga: {message}",
+    "lint_tab_indent": "tab naudotas įtraukai (formatavimas pakeis jį tarpais)",
+    "lint_trailing_space": "tarpai eilutės pabaigoje",
+    "lint_quote": "neuždarytos kabutės",
+    "lint_odd_indent": "įtrauka {indent} nėra 2 kartotinis",
+    "lint_no_colon_space": "trūksta tarpo po „{key}:“",
+    "lint_duplicate_key": "raktas „{key}“ pasikartoja (pirmą kartą eilutėje {line})",
+    "lint_final_newline": "failo pabaigoje nėra naujos eilutės",
+    "lint_mixed_indent": "tab ir tarpai sumaišyti įtraukoje (formatavimas jų nekeičia)",
+    "cancel": "Atšaukti",
+    "confirm": "Patvirtinti",
+    "close": "Uždaryti",
+    "rename": "Pervadinti",
+    "delete": "Ištrinti",
+    "edit": "Redaguoti",
+    "download": "Atsisiųsti",
+    "preview": "Peržiūra",
+    "preview_fit": "Pritaikyti langui",
+    "preview_actual": "Tikras dydis",
+    "preview_open": "Atidaryti naujame skirtuke",
+    "preview_prev": "Ankstesnis vaizdas",
+    "preview_next": "Kitas vaizdas",
+    "preview_loading": "Įkeliamas vaizdas…",
+    "preview_failed": "Nepavyko atidaryti failo",
+    "preview_play": "Leisti",
+    "current_name": "Dabartinis pavadinimas",
+    "info": "Informacija",
+    "info_title": "Elemento informacija",
+    "info_type": "Tipas",
+    "info_size": "Užimta vieta",
+    "info_contents": "Turinys",
+    "info_files": "failų",
+    "info_folders": "aplankų",
+    "info_created": "Sukurta",
+    "info_modified": "Pakeista",
+    "info_accessed": "Atidaryta",
+    "info_permission": "Leidimai",
+    "info_path": "Vieta",
+    "info_unknown": "Nežinoma",
+    "info_loading": "Skaitoma informacija…",
+    "read_only": "tik skaityti",
+    "read_write": "skaityti/rašyti",
+    "overwrite_hint": "Pastaba: failai su tuo pačiu pavadinimu bus perrašyti.",
+    "unsupported_edit": "Šio failo formato negalima redaguoti kaip teksto.",
+    "saved": "Išsaugota",
+    "saved_error": "Išsaugoti nepavyko",
+    "request_failed": "Užklausa nepavyko",
+    "no_files": "Pirmiausia pasirinkite failus",
+    "version": "Versija",
+    "author": "Autorius",
+    "link": "Projekto nuoroda",
+    "unsaved": "Turite neišsaugotų pakeitimų. Atmesti juos?",
+    "new_name": "Naujas pavadinimas: {type}",
+    "upload_success": "Įkelta {success} iš {total} failų",
+    "download_confirm": "Atsisiųsti „{name}“?",
+    "download_confirm_folder": "Atsisiųsti „{name}“? Pirmiausia bus supakuota į zip.",
+    "delete_confirm": "Ištrinti „{name}“? Šio veiksmo negalima atšaukti.",
+    "items": "{count} failų"
+  }
+}

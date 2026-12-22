@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Chỉ hiển thị cho quản trị viên"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Chỉ cho phép một phiên bản."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Cần quyền quản trị viên"
+    },
+    "path_outside_config": {
+      "message": "Đường dẫn nằm ngoài thư mục cấu hình Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Không tìm thấy tệp"
+    },
+    "dir_not_found": {
+      "message": "Không tìm thấy thư mục"
+    },
+    "format_not_supported": {
+      "message": "Không thể xem trước định dạng tệp này trực tuyến"
+    },
+    "video_too_large": {
+      "message": "Video vượt quá 100 MB, hãy tải xuống để phát"
+    },
+    "image_too_large": {
+      "message": "Hình ảnh vượt quá 32 MB, hãy tải xuống để xem"
+    },
+    "invalid_domain": {
+      "message": "Miền tích hợp không hợp lệ"
+    },
+    "no_local_brand": {
+      "message": "Không tìm thấy hình ảnh thương hiệu cục bộ"
+    },
+    "unknown_action": {
+      "message": "Hành động không xác định"
+    },
+    "read_failed": {
+      "message": "Đọc thất bại: {err}"
+    },
+    "invalid_params": {
+      "message": "Tham số không hợp lệ"
+    },
+    "name_exists": {
+      "message": "Đã tồn tại mục cùng tên"
+    },
+    "create_success": {
+      "message": "Tạo thành công"
+    },
+    "cannot_overwrite_root": {
+      "message": "Không thể ghi đè thư mục gốc cấu hình"
+    },
+    "operation_success": {
+      "message": "Thao tác thành công"
+    },
+    "operation_failed": {
+      "message": "Thao tác thất bại: {err}"
+    },
+    "no_file_received": {
+      "message": "Không nhận được tệp"
+    },
+    "upload_success": {
+      "message": "Tải lên thành công"
+    },
+    "upload_failed": {
+      "message": "Tải lên thất bại: {err}"
+    },
+    "save_success": {
+      "message": "Lưu thành công"
+    },
+    "save_failed": {
+      "message": "Lưu thất bại: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Không thể xóa thư mục gốc cấu hình"
+    },
+    "delete_success": {
+      "message": "Xóa thành công"
+    },
+    "delete_failed": {
+      "message": "Xóa thất bại: {err}"
+    }
+  },
+  "common": {
+    "title": "Trình quản lý tệp",
+    "file": "tệp",
+    "folder": "thư mục",
+    "files": "Tệp",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Thư mục cha",
+    "refresh": "Làm mới",
+    "grid_view": "Ô",
+    "list_view": "Danh sách",
+    "filter_placeholder": "Lọc theo tên",
+    "search_placeholder": "Tìm tệp",
+    "clear_search": "Xóa tìm kiếm",
+    "show_hide_sidebar": "Hiện/ẩn thanh bên Home Assistant",
+    "hint_touch": "Mở menu của một tệp để chỉnh sửa, xem trước, tải xuống, đổi tên hoặc xóa.",
+    "more_options": "Thêm tùy chọn",
+    "loading": "Đang tải…",
+    "load_failed": "Không thể tải thư mục",
+    "retry": "Thử lại",
+    "no_results": "Không có kết quả",
+    "view_options": "Tùy chọn hiển thị",
+    "show_size": "Hiện kích thước tệp",
+    "show_time": "Hiện ngày chỉnh sửa",
+    "drop_hint": "Thả để tải lên thư mục này",
+    "confirm_upload": "Xác nhận tải lên",
+    "queue_title": "Hàng đợi tải lên ({count})",
+    "queue_added": "Đã thêm {added}, {total} trong hàng đợi",
+    "queue_folder_meta": "{files} tệp · {size}",
+    "queue_total": "{rows} mục · {size}",
+    "queue_upload": "Tải lên tất cả",
+    "queue_clear": "Xóa",
+    "queue_progress": "Đang tải lên {done}/{total}",
+    "queue_open": "Hàng đợi tải lên ({count})",
+    "folder_unreadable": "Trình duyệt này không mở được thư mục đã kéo. Dùng ⋯ → Tải lên thư mục để chọn.",
+    "folder_unreadable_some": "Đã bỏ qua {count} thư mục không đọc được. Dùng ⋯ → Tải lên thư mục.",
+    "remove": "Xóa",
+    "upload_target": "Đích",
+    "upload": "Tải lên",
+    "upload_total": "{total} tệp · {size}",
+    "empty_hint": "Không có tệp trong thư mục này. Dùng các nút ở trên để tạo hoặc tải lên.",
+    "empty_files": "Không có tệp",
+    "new_file": "Tệp mới",
+    "new_folder": "Thư mục mới",
+    "upload_files": "Tải lên tệp",
+    "upload_folder": "Tải lên thư mục",
+    "download_folder": "Tải thư mục",
+    "rename_folder": "Đổi tên thư mục",
+    "delete_folder": "Xóa thư mục",
+    "open": "Mở",
+    "save": "Lưu",
+    "format": "Định dạng",
+    "format_done": "Đã định dạng",
+    "format_no_change": "Đã đúng định dạng",
+    "format_unsupported": "Không có bộ định dạng cho loại tệp này",
+    "lint_ok": "Cú pháp OK",
+    "lint_py_ok": "Khoảng trắng OK",
+    "lint_issues_one": "{count} gợi ý",
+    "lint_issues_other": "{count} gợi ý",
+    "lint_line": "Dòng {line}: {message}",
+    "lint_syntax": "không hợp lệ: {message}",
+    "lint_tab_indent": "dùng tab để thụt đầu dòng (định dạng sẽ thay bằng dấu cách)",
+    "lint_trailing_space": "dấu cách cuối dòng",
+    "lint_quote": "dấu ngoặc két chưa đóng",
+    "lint_odd_indent": "thụt {indent} không phải bội của 2",
+    "lint_no_colon_space": "thiếu dấu cách sau “{key}:”",
+    "lint_duplicate_key": "khóa “{key}” bị trùng (lần đầu ở dòng {line})",
+    "lint_final_newline": "không có dòng mới ở cuối tệp",
+    "lint_mixed_indent": "trộn tab và dấu cách trong phần thụt (định dạng không thay đổi)",
+    "cancel": "Hủy",
+    "confirm": "Xác nhận",
+    "close": "Đóng",
+    "rename": "Đổi tên",
+    "delete": "Xóa",
+    "edit": "Chỉnh sửa",
+    "download": "Tải xuống",
+    "preview": "Xem trước",
+    "preview_fit": "Vừa với cửa sổ",
+    "preview_actual": "Kích thước thực",
+    "preview_open": "Mở trong tab mới",
+    "preview_prev": "Ảnh trước",
+    "preview_next": "Ảnh sau",
+    "preview_loading": "Đang tải ảnh…",
+    "preview_failed": "Không thể mở tệp này",
+    "preview_play": "Phát",
+    "current_name": "Tên hiện tại",
+    "info": "Thông tin",
+    "info_title": "Thông tin mục",
+    "info_type": "Loại",
+    "info_size": "Dung lượng dùng",
+    "info_contents": "Nội dung",
+    "info_files": "tệp",
+    "info_folders": "thư mục",
+    "info_created": "Đã tạo",
+    "info_modified": "Đã chỉnh sửa",
+    "info_accessed": "Đã truy cập",
+    "info_permission": "Quyền",
+    "info_path": "Vị trí",
+    "info_unknown": "Không rõ",
+    "info_loading": "Đang đọc chi tiết…",
+    "read_only": "chỉ đọc",
+    "read_write": "đọc/ghi",
+    "overwrite_hint": "Lưu ý: các tệp cùng tên sẽ bị ghi đè.",
+    "unsupported_edit": "Không thể chỉnh sửa định dạng tệp này dưới dạng văn bản.",
+    "saved": "Đã lưu",
+    "saved_error": "Lưu thất bại",
+    "request_failed": "Yêu cầu thất bại",
+    "no_files": "Vui lòng chọn tệp trước",
+    "version": "Phiên bản",
+    "author": "Tác giả",
+    "link": "Liên kết dự án",
+    "unsaved": "Bạn có thay đổi chưa lưu. Bỏ qua?",
+    "new_name": "Tên mới cho {type}",
+    "upload_success": "Đã tải lên {success} trong {total} tệp",
+    "download_confirm": "Tải xuống “{name}”?",
+    "download_confirm_folder": "Tải xuống “{name}”? Sẽ được nén thành zip trước.",
+    "delete_confirm": "Xóa “{name}”? Không thể hoàn tác.",
+    "items": "{count} tệp"
+  }
+}

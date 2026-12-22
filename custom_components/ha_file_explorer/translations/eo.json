@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Videbla nur por administratoroj"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Nur unu instanco estas permesita."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Necesas administraj permesoj"
+    },
+    "path_outside_config": {
+      "message": "La vojo estas ekster la agorda dosierujo de Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Dosiero ne troviĝis"
+    },
+    "dir_not_found": {
+      "message": "Dosierujo ne troviĝis"
+    },
+    "format_not_supported": {
+      "message": "Ĉi tiu dosierformato ne povas esti antaŭrigardita interrete"
+    },
+    "video_too_large": {
+      "message": "La video superas 100 MB, elŝutu ĝin por ludi"
+    },
+    "image_too_large": {
+      "message": "La bildo superas 32 MB, elŝutu ĝin por vidi"
+    },
+    "invalid_domain": {
+      "message": "Nevalida integriga domajno"
+    },
+    "no_local_brand": {
+      "message": "Nenia loka marka bildo troviĝis"
+    },
+    "unknown_action": {
+      "message": "Ne konata ago"
+    },
+    "read_failed": {
+      "message": "Legado malsukcesis: {err}"
+    },
+    "invalid_params": {
+      "message": "Nevalidaj parametroj"
+    },
+    "name_exists": {
+      "message": "Ero kun la sama nomo jam ekzistas"
+    },
+    "create_success": {
+      "message": "Sukcese kreita"
+    },
+    "cannot_overwrite_root": {
+      "message": "Ne povas superskribi la radikan agordan dosierujon"
+    },
+    "operation_success": {
+      "message": "Ago sukcesa"
+    },
+    "operation_failed": {
+      "message": "Ago malsukcesis: {err}"
+    },
+    "no_file_received": {
+      "message": "Nenia dosiero ricevita"
+    },
+    "upload_success": {
+      "message": "Sukcese alŝutita"
+    },
+    "upload_failed": {
+      "message": "Alŝuto malsukcesis: {err}"
+    },
+    "save_success": {
+      "message": "Sukcese konservita"
+    },
+    "save_failed": {
+      "message": "Konservado malsukcesis: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Ne povas forigi la radikan agordan dosierujon"
+    },
+    "delete_success": {
+      "message": "Sukcese forigita"
+    },
+    "delete_failed": {
+      "message": "Forigo malsukcesis: {err}"
+    }
+  },
+  "common": {
+    "title": "Dosier-esplorilo",
+    "file": "dosiero",
+    "folder": "dosierujo",
+    "files": "Dosieroj",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Supra dosierujo",
+    "refresh": "Refreŝigi",
+    "grid_view": "Kaheloj",
+    "list_view": "Listo",
+    "filter_placeholder": "Filtri laŭ nomo",
+    "search_placeholder": "Serĉi dosierojn",
+    "clear_search": "Vakigi serĉon",
+    "show_hide_sidebar": "Montri/kaŝi la flankan breton de Home Assistant",
+    "hint_touch": "Malfermu la menuon de dosiero por redakti, antaŭrigardi, elŝuti, renomi aŭ forigi ĝin.",
+    "more_options": "Pliaj opcioj",
+    "loading": "Ŝargado…",
+    "load_failed": "Ne povas ŝargi ĉi tiun dosierujon",
+    "retry": "Provi denove",
+    "no_results": "Neniuj kongruaj eroj",
+    "view_options": "Vidaj opcioj",
+    "show_size": "Montri dosiergrandecon",
+    "show_time": "Montri modifitan daton",
+    "drop_hint": "Lasu por alŝuti en ĉi tiun dosierujon",
+    "confirm_upload": "Konfirmi alŝuton",
+    "queue_title": "Alŝuta vico ({count})",
+    "queue_added": "{added} aldonitaj, {total} en la vico",
+    "queue_folder_meta": "{files} dosieroj · {size}",
+    "queue_total": "{rows} eroj · {size}",
+    "queue_upload": "Alŝuti ĉion",
+    "queue_clear": "Vakigi",
+    "queue_progress": "Alŝutado {done}/{total}",
+    "queue_open": "Alŝuta vico ({count})",
+    "folder_unreadable": "Ĉi tiu foliumilo ne malfermis la trenitan dosierujon. Uzu ⋯ → Alŝuti dosierujon.",
+    "folder_unreadable_some": "Preterlasitaj {count} nelegeblaj dosierujoj. Uzu ⋯ → Alŝuti dosierujon.",
+    "remove": "Forigi",
+    "upload_target": "Celo",
+    "upload": "Alŝuti",
+    "upload_total": "{total} dosieroj · {size}",
+    "empty_hint": "Neniuj dosieroj en ĉi tiu dosierujo. Uzu la butonojn supre por krei aŭ alŝuti.",
+    "empty_files": "Neniuj dosieroj",
+    "new_file": "Nova dosiero",
+    "new_folder": "Nova dosierujo",
+    "upload_files": "Alŝuti dosierojn",
+    "upload_folder": "Alŝuti dosierujon",
+    "download_folder": "Elŝuti dosierujon",
+    "rename_folder": "Renomi dosierujon",
+    "delete_folder": "Forigi dosierujon",
+    "open": "Malfermi",
+    "save": "Konservi",
+    "format": "Formati",
+    "format_done": "Formatita",
+    "format_no_change": "Jam en ordo",
+    "format_unsupported": "Nenia formato por ĉi tiu dosiertipo",
+    "lint_ok": "Sintakso en ordo",
+    "lint_py_ok": "Spacoj en ordo",
+    "lint_issues_one": "{count} konsilo",
+    "lint_issues_other": "{count} konsiloj",
+    "lint_line": "Linio {line}: {message}",
+    "lint_syntax": "ne valida: {message}",
+    "lint_tab_indent": "tabo uzita por indento (formatado anstataŭigas ĝin per spacoj)",
+    "lint_trailing_space": "spacoj ĉe la fino de linio",
+    "lint_quote": "malekvilibraj citiloj",
+    "lint_odd_indent": "indento {indent} ne estas oblo de 2",
+    "lint_no_colon_space": "mankas spaco post \"{key}:\"",
+    "lint_duplicate_key": "duobla ŝlosilo \"{key}\" (unue en linio {line})",
+    "lint_final_newline": "nenia linifino ĉe la dosierfino",
+    "lint_mixed_indent": "taboj kaj spacoj miksitaj en indento (formatado ne ŝanĝas tion)",
+    "cancel": "Nuligi",
+    "confirm": "Konfirmi",
+    "close": "Fermi",
+    "rename": "Renomi",
+    "delete": "Forigi",
+    "edit": "Redakti",
+    "download": "Elŝuti",
+    "preview": "Antaŭrigardo",
+    "preview_fit": "Adapti al fenestro",
+    "preview_actual": "Reala grandeco",
+    "preview_open": "Malfermi en nova langeto",
+    "preview_prev": "Antaŭa bildo",
+    "preview_next": "Sekva bildo",
+    "preview_loading": "Ŝargado de bildo…",
+    "preview_failed": "Ne povas malfermi ĉi tiun dosieron",
+    "preview_play": "Ludi",
+    "current_name": "Nuna nomo",
+    "info": "Informo",
+    "info_title": "Informoj pri ero",
+    "info_type": "Tipo",
+    "info_size": "Uzita spaco",
+    "info_contents": "Enhavo",
+    "info_files": "dosieroj",
+    "info_folders": "dosierujoj",
+    "info_created": "Kreita",
+    "info_modified": "Modifita",
+    "info_accessed": "Malfermita",
+    "info_permission": "Permesoj",
+    "info_path": "Loko",
+    "info_unknown": "Ne konata",
+    "info_loading": "Legado de detaloj…",
+    "read_only": "nur legebla",
+    "read_write": "legebla/skribebla",
+    "overwrite_hint": "Noto: dosieroj kun la sama nomo estos anstataŭigitaj.",
+    "unsupported_edit": "Ĉi tiu dosierformato ne povas esti redaktita kiel teksto.",
+    "saved": "Konservita",
+    "saved_error": "Konservado malsukcesis",
+    "request_failed": "Peto malsukcesis",
+    "no_files": "Bonvolu unue elekti dosierojn",
+    "version": "Versio",
+    "author": "Aŭtoro",
+    "link": "Projekta ligilo",
+    "unsaved": "Vi havas nekonservitajn ŝanĝojn. Ĉu forĵeti ilin?",
+    "new_name": "Nova nomo por {type}",
+    "upload_success": "Alŝutitaj {success} el {total} dosieroj",
+    "download_confirm": "Elŝuti \"{name}\"?",
+    "download_confirm_folder": "Elŝuti \"{name}\"? Ĝi unue estos pakita en zip.",
+    "delete_confirm": "Forigi \"{name}\"? Tio ne povas esti malfarita.",
+    "items": "{count} dosieroj"
+  }
+}

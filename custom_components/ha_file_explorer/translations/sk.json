@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Viditeľné iba pre správcov"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Povolená je iba jedna inštancia."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Vyžadujú sa oprávnenia správcu"
+    },
+    "path_outside_config": {
+      "message": "Cesta je mimo konfiguračného adresára Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Súbor sa nenašiel"
+    },
+    "dir_not_found": {
+      "message": "Priečinok sa nenašiel"
+    },
+    "format_not_supported": {
+      "message": "Tento formát súboru nie je možné zobraziť online"
+    },
+    "video_too_large": {
+      "message": "Video presahuje 100 MB, stiahnite ho na prehranie"
+    },
+    "image_too_large": {
+      "message": "Obrázok presahuje 32 MB, stiahnite ho na zobrazenie"
+    },
+    "invalid_domain": {
+      "message": "Neplatná doména integrácie"
+    },
+    "no_local_brand": {
+      "message": "Nenašiel sa miestny obrázok značky"
+    },
+    "unknown_action": {
+      "message": "Neznáma akcia"
+    },
+    "read_failed": {
+      "message": "Čítanie zlyhalo: {err}"
+    },
+    "invalid_params": {
+      "message": "Neplatné parametre"
+    },
+    "name_exists": {
+      "message": "Položka s týmto názvom už existuje"
+    },
+    "create_success": {
+      "message": "Úspešne vytvorené"
+    },
+    "cannot_overwrite_root": {
+      "message": "Nie je možné prepísať koreňový konfiguračný adresár"
+    },
+    "operation_success": {
+      "message": "Operácia úspešná"
+    },
+    "operation_failed": {
+      "message": "Operácia zlyhala: {err}"
+    },
+    "no_file_received": {
+      "message": "Nebol prijatý žiadny súbor"
+    },
+    "upload_success": {
+      "message": "Úspešne nahrané"
+    },
+    "upload_failed": {
+      "message": "Nahrávanie zlyhalo: {err}"
+    },
+    "save_success": {
+      "message": "Úspešne uložené"
+    },
+    "save_failed": {
+      "message": "Ukladanie zlyhalo: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Nie je možné odstrániť koreňový konfiguračný adresár"
+    },
+    "delete_success": {
+      "message": "Úspešne odstránené"
+    },
+    "delete_failed": {
+      "message": "Odstraňovanie zlyhalo: {err}"
+    }
+  },
+  "common": {
+    "title": "Správa súborov",
+    "file": "súbor",
+    "folder": "priečinok",
+    "files": "Súbory",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Nadradený priečinok",
+    "refresh": "Obnoviť",
+    "grid_view": "Dlaždice",
+    "list_view": "Zoznam",
+    "filter_placeholder": "Filtrovať podľa názvu",
+    "search_placeholder": "Hľadať súbory",
+    "clear_search": "Vymazať hľadanie",
+    "show_hide_sidebar": "Zobraziť/skryť bočný panel Home Assistant",
+    "hint_touch": "Otvorte ponuku súboru a môžete ho upraviť, zobraziť náhľad, stiahnuť, premenovať alebo odstrániť.",
+    "more_options": "Viac možností",
+    "loading": "Načítavanie…",
+    "load_failed": "Priečinok sa nepodarilo načítať",
+    "retry": "Skúsiť znova",
+    "no_results": "Žiadne zodpovedajúce položky",
+    "view_options": "Možnosti zobrazenia",
+    "show_size": "Zobraziť veľkosť súboru",
+    "show_time": "Zobraziť dátum úpravy",
+    "drop_hint": "Uvoľnite na nahratie do tohto priečinka",
+    "confirm_upload": "Potvrdiť nahrávanie",
+    "queue_title": "Fronta nahrávania ({count})",
+    "queue_added": "Pridané {added}, vo fronte {total}",
+    "queue_folder_meta": "{files} súborov · {size}",
+    "queue_total": "{rows} položiek · {size}",
+    "queue_upload": "Nahrať všetko",
+    "queue_clear": "Vymazať",
+    "queue_progress": "Nahrávanie {done}/{total}",
+    "queue_open": "Fronta nahrávania ({count})",
+    "folder_unreadable": "Tento prehliadač nerozbalil pretiahnutý priečinok. Použite ⋯ → Nahrať priečinok.",
+    "folder_unreadable_some": "Preskočených {count} nečitateľných priečinkov. Použite ⋯ → Nahrať priečinok.",
+    "remove": "Odstrániť",
+    "upload_target": "Cieľ",
+    "upload": "Nahrať",
+    "upload_total": "{total} súborov · {size}",
+    "empty_hint": "V tomto priečinku nie sú súbory. Použite tlačidlá vyššie na vytvorenie alebo nahratie.",
+    "empty_files": "Žiadne súbory",
+    "new_file": "Nový súbor",
+    "new_folder": "Nový priečinok",
+    "upload_files": "Nahrať súbory",
+    "upload_folder": "Nahrať priečinok",
+    "download_folder": "Stiahnuť priečinok",
+    "rename_folder": "Premenovať priečinok",
+    "delete_folder": "Odstrániť priečinok",
+    "open": "Otvoriť",
+    "save": "Uložiť",
+    "format": "Formátovať",
+    "format_done": "Formátované",
+    "format_no_change": "Už správne formátované",
+    "format_unsupported": "Pre tento typ súboru nie je formátovač",
+    "lint_ok": "Syntax v poriadku",
+    "lint_py_ok": "Medzery v poriadku",
+    "lint_issues_one": "{count} upozornenie",
+    "lint_issues_other": "{count} upozornení",
+    "lint_line": "Riadok {line}: {message}",
+    "lint_syntax": "neplatné: {message}",
+    "lint_tab_indent": "tab použitý na odsadenie (formátovanie ho nahradí medzerami)",
+    "lint_trailing_space": "medzery na konci riadku",
+    "lint_quote": "neuzatvorené úvodzovky",
+    "lint_odd_indent": "odsadenie {indent} nie je násobkom 2",
+    "lint_no_colon_space": "chýba medzera za „{key}:“",
+    "lint_duplicate_key": "kľúč „{key}“ je duplicitný (prvý na riadku {line})",
+    "lint_final_newline": "na konci súboru nie je nový riadok",
+    "lint_mixed_indent": "v odsadení sú zmiešané taby a medzery (formátovanie ich nemení)",
+    "cancel": "Zrušiť",
+    "confirm": "Potvrdiť",
+    "close": "Zavrieť",
+    "rename": "Premenovať",
+    "delete": "Odstrániť",
+    "edit": "Upraviť",
+    "download": "Stiahnuť",
+    "preview": "Náhľad",
+    "preview_fit": "Prispôsobiť oknu",
+    "preview_actual": "Skutočná veľkosť",
+    "preview_open": "Otvoriť v novej karte",
+    "preview_prev": "Predchádzajúci obrázok",
+    "preview_next": "Ďalší obrázok",
+    "preview_loading": "Načítavanie obrázka…",
+    "preview_failed": "Súbor sa nepodarilo otvoriť",
+    "preview_play": "Prehrať",
+    "current_name": "Aktuálny názov",
+    "info": "Info",
+    "info_title": "Informácie o položke",
+    "info_type": "Typ",
+    "info_size": "Využitý priestor",
+    "info_contents": "Obsah",
+    "info_files": "súborov",
+    "info_folders": "priečinkov",
+    "info_created": "Vytvorené",
+    "info_modified": "Upravené",
+    "info_accessed": "Otvorené",
+    "info_permission": "Oprávnenia",
+    "info_path": "Umiestnenie",
+    "info_unknown": "Neznáme",
+    "info_loading": "Čítanie podrobností…",
+    "read_only": "len na čítanie",
+    "read_write": "čítanie/zápis",
+    "overwrite_hint": "Poznámka: súbory s rovnakým názvom budú prepísané.",
+    "unsupported_edit": "Tento formát súboru nie je možné upraviť ako text.",
+    "saved": "Uložené",
+    "saved_error": "Ukladanie zlyhalo",
+    "request_failed": "Požiadavka zlyhala",
+    "no_files": "Najprv vyberte súbory",
+    "version": "Verzia",
+    "author": "Autor",
+    "link": "Odkaz na projekt",
+    "unsaved": "Máte neuložené zmeny. Zahodiť ich?",
+    "new_name": "Nový názov pre {type}",
+    "upload_success": "Nahraných {success} z {total} súborov",
+    "download_confirm": "Stiahnuť „{name}“?",
+    "download_confirm_folder": "Stiahnuť „{name}“? Najprv bude zabalený do zip.",
+    "delete_confirm": "Odstrániť „{name}“? Túto akciu nie je možné vrátiť späť.",
+    "items": "{count} súborov"
+  }
+}

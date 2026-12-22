@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Yalnızca yöneticiler için görünür"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Yalnızca bir örnekye izin verilir."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Yönetici izni gerekli"
+    },
+    "path_outside_config": {
+      "message": "Yol, Home Assistant yapılandırma dizininin dışında"
+    },
+    "file_not_found": {
+      "message": "Dosya bulunamadı"
+    },
+    "dir_not_found": {
+      "message": "Klasör bulunamadı"
+    },
+    "format_not_supported": {
+      "message": "Bu dosya biçimi çevrimiçi önizlenemez"
+    },
+    "video_too_large": {
+      "message": "Video 100 MB'ı aşıyor, oynatmak için indirin"
+    },
+    "image_too_large": {
+      "message": "Görsel 32 MB'ı aşıyor, görmek için indirin"
+    },
+    "invalid_domain": {
+      "message": "Geçersiz entegrasyon alan adı"
+    },
+    "no_local_brand": {
+      "message": "Yerel marka görseli bulunamadı"
+    },
+    "unknown_action": {
+      "message": "Bilinmeyen işlem"
+    },
+    "read_failed": {
+      "message": "Okuma başarısız: {err}"
+    },
+    "invalid_params": {
+      "message": "Geçersiz parametreler"
+    },
+    "name_exists": {
+      "message": "Bu adda bir öğe zaten var"
+    },
+    "create_success": {
+      "message": "Başarıyla oluşturuldu"
+    },
+    "cannot_overwrite_root": {
+      "message": "Yapılandırma kök dizini üzerine yazılamaz"
+    },
+    "operation_success": {
+      "message": "İşlem başarılı"
+    },
+    "operation_failed": {
+      "message": "İşlem başarısız: {err}"
+    },
+    "no_file_received": {
+      "message": "Dosya alınmadı"
+    },
+    "upload_success": {
+      "message": "Başarıyla yüklendi"
+    },
+    "upload_failed": {
+      "message": "Yükleme başarısız: {err}"
+    },
+    "save_success": {
+      "message": "Başarıyla kaydedildi"
+    },
+    "save_failed": {
+      "message": "Kaydetme başarısız: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Yapılandırma kök dizini silinemez"
+    },
+    "delete_success": {
+      "message": "Başarıyla silindi"
+    },
+    "delete_failed": {
+      "message": "Silme başarısız: {err}"
+    }
+  },
+  "common": {
+    "title": "Dosya Gezgini",
+    "file": "dosya",
+    "folder": "klasör",
+    "files": "Dosyalar",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Üst klasör",
+    "refresh": "Yenile",
+    "grid_view": "Kutular",
+    "list_view": "Liste",
+    "filter_placeholder": "Ada göre filtrele",
+    "search_placeholder": "Dosya ara",
+    "clear_search": "Aramayı temizle",
+    "show_hide_sidebar": "Home Assistant kenar çubuğunu göster/gizle",
+    "hint_touch": "Düzenlemek, önizlemek, indirmek, yeniden adlandırmak veya silmek için bir dosyanın menüsünü açın.",
+    "more_options": "Daha fazla seçenek",
+    "loading": "Yükleniyor…",
+    "load_failed": "Klasör yüklenemedi",
+    "retry": "Tekrar dene",
+    "no_results": "Eşleşen öğe yok",
+    "view_options": "Görünüm seçenekleri",
+    "show_size": "Dosya boyutunu göster",
+    "show_time": "Değiştirilme tarihini göster",
+    "drop_hint": "Bu klasöre yüklemek için bırakın",
+    "confirm_upload": "Yüklemeyi onayla",
+    "queue_title": "Yükleme kuyruğu ({count})",
+    "queue_added": "{added} eklendi, kuyrukta {total}",
+    "queue_folder_meta": "{files} dosya · {size}",
+    "queue_total": "{rows} öğe · {size}",
+    "queue_upload": "Tümünü yükle",
+    "queue_clear": "Temizle",
+    "queue_progress": "Yükleniyor {done}/{total}",
+    "queue_open": "Yükleme kuyruğu ({count})",
+    "folder_unreadable": "Bu tarayıcı bırakılan klasörü açamadı. Seçmek için ⋯ → Klasör yükle kullanın.",
+    "folder_unreadable_some": "{count} okunamayan klasör atlandı. ⋯ → Klasör yükle kullanın.",
+    "remove": "Kaldır",
+    "upload_target": "Hedef",
+    "upload": "Yükle",
+    "upload_total": "{total} dosya · {size}",
+    "empty_hint": "Bu klasörde dosya yok. Oluşturmak veya yüklemek için yukarıdaki düğmeleri kullanın.",
+    "empty_files": "Dosya yok",
+    "new_file": "Yeni dosya",
+    "new_folder": "Yeni klasör",
+    "upload_files": "Dosya yükle",
+    "upload_folder": "Klasör yükle",
+    "download_folder": "Klasörü indir",
+    "rename_folder": "Klasörü yeniden adlandır",
+    "delete_folder": "Klasörü sil",
+    "open": "Aç",
+    "save": "Kaydet",
+    "format": "Biçimlendir",
+    "format_done": "Biçimlendirildi",
+    "format_no_change": "Zaten düzgün biçimlendirilmiş",
+    "format_unsupported": "Bu dosya türü için biçimlendirici yok",
+    "lint_ok": "Sözdizimi tamam",
+    "lint_py_ok": "Boşluklar tamam",
+    "lint_issues_one": "{count} ipucu",
+    "lint_issues_other": "{count} ipucu",
+    "lint_line": "Satır {line}: {message}",
+    "lint_syntax": "geçersiz: {message}",
+    "lint_tab_indent": "girinti için sekme kullanıldı (biçimlendirme boşlukla değiştirir)",
+    "lint_trailing_space": "satır sonunda boşluk",
+    "lint_quote": "kapanmamış tırnak",
+    "lint_odd_indent": "{indent} girintisi 2'nin katı değil",
+    "lint_no_colon_space": "“{key}:” sonrasında boşluk eksik",
+    "lint_duplicate_key": "“{key}” anahtarı yineleniyor (ilk kez satır {line})",
+    "lint_final_newline": "dosya sonunda yeni satır yok",
+    "lint_mixed_indent": "girintide sekme ve boşluk karışık (biçimlendirme değiştirmez)",
+    "cancel": "İptal",
+    "confirm": "Onayla",
+    "close": "Kapat",
+    "rename": "Yeniden adlandır",
+    "delete": "Sil",
+    "edit": "Düzenle",
+    "download": "İndir",
+    "preview": "Önizleme",
+    "preview_fit": "Pencereye sığdır",
+    "preview_actual": "Gerçek boyut",
+    "preview_open": "Yeni sekmede aç",
+    "preview_prev": "Önceki görsel",
+    "preview_next": "Sonraki görsel",
+    "preview_loading": "Görsel yükleniyor…",
+    "preview_failed": "Bu dosya açılamadı",
+    "preview_play": "Oynat",
+    "current_name": "Geçerli ad",
+    "info": "Bilgi",
+    "info_title": "Öğe bilgisi",
+    "info_type": "Tür",
+    "info_size": "Kullanılan alan",
+    "info_contents": "İçerik",
+    "info_files": "dosya",
+    "info_folders": "klasör",
+    "info_created": "Oluşturulma",
+    "info_modified": "Değiştirilme",
+    "info_accessed": "Erişim",
+    "info_permission": "İzinler",
+    "info_path": "Konum",
+    "info_unknown": "Bilinmiyor",
+    "info_loading": "Ayrıntılar okunuyor…",
+    "read_only": "salt okunur",
+    "read_write": "okuma/yazma",
+    "overwrite_hint": "Not: aynı adlı dosyaların üzerine yazılacak.",
+    "unsupported_edit": "Bu dosya biçimi metin olarak düzenlenemez.",
+    "saved": "Kaydedildi",
+    "saved_error": "Kaydetme başarısız",
+    "request_failed": "İstek başarısız",
+    "no_files": "Lütfen önce dosya seçin",
+    "version": "Sürüm",
+    "author": "Yazar",
+    "link": "Proje bağlantısı",
+    "unsaved": "Kaydedilmemiş değişiklikleriniz var. Vazgeçilsin mi?",
+    "new_name": "{type} için yeni ad",
+    "upload_success": "{total} dosyadan {success} tanesi yüklendi",
+    "download_confirm": "“{name}” indirilsin mi?",
+    "download_confirm_folder": "“{name}” indirilsin mi? Önce zip olarak paketlenecek.",
+    "delete_confirm": "“{name}” silinsin mi? Bu işlem geri alınamaz.",
+    "items": "{count} dosya"
+  }
+}

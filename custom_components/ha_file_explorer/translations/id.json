@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Hanya terlihat oleh administrator"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Hanya satu instance yang diizinkan."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Izin administrator diperlukan"
+    },
+    "path_outside_config": {
+      "message": "Jalur di luar direktori konfigurasi Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Berkas tidak ditemukan"
+    },
+    "dir_not_found": {
+      "message": "Folder tidak ditemukan"
+    },
+    "format_not_supported": {
+      "message": "Jenis berkas ini tidak dapat dilihat daring"
+    },
+    "video_too_large": {
+      "message": "Video melebihi 100 MB, unduh untuk memutarnya"
+    },
+    "image_too_large": {
+      "message": "Gambar melebihi 32 MB, unduh untuk melihatnya"
+    },
+    "invalid_domain": {
+      "message": "Domain integrasi tidak valid"
+    },
+    "no_local_brand": {
+      "message": "Gambar merek lokal tidak ditemukan"
+    },
+    "unknown_action": {
+      "message": "Tindakan tidak dikenal"
+    },
+    "read_failed": {
+      "message": "Pembacaan gagal: {err}"
+    },
+    "invalid_params": {
+      "message": "Parameter tidak valid"
+    },
+    "name_exists": {
+      "message": "Item dengan nama ini sudah ada"
+    },
+    "create_success": {
+      "message": "Berhasil dibuat"
+    },
+    "cannot_overwrite_root": {
+      "message": "Tidak dapat menimpa direktori akar konfigurasi"
+    },
+    "operation_success": {
+      "message": "Operasi berhasil"
+    },
+    "operation_failed": {
+      "message": "Operasi gagal: {err}"
+    },
+    "no_file_received": {
+      "message": "Tidak ada berkas diterima"
+    },
+    "upload_success": {
+      "message": "Berhasil diunggah"
+    },
+    "upload_failed": {
+      "message": "Pengunggahan gagal: {err}"
+    },
+    "save_success": {
+      "message": "Berhasil disimpan"
+    },
+    "save_failed": {
+      "message": "Penyimpanan gagal: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Tidak dapat menghapus direktori akar konfigurasi"
+    },
+    "delete_success": {
+      "message": "Berhasil dihapus"
+    },
+    "delete_failed": {
+      "message": "Penghapusan gagal: {err}"
+    }
+  },
+  "common": {
+    "title": "Penjelajah Berkas",
+    "file": "berkas",
+    "folder": "folder",
+    "files": "Berkas",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Folder induk",
+    "refresh": "Muat ulang",
+    "grid_view": "Ubin",
+    "list_view": "Daftar",
+    "filter_placeholder": "Saring berdasarkan nama",
+    "search_placeholder": "Cari berkas",
+    "clear_search": "Hapus pencarian",
+    "show_hide_sidebar": "Tampilkan/sembunyikan bilah samping Home Assistant",
+    "hint_touch": "Buka menu sebuah berkas untuk mengedit, melihat pratinjau, mengunduh, mengganti nama, atau menghapusnya.",
+    "more_options": "Opsi lainnya",
+    "loading": "Memuat…",
+    "load_failed": "Gagal memuat folder",
+    "retry": "Coba lagi",
+    "no_results": "Tidak ada hasil",
+    "view_options": "Opsi tampilan",
+    "show_size": "Tampilkan ukuran berkas",
+    "show_time": "Tampilkan tanggal diubah",
+    "drop_hint": "Lepaskan untuk mengunggah ke folder ini",
+    "confirm_upload": "Konfirmasi unggahan",
+    "queue_title": "Antrean unggahan ({count})",
+    "queue_added": "{added} ditambahkan, {total} dalam antrean",
+    "queue_folder_meta": "{files} berkas · {size}",
+    "queue_total": "{rows} item · {size}",
+    "queue_upload": "Unggah semua",
+    "queue_clear": "Kosongkan",
+    "queue_progress": "Mengunggah {done}/{total}",
+    "queue_open": "Antrean unggahan ({count})",
+    "folder_unreadable": "Browser ini tidak membuka folder yang dijatuhkan. Gunakan ⋯ → Unggah folder untuk memilihnya.",
+    "folder_unreadable_some": "{count} folder yang tidak dapat dibaca dilewati. Gunakan ⋯ → Unggah folder.",
+    "remove": "Hapus",
+    "upload_target": "Tujuan",
+    "upload": "Unggah",
+    "upload_total": "{total} berkas · {size}",
+    "empty_hint": "Tidak ada berkas di folder ini. Gunakan tombol di atas untuk membuat atau mengunggah.",
+    "empty_files": "Tidak ada berkas",
+    "new_file": "Berkas baru",
+    "new_folder": "Folder baru",
+    "upload_files": "Unggah berkas",
+    "upload_folder": "Unggah folder",
+    "download_folder": "Unduh folder",
+    "rename_folder": "Ganti nama folder",
+    "delete_folder": "Hapus folder",
+    "open": "Buka",
+    "save": "Simpan",
+    "format": "Format",
+    "format_done": "Diformat",
+    "format_no_change": "Sudah diformat dengan benar",
+    "format_unsupported": "Tidak ada formatter untuk jenis berkas ini",
+    "lint_ok": "Sintaks OK",
+    "lint_py_ok": "Spasi OK",
+    "lint_issues_one": "{count} petunjuk",
+    "lint_issues_other": "{count} petunjuk",
+    "lint_line": "Baris {line}: {message}",
+    "lint_syntax": "tidak valid: {message}",
+    "lint_tab_indent": "tab digunakan untuk indentasi (format menggantinya dengan spasi)",
+    "lint_trailing_space": "spasi di akhir baris",
+    "lint_quote": "tanda kutip tidak tertutup",
+    "lint_odd_indent": "indentasi {indent} bukan kelipatan 2",
+    "lint_no_colon_space": "spasi setelah “{key}:” hilang",
+    "lint_duplicate_key": "kunci “{key}” ganda (pertama di baris {line})",
+    "lint_final_newline": "tidak ada baris baru di akhir berkas",
+    "lint_mixed_indent": "tab dan spasi tercampur dalam indentasi (format tidak mengubahnya)",
+    "cancel": "Batal",
+    "confirm": "Konfirmasi",
+    "close": "Tutup",
+    "rename": "Ganti nama",
+    "delete": "Hapus",
+    "edit": "Edit",
+    "download": "Unduh",
+    "preview": "Pratinjau",
+    "preview_fit": "Sesuaikan dengan jendela",
+    "preview_actual": "Ukuran asli",
+    "preview_open": "Buka di tab baru",
+    "preview_prev": "Gambar sebelumnya",
+    "preview_next": "Gambar berikutnya",
+    "preview_loading": "Memuat gambar…",
+    "preview_failed": "Tidak dapat membuka berkas ini",
+    "preview_play": "Putar",
+    "current_name": "Nama saat ini",
+    "info": "Info",
+    "info_title": "Informasi item",
+    "info_type": "Jenis",
+    "info_size": "Ruang terpakai",
+    "info_contents": "Isi",
+    "info_files": "berkas",
+    "info_folders": "folder",
+    "info_created": "Dibuat",
+    "info_modified": "Diubah",
+    "info_accessed": "Diakses",
+    "info_permission": "Izin",
+    "info_path": "Lokasi",
+    "info_unknown": "Tidak diketahui",
+    "info_loading": "Membaca detail…",
+    "read_only": "hanya baca",
+    "read_write": "baca/tulis",
+    "overwrite_hint": "Catatan: berkas dengan nama yang sama akan ditimpa.",
+    "unsupported_edit": "Format berkas ini tidak dapat diedit sebagai teks.",
+    "saved": "Tersimpan",
+    "saved_error": "Gagal menyimpan",
+    "request_failed": "Permintaan gagal",
+    "no_files": "Pilih berkas terlebih dahulu",
+    "version": "Versi",
+    "author": "Penulis",
+    "link": "Tautan proyek",
+    "unsaved": "Ada perubahan yang belum disimpan. Buang?",
+    "new_name": "Nama baru untuk {type}",
+    "upload_success": "{success} dari {total} berkas diunggah",
+    "download_confirm": "Unduh “{name}”?",
+    "download_confirm_folder": "Unduh “{name}”? Akan dikemas sebagai zip terlebih dahulu.",
+    "delete_confirm": "Hapus “{name}”? Tindakan ini tidak dapat dibatalkan.",
+    "items": "{count} berkas"
+  }
+}

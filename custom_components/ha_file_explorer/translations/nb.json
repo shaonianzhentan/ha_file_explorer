@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Kun synlig for administratorer"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Kun én instans tillatt."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Administratorrettigheter påkrevd"
+    },
+    "path_outside_config": {
+      "message": "Stien er utenfor Home Assistant-konfigurasjonsmappen"
+    },
+    "file_not_found": {
+      "message": "Filen ble ikke funnet"
+    },
+    "dir_not_found": {
+      "message": "Mappen ble ikke funnet"
+    },
+    "format_not_supported": {
+      "message": "Dette filformatet kan ikke forhåndsvises online"
+    },
+    "video_too_large": {
+      "message": "Videoen overstiger 100 MB, last den ned for å spille av"
+    },
+    "image_too_large": {
+      "message": "Bildet overstiger 32 MB, last det ned for å se"
+    },
+    "invalid_domain": {
+      "message": "Ugyldig integrasjonsdomene"
+    },
+    "no_local_brand": {
+      "message": "Ingen lokalt merkebilde funnet"
+    },
+    "unknown_action": {
+      "message": "Ukjent handling"
+    },
+    "read_failed": {
+      "message": "Lesing mislyktes: {err}"
+    },
+    "invalid_params": {
+      "message": "Ugyldige parametre"
+    },
+    "name_exists": {
+      "message": "Et element med dette navnet finnes allerede"
+    },
+    "create_success": {
+      "message": "Opprettet"
+    },
+    "cannot_overwrite_root": {
+      "message": "Kan ikke overskrive konfigurasjonsrotmappen"
+    },
+    "operation_success": {
+      "message": "Handling fullført"
+    },
+    "operation_failed": {
+      "message": "Handling mislyktes: {err}"
+    },
+    "no_file_received": {
+      "message": "Ingen fil mottatt"
+    },
+    "upload_success": {
+      "message": "Opplastet"
+    },
+    "upload_failed": {
+      "message": "Opplasting mislyktes: {err}"
+    },
+    "save_success": {
+      "message": "Lagret"
+    },
+    "save_failed": {
+      "message": "Lagring mislyktes: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Kan ikke slette konfigurasjonsrotmappen"
+    },
+    "delete_success": {
+      "message": "Slettet"
+    },
+    "delete_failed": {
+      "message": "Sletting mislyktes: {err}"
+    }
+  },
+  "common": {
+    "title": "Filutforsker",
+    "file": "fil",
+    "folder": "mappe",
+    "files": "Filer",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Overmappe",
+    "refresh": "Oppdater",
+    "grid_view": "Fliser",
+    "list_view": "Liste",
+    "filter_placeholder": "Filtrer etter navn",
+    "search_placeholder": "Søk etter filer",
+    "clear_search": "Tøm søk",
+    "show_hide_sidebar": "Vis/skjul Home Assistant-sidefeltet",
+    "hint_touch": "Åpne menyen til en fil for å redigere, forhåndsvise, laste ned, gi nytt navn eller slette den.",
+    "more_options": "Flere valg",
+    "loading": "Laster…",
+    "load_failed": "Kunne ikke laste mappen",
+    "retry": "Prøv igjen",
+    "no_results": "Ingen treff",
+    "view_options": "Visningsvalg",
+    "show_size": "Vis filstørrelse",
+    "show_time": "Vis endringsdato",
+    "drop_hint": "Slipp for å laste opp til denne mappen",
+    "confirm_upload": "Bekreft opplasting",
+    "queue_title": "Opplastingskø ({count})",
+    "queue_added": "{added} lagt til, {total} i køen",
+    "queue_folder_meta": "{files} filer · {size}",
+    "queue_total": "{rows} elementer · {size}",
+    "queue_upload": "Last opp alle",
+    "queue_clear": "Tøm",
+    "queue_progress": "Laster opp {done}/{total}",
+    "queue_open": "Opplastingskø ({count})",
+    "folder_unreadable": "Denne nettleseren utvidet ikke mappen som ble trukket inn. Bruk ⋯ → Last opp mappe for å velge den.",
+    "folder_unreadable_some": "Hoppet over {count} uleselige mapper. Bruk ⋯ → Last opp mappe.",
+    "remove": "Fjern",
+    "upload_target": "Mål",
+    "upload": "Last opp",
+    "upload_total": "{total} filer · {size}",
+    "empty_hint": "Ingen filer i denne mappen. Bruk knappene ovenfor for å opprette eller laste opp.",
+    "empty_files": "Ingen filer",
+    "new_file": "Ny fil",
+    "new_folder": "Ny mappe",
+    "upload_files": "Last opp filer",
+    "upload_folder": "Last opp mappe",
+    "download_folder": "Last ned mappe",
+    "rename_folder": "Gi mappen nytt navn",
+    "delete_folder": "Slett mappe",
+    "open": "Åpne",
+    "save": "Lagre",
+    "format": "Formater",
+    "format_done": "Formatert",
+    "format_no_change": "Allerede riktig formatert",
+    "format_unsupported": "Ingen formatter for denne filtypen",
+    "lint_ok": "Syntaks OK",
+    "lint_py_ok": "Mellomrom OK",
+    "lint_issues_one": "{count} hint",
+    "lint_issues_other": "{count} hints",
+    "lint_line": "Linje {line}: {message}",
+    "lint_syntax": "ugyldig: {message}",
+    "lint_tab_indent": "tab brukt til innrykk (formatering erstatter det med mellomrom)",
+    "lint_trailing_space": "mellomrom på slutten av linjen",
+    "lint_quote": "uklukkede anførselstegn",
+    "lint_odd_indent": "innrykk {indent} er ikke et multiplum av 2",
+    "lint_no_colon_space": "manglende mellomrom etter „{key}:“",
+    "lint_duplicate_key": "nøkkel „{key}“ er duplisert (først på linje {line})",
+    "lint_final_newline": "ingen linjeskift på slutten av filen",
+    "lint_mixed_indent": "tab og mellomrom blandet i innrykket (formatering endrer det ikke)",
+    "cancel": "Avbryt",
+    "confirm": "Bekreft",
+    "close": "Lukk",
+    "rename": "Gi nytt navn",
+    "delete": "Slett",
+    "edit": "Rediger",
+    "download": "Last ned",
+    "preview": "Forhåndsvisning",
+    "preview_fit": "Tilpass til vinduet",
+    "preview_actual": "Faktisk størrelse",
+    "preview_open": "Åpne i ny fane",
+    "preview_prev": "Forrige bilde",
+    "preview_next": "Neste bilde",
+    "preview_loading": "Laster bilde…",
+    "preview_failed": "Kunne ikke åpne denne filen",
+    "preview_play": "Spill av",
+    "current_name": "Nåværende navn",
+    "info": "Info",
+    "info_title": "Elementinformasjon",
+    "info_type": "Type",
+    "info_size": "Brukt plass",
+    "info_contents": "Innhold",
+    "info_files": "filer",
+    "info_folders": "mapper",
+    "info_created": "Opprettet",
+    "info_modified": "Endret",
+    "info_accessed": "Åpnet",
+    "info_permission": "Rettigheter",
+    "info_path": "Plassering",
+    "info_unknown": "Ukjent",
+    "info_loading": "Leser detaljer…",
+    "read_only": "kun lesing",
+    "read_write": "les/skriv",
+    "overwrite_hint": "Merk: filer med samme navn blir overskrevet.",
+    "unsupported_edit": "Dette filformatet kan ikke redigeres som tekst.",
+    "saved": "Lagret",
+    "saved_error": "Lagring mislyktes",
+    "request_failed": "Forespørsel mislyktes",
+    "no_files": "Velg filer først",
+    "version": "Versjon",
+    "author": "Forfatter",
+    "link": "Prosjektlenke",
+    "unsaved": "Du har ulagrede endringer. Kast dem?",
+    "new_name": "Nytt navn for {type}",
+    "upload_success": "{success} av {total} filer lastet opp",
+    "download_confirm": "Laste ned „{name}“?",
+    "download_confirm_folder": "Laste ned „{name}“? Den pakkes først som zip.",
+    "delete_confirm": "Slette „{name}“? Dette kan ikke angres.",
+    "items": "{count} filer"
+  }
+}

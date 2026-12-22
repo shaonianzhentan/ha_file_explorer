@@ -1,94 +1,213 @@
 {
-    "title": "文件管理器",
-    "config": {
-        "step": {
-            "user": {
-                "description": "",
-                "data": {
-                    "require_admin": "仅管理员可见"
-                }
-            }
-        },
-        "error": {},
-        "abort": {
-            "single_instance_allowed": "仅允许单个配置."
+  "title": "文件管理器",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "仅管理员可见"
         }
+      }
     },
-    "exceptions": {
-        "admin_required": {
-            "message": "需要管理员权限"
-        },
-        "path_outside_config": {
-            "message": "路径不在 Home Assistant 配置目录内"
-        },
-        "file_not_found": {
-            "message": "文件不存在"
-        },
-        "dir_not_found": {
-            "message": "目录不存在"
-        },
-        "format_not_supported": {
-            "message": "该文件格式不支持在线预览"
-        },
-        "video_too_large": {
-            "message": "视频超过 100 MB，请下载后播放"
-        },
-        "image_too_large": {
-            "message": "图片超过 32 MB，请下载后查看"
-        },
-        "invalid_domain": {
-            "message": "域名不合法"
-        },
-        "no_local_brand": {
-            "message": "没有本地品牌图"
-        },
-        "unknown_action": {
-            "message": "未知操作"
-        },
-        "read_failed": {
-            "message": "读取失败：{err}"
-        },
-        "invalid_params": {
-            "message": "参数错误"
-        },
-        "name_exists": {
-            "message": "已存在相同名称"
-        },
-        "create_success": {
-            "message": "创建成功"
-        },
-        "cannot_overwrite_root": {
-            "message": "不能覆盖配置根目录"
-        },
-        "operation_success": {
-            "message": "操作成功"
-        },
-        "operation_failed": {
-            "message": "操作失败：{err}"
-        },
-        "no_file_received": {
-            "message": "没有收到文件"
-        },
-        "upload_success": {
-            "message": "上传成功"
-        },
-        "upload_failed": {
-            "message": "上传失败：{err}"
-        },
-        "save_success": {
-            "message": "保存成功"
-        },
-        "save_failed": {
-            "message": "保存失败：{err}"
-        },
-        "cannot_delete_root": {
-            "message": "不能删除配置根目录"
-        },
-        "delete_success": {
-            "message": "删除成功"
-        },
-        "delete_failed": {
-            "message": "删除失败：{err}"
-        }
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "仅允许单个配置."
     }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "需要管理员权限"
+    },
+    "path_outside_config": {
+      "message": "路径不在 Home Assistant 配置目录内"
+    },
+    "file_not_found": {
+      "message": "文件不存在"
+    },
+    "dir_not_found": {
+      "message": "目录不存在"
+    },
+    "format_not_supported": {
+      "message": "该文件格式不支持在线预览"
+    },
+    "video_too_large": {
+      "message": "视频超过 100 MB，请下载后播放"
+    },
+    "image_too_large": {
+      "message": "图片超过 32 MB，请下载后查看"
+    },
+    "invalid_domain": {
+      "message": "域名不合法"
+    },
+    "no_local_brand": {
+      "message": "没有本地品牌图"
+    },
+    "unknown_action": {
+      "message": "未知操作"
+    },
+    "read_failed": {
+      "message": "读取失败：{err}"
+    },
+    "invalid_params": {
+      "message": "参数错误"
+    },
+    "name_exists": {
+      "message": "已存在相同名称"
+    },
+    "create_success": {
+      "message": "创建成功"
+    },
+    "cannot_overwrite_root": {
+      "message": "不能覆盖配置根目录"
+    },
+    "operation_success": {
+      "message": "操作成功"
+    },
+    "operation_failed": {
+      "message": "操作失败：{err}"
+    },
+    "no_file_received": {
+      "message": "没有收到文件"
+    },
+    "upload_success": {
+      "message": "上传成功"
+    },
+    "upload_failed": {
+      "message": "上传失败：{err}"
+    },
+    "save_success": {
+      "message": "保存成功"
+    },
+    "save_failed": {
+      "message": "保存失败：{err}"
+    },
+    "cannot_delete_root": {
+      "message": "不能删除配置根目录"
+    },
+    "delete_success": {
+      "message": "删除成功"
+    },
+    "delete_failed": {
+      "message": "删除失败：{err}"
+    }
+  },
+  "common": {
+    "title": "文件管理",
+    "file": "文件",
+    "folder": "文件夹",
+    "files": "文件",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "上一级",
+    "refresh": "刷新",
+    "grid_view": "平铺",
+    "list_view": "列表",
+    "filter_placeholder": "按名称筛选",
+    "search_placeholder": "搜索文件",
+    "clear_search": "清除搜索",
+    "show_hide_sidebar": "显示/隐藏 Home Assistant 侧边栏",
+    "hint_touch": "点击文件行右侧菜单可编辑、预览、下载、重命名或删除。",
+    "more_options": "更多选项",
+    "loading": "加载中…",
+    "load_failed": "目录加载失败",
+    "retry": "重试",
+    "no_results": "没有匹配的项目",
+    "view_options": "查看方式",
+    "show_size": "显示文件大小",
+    "show_time": "显示修改时间",
+    "drop_hint": "松手即可上传到当前文件夹",
+    "confirm_upload": "确认上传",
+    "queue_title": "上传队列（{count}）",
+    "queue_added": "已加入 {added} 项，队列共 {total} 项",
+    "queue_folder_meta": "{files} 个文件 · {size}",
+    "queue_total": "共 {rows} 项 · {size}",
+    "queue_upload": "全部上传",
+    "queue_clear": "清空队列",
+    "queue_progress": "正在上传 {done}/{total}",
+    "queue_open": "上传队列（{count}）",
+    "folder_unreadable": "这个浏览器没有把拖入的文件夹展开。请改用 ⋯ → 上传文件夹 选择该文件夹。",
+    "folder_unreadable_some": "已跳过 {count} 个无法读取的文件夹，请用 ⋯ → 上传文件夹。",
+    "remove": "移除",
+    "upload_target": "上传到",
+    "upload": "上传",
+    "upload_total": "共 {total} 个文件 · {size}",
+    "empty_hint": "当前目录下暂无文件，可点击上方按钮新建或上传。",
+    "empty_files": "暂无文件",
+    "new_file": "新建文件",
+    "new_folder": "新建文件夹",
+    "upload_files": "上传文件",
+    "upload_folder": "上传文件夹",
+    "download_folder": "下载文件夹",
+    "rename_folder": "重命名文件夹",
+    "delete_folder": "删除文件夹",
+    "open": "打开",
+    "save": "保存",
+    "format": "格式化",
+    "format_done": "已格式化",
+    "format_no_change": "格式已经是规范的",
+    "format_unsupported": "这种文件类型不支持格式化",
+    "lint_ok": "格式正常",
+    "lint_py_ok": "空白正常",
+    "lint_issues_one": "{count} 处提示",
+    "lint_issues_other": "{count} 处提示",
+    "lint_line": "第 {line} 行：{message}",
+    "lint_syntax": "格式有问题（{message}）",
+    "lint_tab_indent": "缩进里用了 tab（格式化会换成空格）",
+    "lint_trailing_space": "行尾有多余空格",
+    "lint_quote": "引号没有成对闭合",
+    "lint_odd_indent": "缩进 {indent} 空格不是 2 的倍数",
+    "lint_no_colon_space": "“{key}:” 后面少了空格",
+    "lint_duplicate_key": "键 “{key}” 重复（首次在第 {line} 行）",
+    "lint_final_newline": "文件末尾缺少换行",
+    "lint_mixed_indent": "缩进里 tab 和空格混用（格式化不会动缩进）",
+    "cancel": "取消",
+    "confirm": "确定",
+    "close": "关闭",
+    "rename": "重命名",
+    "delete": "删除",
+    "edit": "编辑",
+    "download": "下载",
+    "preview": "预览",
+    "preview_fit": "适应窗口",
+    "preview_actual": "原始大小",
+    "preview_open": "新窗口打开",
+    "preview_prev": "上一张",
+    "preview_next": "下一张",
+    "preview_loading": "图片加载中…",
+    "preview_failed": "文件无法预览",
+    "preview_play": "播放",
+    "current_name": "当前名称",
+    "info": "信息",
+    "info_title": "文件信息",
+    "info_type": "类型",
+    "info_size": "占用空间",
+    "info_contents": "内容",
+    "info_files": "个文件",
+    "info_folders": "个文件夹",
+    "info_created": "创建时间",
+    "info_modified": "修改时间",
+    "info_accessed": "访问时间",
+    "info_permission": "权限",
+    "info_path": "位置",
+    "info_unknown": "未知",
+    "info_loading": "正在读取信息…",
+    "read_only": "只读",
+    "read_write": "可读可写",
+    "overwrite_hint": "注意：相同名称的文件会被覆盖。",
+    "unsupported_edit": "该文件格式不支持文本编辑。",
+    "saved": "保存成功",
+    "saved_error": "保存失败",
+    "request_failed": "请求失败",
+    "no_files": "请先选择文件",
+    "version": "版本",
+    "author": "作者",
+    "link": "项目链接",
+    "unsaved": "有未保存的修改，确定放弃吗？",
+    "new_name": "新{type}名称",
+    "upload_success": "成功上传 {success} 个文件，共 {total} 个",
+    "download_confirm": "确定下载【{name}】？",
+    "download_confirm_folder": "确定下载文件夹【{name}】？会先打包成 zip。",
+    "delete_confirm": "确定删除【{name}】？此操作不可恢复。",
+    "items": "{count} 个文件"
+  }
 }

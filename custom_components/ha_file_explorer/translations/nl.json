@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Alleen zichtbaar voor beheerders"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Slechts één instantie toegestaan."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Beheerdersrechten vereist"
+    },
+    "path_outside_config": {
+      "message": "Het pad ligt buiten de configuratiemap van Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Bestand niet gevonden"
+    },
+    "dir_not_found": {
+      "message": "Map niet gevonden"
+    },
+    "format_not_supported": {
+      "message": "Dit bestandsformaat kan niet online worden weergegeven"
+    },
+    "video_too_large": {
+      "message": "Video groter dan 100 MB, download deze om af te spelen"
+    },
+    "image_too_large": {
+      "message": "Afbeelding groter dan 32 MB, download deze om te bekijken"
+    },
+    "invalid_domain": {
+      "message": "Ongeldig integratiedomein"
+    },
+    "no_local_brand": {
+      "message": "Geen lokale merkafbeelding gevonden"
+    },
+    "unknown_action": {
+      "message": "Onbekende actie"
+    },
+    "read_failed": {
+      "message": "Lezen mislukt: {err}"
+    },
+    "invalid_params": {
+      "message": "Ongeldige parameters"
+    },
+    "name_exists": {
+      "message": "Er bestaat al een item met deze naam"
+    },
+    "create_success": {
+      "message": "Succesvol aangemaakt"
+    },
+    "cannot_overwrite_root": {
+      "message": "Kan de configuratiehoofdmap niet overschrijven"
+    },
+    "operation_success": {
+      "message": "Bewerking geslaagd"
+    },
+    "operation_failed": {
+      "message": "Bewerking mislukt: {err}"
+    },
+    "no_file_received": {
+      "message": "Geen bestand ontvangen"
+    },
+    "upload_success": {
+      "message": "Succesvol geüpload"
+    },
+    "upload_failed": {
+      "message": "Uploaden mislukt: {err}"
+    },
+    "save_success": {
+      "message": "Succesvol opgeslagen"
+    },
+    "save_failed": {
+      "message": "Opslaan mislukt: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Kan de configuratiehoofdmap niet verwijderen"
+    },
+    "delete_success": {
+      "message": "Succesvol verwijderd"
+    },
+    "delete_failed": {
+      "message": "Verwijderen mislukt: {err}"
+    }
+  },
+  "common": {
+    "title": "Bestandsverkenner",
+    "file": "bestand",
+    "folder": "map",
+    "files": "Bestanden",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Bovenliggende map",
+    "refresh": "Vernieuwen",
+    "grid_view": "Tegels",
+    "list_view": "Lijst",
+    "filter_placeholder": "Filteren op naam",
+    "search_placeholder": "Bestanden zoeken",
+    "clear_search": "Zoekopdracht wissen",
+    "show_hide_sidebar": "Home Assistant-zijbalk tonen/verbergen",
+    "hint_touch": "Open het menu van een bestand om het te bewerken, bekijken, downloaden, hernoemen of verwijderen.",
+    "more_options": "Meer opties",
+    "loading": "Laden…",
+    "load_failed": "Kan deze map niet laden",
+    "retry": "Opnieuw proberen",
+    "no_results": "Geen overeenkomende items",
+    "view_options": "Weergaveopties",
+    "show_size": "Bestandsgrootte tonen",
+    "show_time": "Wijzigingsdatum tonen",
+    "drop_hint": "Laat los om naar deze map te uploaden",
+    "confirm_upload": "Upload bevestigen",
+    "queue_title": "Uploadwachtrij ({count})",
+    "queue_added": "{added} toegevoegd, {total} in de wachtrij",
+    "queue_folder_meta": "{files} bestanden · {size}",
+    "queue_total": "{rows} items · {size}",
+    "queue_upload": "Alles uploaden",
+    "queue_clear": "Wissen",
+    "queue_progress": "Uploaden {done}/{total}",
+    "queue_open": "Uploadwachtrij ({count})",
+    "folder_unreadable": "Deze browser heeft de neergezette map niet uitgepakt. Gebruik ⋯ → Map uploaden om deze te kiezen.",
+    "folder_unreadable_some": "{count} onleesbare map(pen) overgeslagen. Gebruik ⋯ → Map uploaden.",
+    "remove": "Verwijderen",
+    "upload_target": "Bestemming",
+    "upload": "Uploaden",
+    "upload_total": "{total} bestanden · {size}",
+    "empty_hint": "Geen bestanden in deze map. Gebruik de knoppen hierboven om te maken of te uploaden.",
+    "empty_files": "Geen bestanden",
+    "new_file": "Nieuw bestand",
+    "new_folder": "Nieuwe map",
+    "upload_files": "Bestanden uploaden",
+    "upload_folder": "Map uploaden",
+    "download_folder": "Map downloaden",
+    "rename_folder": "Map hernoemen",
+    "delete_folder": "Map verwijderen",
+    "open": "Openen",
+    "save": "Opslaan",
+    "format": "Formatteren",
+    "format_done": "Geformatteerd",
+    "format_no_change": "Al correct geformatteerd",
+    "format_unsupported": "Geen formatter voor dit bestandstype",
+    "lint_ok": "Syntaxis OK",
+    "lint_py_ok": "Spaties OK",
+    "lint_issues_one": "{count} hint",
+    "lint_issues_other": "{count} hints",
+    "lint_line": "Regel {line}: {message}",
+    "lint_syntax": "ongeldig: {message}",
+    "lint_tab_indent": "tab gebruikt voor inspringing (formatteren vervangt door spaties)",
+    "lint_trailing_space": "spaties aan het einde van de regel",
+    "lint_quote": "aanhalingstekens niet gesloten",
+    "lint_odd_indent": "inspringing van {indent} is geen veelvoud van 2",
+    "lint_no_colon_space": "spatie na «{key}:» ontbreekt",
+    "lint_duplicate_key": "sleutel «{key}» dubbel (eerst op regel {line})",
+    "lint_final_newline": "geen nieuwe regel aan het einde van het bestand",
+    "lint_mixed_indent": "tabs en spaties gemengd in inspringing (formatteren wijzigt dit niet)",
+    "cancel": "Annuleren",
+    "confirm": "Bevestigen",
+    "close": "Sluiten",
+    "rename": "Hernoemen",
+    "delete": "Verwijderen",
+    "edit": "Bewerken",
+    "download": "Downloaden",
+    "preview": "Voorbeeld",
+    "preview_fit": "Aan venster aanpassen",
+    "preview_actual": "Werkelijke grootte",
+    "preview_open": "Openen in nieuw tabblad",
+    "preview_prev": "Vorige afbeelding",
+    "preview_next": "Volgende afbeelding",
+    "preview_loading": "Afbeelding laden…",
+    "preview_failed": "Kan dit bestand niet openen",
+    "preview_play": "Afspelen",
+    "current_name": "Huidige naam",
+    "info": "Info",
+    "info_title": "Iteminformatie",
+    "info_type": "Type",
+    "info_size": "Gebruikte ruimte",
+    "info_contents": "Inhoud",
+    "info_files": "bestanden",
+    "info_folders": "mappen",
+    "info_created": "Gemaakt",
+    "info_modified": "Gewijzigd",
+    "info_accessed": "Geopend",
+    "info_permission": "Machtigingen",
+    "info_path": "Locatie",
+    "info_unknown": "Onbekend",
+    "info_loading": "Details lezen…",
+    "read_only": "alleen lezen",
+    "read_write": "lezen/schrijven",
+    "overwrite_hint": "Let op: bestanden met dezelfde naam worden overschreven.",
+    "unsupported_edit": "Dit bestandsformaat kan niet als tekst worden bewerkt.",
+    "saved": "Opgeslagen",
+    "saved_error": "Opslaan mislukt",
+    "request_failed": "Verzoek mislukt",
+    "no_files": "Selecteer eerst bestanden",
+    "version": "Versie",
+    "author": "Auteur",
+    "link": "Projectlink",
+    "unsaved": "U heeft niet-opgeslagen wijzigingen. Verwerpen?",
+    "new_name": "Nieuwe naam voor {type}",
+    "upload_success": "{success} van {total} bestanden geüpload",
+    "download_confirm": "«{name}» downloaden?",
+    "download_confirm_folder": "«{name}» downloaden? Het wordt eerst als zip verpakt.",
+    "delete_confirm": "«{name}» verwijderen? Dit kan niet ongedaan worden gemaakt.",
+    "items": "{count} bestanden"
+  }
+}

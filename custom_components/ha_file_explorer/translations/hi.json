@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "केवल प्रशासक को दिखाई दे"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "केवल एक इंस्टेंस की अनुमति है।"
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "प्रशासक की अनुमति आवश्यक"
+    },
+    "path_outside_config": {
+      "message": "पथ Home Assistant कॉन्फ़िगरेशन निर्देशिका के बाहर है"
+    },
+    "file_not_found": {
+      "message": "फ़ाइल नहीं मिली"
+    },
+    "dir_not_found": {
+      "message": "फ़ोल्डर नहीं मिला"
+    },
+    "format_not_supported": {
+      "message": "इस फ़ाइल प्रकार का ऑनलाइन पूर्वावलोकन नहीं किया जा सकता"
+    },
+    "video_too_large": {
+      "message": "वीडियो 100 MB से अधिक है, चलाने के लिए डाउनलोड करें"
+    },
+    "image_too_large": {
+      "message": "छवि 32 MB से अधिक है, देखने के लिए डाउनलोड करें"
+    },
+    "invalid_domain": {
+      "message": "अमान्य इंटीग्रेशन डोमेन"
+    },
+    "no_local_brand": {
+      "message": "कोई स्थानीय ब्रांड छवि नहीं मिली"
+    },
+    "unknown_action": {
+      "message": "अज्ञात क्रिया"
+    },
+    "read_failed": {
+      "message": "पढ़ना विफल: {err}"
+    },
+    "invalid_params": {
+      "message": "अमान्य पैरामीटर"
+    },
+    "name_exists": {
+      "message": "इस नाम का आइटम पहले से मौजूद है"
+    },
+    "create_success": {
+      "message": "सफलतापूर्वक बनाया गया"
+    },
+    "cannot_overwrite_root": {
+      "message": "कॉन्फ़िगरेशन रूट निर्देशिका को ओवरराइट नहीं किया जा सकता"
+    },
+    "operation_success": {
+      "message": "क्रिया सफल"
+    },
+    "operation_failed": {
+      "message": "क्रिया विफल: {err}"
+    },
+    "no_file_received": {
+      "message": "कोई फ़ाइल प्राप्त नहीं हुई"
+    },
+    "upload_success": {
+      "message": "सफलतापूर्वक अपलोड किया गया"
+    },
+    "upload_failed": {
+      "message": "अपलोड विफल: {err}"
+    },
+    "save_success": {
+      "message": "सफलतापूर्वक सहेजा गया"
+    },
+    "save_failed": {
+      "message": "सहेजना विफल: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "कॉन्फ़िगरेशन रूट निर्देशिका को हटाया नहीं जा सकता"
+    },
+    "delete_success": {
+      "message": "सफलतापूर्वक हटाया गया"
+    },
+    "delete_failed": {
+      "message": "हटाना विफल: {err}"
+    }
+  },
+  "common": {
+    "title": "फ़ाइल प्रबंधक",
+    "file": "फ़ाइल",
+    "folder": "फ़ोल्डर",
+    "files": "फ़ाइलें",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "पेरेंट फ़ोल्डर",
+    "refresh": "रीफ़्रेश",
+    "grid_view": "टाइलें",
+    "list_view": "सूची",
+    "filter_placeholder": "नाम से फ़िल्टर करें",
+    "search_placeholder": "फ़ाइलें खोजें",
+    "clear_search": "खोज साफ़ करें",
+    "show_hide_sidebar": "Home Assistant साइडबार दिखाएँ/छिपाएँ",
+    "hint_touch": "संपादित करने, पूर्वावलोकन करने, डाउनलोड करने, नाम बदलने या हटाने के लिए फ़ाइल का मेन्यू खोलें।",
+    "more_options": "अधिक विकल्प",
+    "loading": "लोड हो रहा है…",
+    "load_failed": "फ़ोल्डर लोड नहीं हो सका",
+    "retry": "फिर से कोशिश करें",
+    "no_results": "कोई मेल खाती आइटम नहीं",
+    "view_options": "दृश्य विकल्प",
+    "show_size": "फ़ाइल आकार दिखाएँ",
+    "show_time": "संशोधित तारीख दिखाएँ",
+    "drop_hint": "इस फ़ोल्डर में अपलोड करने के लिए छोड़ें",
+    "confirm_upload": "अपलोड की पुष्टि करें",
+    "queue_title": "अपलोड क़तार ({count})",
+    "queue_added": "{added} जोड़े गए, क़तार में {total}",
+    "queue_folder_meta": "{files} फ़ाइलें · {size}",
+    "queue_total": "{rows} आइटम · {size}",
+    "queue_upload": "सभी अपलोड करें",
+    "queue_clear": "साफ़ करें",
+    "queue_progress": "अपलोड हो रहा है {done}/{total}",
+    "queue_open": "अपलोड क़तार ({count})",
+    "folder_unreadable": "इस ब्राउज़र ने डाली गई फ़ोल्डर को नहीं खोला। चुनने के लिए ⋯ → फ़ोल्डर अपलोड करें का उपयोग करें।",
+    "folder_unreadable_some": "{count} अयोग्य फ़ोल्डर छोड़े गए। ⋯ → फ़ोल्डर अपलोड करें का उपयोग करें।",
+    "remove": "हटाएँ",
+    "upload_target": "गंतव्य",
+    "upload": "अपलोड",
+    "upload_total": "{total} फ़ाइलें · {size}",
+    "empty_hint": "इस फ़ोल्डर में कोई फ़ाइल नहीं है। बनाने या अपलोड करने के लिए ऊपर के बटन उपयोग करें।",
+    "empty_files": "कोई फ़ाइल नहीं",
+    "new_file": "नई फ़ाइल",
+    "new_folder": "नया फ़ोल्डर",
+    "upload_files": "फ़ाइलें अपलोड करें",
+    "upload_folder": "फ़ोल्डर अपलोड करें",
+    "download_folder": "फ़ोल्डर डाउनलोड करें",
+    "rename_folder": "फ़ोल्डर का नाम बदलें",
+    "delete_folder": "फ़ोल्डर हटाएँ",
+    "open": "खोलें",
+    "save": "सहेजें",
+    "format": "फ़ॉर्मैट",
+    "format_done": "फ़ॉर्मैट किया गया",
+    "format_no_change": "पहले से ठीक फ़ॉर्मैट है",
+    "format_unsupported": "इस फ़ाइल प्रकार के लिए कोई फ़ॉर्मैटर नहीं",
+    "lint_ok": "सिंटैक्स ठीक",
+    "lint_py_ok": "स्पेस ठीक",
+    "lint_issues_one": "{count} संकेत",
+    "lint_issues_other": "{count} संकेत",
+    "lint_line": "पंक्ति {line}: {message}",
+    "lint_syntax": "अमान्य: {message}",
+    "lint_tab_indent": "इंडेंटेशन के लिए टैब इस्तेमाल हुआ (फ़ॉर्मैट इसे स्पेस से बदल देगा)",
+    "lint_trailing_space": "पंक्ति के अंत में स्पेस",
+    "lint_quote": "बंद न हुए उद्धरण चिह्न",
+    "lint_odd_indent": "{indent} इंडेंट 2 का गुणज नहीं है",
+    "lint_no_colon_space": "“{key}:” के बाद स्पेस नहीं है",
+    "lint_duplicate_key": "कुंजी “{key}” दोबारा है (पहली बार पंक्ति {line} में)",
+    "lint_final_newline": "फ़ाइल के अंत में नई पंक्ति नहीं",
+    "lint_mixed_indent": "इंडेंटेशन में टैब और स्पेस मिश्रित (फ़ॉर्मैट इसे नहीं बदलता)",
+    "cancel": "रद्द करें",
+    "confirm": "पुष्टि करें",
+    "close": "बंद करें",
+    "rename": "नाम बदलें",
+    "delete": "हटाएँ",
+    "edit": "संपादित करें",
+    "download": "डाउनलोड",
+    "preview": "पूर्वावलोकन",
+    "preview_fit": "विंडो के अनुकूल",
+    "preview_actual": "वास्तविक आकार",
+    "preview_open": "नए टैब में खोलें",
+    "preview_prev": "पिछली छवि",
+    "preview_next": "अगली छवि",
+    "preview_loading": "छवि लोड हो रही है…",
+    "preview_failed": "यह फ़ाइल नहीं खुल सकी",
+    "preview_play": "चलाएँ",
+    "current_name": "वर्तमान नाम",
+    "info": "जानकारी",
+    "info_title": "आइटम की जानकारी",
+    "info_type": "प्रकार",
+    "info_size": "उपयोग किया गया स्थान",
+    "info_contents": "सामग्री",
+    "info_files": "फ़ाइलें",
+    "info_folders": "फ़ोल्डर",
+    "info_created": "बनाया गया",
+    "info_modified": "संशोधित",
+    "info_accessed": "एक्सेस किया",
+    "info_permission": "अनुमतियाँ",
+    "info_path": "स्थान",
+    "info_unknown": "अज्ञात",
+    "info_loading": "विवरण पढ़ा जा रहा है…",
+    "read_only": "केवल पढ़ने के लिए",
+    "read_write": "पढ़ना/लिखना",
+    "overwrite_hint": "ध्यान दें: समान नाम वाली फ़ाइलें ओवरराइट हो जाएँगी।",
+    "unsupported_edit": "इस फ़ाइल फ़ॉर्मैट को टेक्स्ट के रूप में संपादित नहीं किया जा सकता।",
+    "saved": "सहेजा गया",
+    "saved_error": "सहेजना विफल",
+    "request_failed": "अनुरोध विफल",
+    "no_files": "कृपया पहले फ़ाइलें चुनें",
+    "version": "संस्करण",
+    "author": "लेखक",
+    "link": "प्रोजेक्ट लिंक",
+    "unsaved": "आपके पास असहेजे परिवर्तन हैं। इन्हें खारिज करें?",
+    "new_name": "{type} के लिए नया नाम",
+    "upload_success": "{total} में से {success} फ़ाइलें अपलोड की गईं",
+    "download_confirm": "“{name}” डाउनलोड करें?",
+    "download_confirm_folder": "“{name}” डाउनलोड करें? इसे पहले zip में पैक किया जाएगा।",
+    "delete_confirm": "“{name}” हटाएँ? यह कार्रवाई वापस नहीं की जा सकती।",
+    "items": "{count} फ़ाइलें"
+  }
+}

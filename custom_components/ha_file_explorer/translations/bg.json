@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Видимо само за администратори"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Разрешен е само един екземпляр."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Изисква се администраторско разрешение"
+    },
+    "path_outside_config": {
+      "message": "Пътят е извън конфигурационната папка на Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Файлът не е намерен"
+    },
+    "dir_not_found": {
+      "message": "Папката не е намерена"
+    },
+    "format_not_supported": {
+      "message": "Този формат не може да се прегледа онлайн"
+    },
+    "video_too_large": {
+      "message": "Видеото надвишава 100 MB, изтеглете го за възпроизвеждане"
+    },
+    "image_too_large": {
+      "message": "Изображението надвишава 32 MB, изтеглете го за преглед"
+    },
+    "invalid_domain": {
+      "message": "Невалиден домейн на интеграцията"
+    },
+    "no_local_brand": {
+      "message": "Няма локално изображение на марката"
+    },
+    "unknown_action": {
+      "message": "Неизвестно действие"
+    },
+    "read_failed": {
+      "message": "Четенето се провали: {err}"
+    },
+    "invalid_params": {
+      "message": "Невалидни параметри"
+    },
+    "name_exists": {
+      "message": "Вече има елемент с това име"
+    },
+    "create_success": {
+      "message": "Успешно създадено"
+    },
+    "cannot_overwrite_root": {
+      "message": "Не може да се презапише основната конфигурационна папка"
+    },
+    "operation_success": {
+      "message": "Операцията е успешна"
+    },
+    "operation_failed": {
+      "message": "Операцията се провали: {err}"
+    },
+    "no_file_received": {
+      "message": "Не е получен файл"
+    },
+    "upload_success": {
+      "message": "Успешно качено"
+    },
+    "upload_failed": {
+      "message": "Качването се провали: {err}"
+    },
+    "save_success": {
+      "message": "Успешно запазено"
+    },
+    "save_failed": {
+      "message": "Запазването се провали: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Не може да се изтрие основната конфигурационна папка"
+    },
+    "delete_success": {
+      "message": "Успешно изтрито"
+    },
+    "delete_failed": {
+      "message": "Изтриването се провали: {err}"
+    }
+  },
+  "common": {
+    "title": "Файлов мениджър",
+    "file": "файл",
+    "folder": "папка",
+    "files": "Файлове",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Нагоре",
+    "refresh": "Опресняване",
+    "grid_view": "Плочки",
+    "list_view": "Списък",
+    "filter_placeholder": "Филтриране по име",
+    "search_placeholder": "Търсене на файлове",
+    "clear_search": "Изчистване на търсенето",
+    "show_hide_sidebar": "Показване/скриване на страничната лента на Home Assistant",
+    "hint_touch": "Отворете менюто на файл, за да го редактирате, прегледате, изтеглите, преименувате или изтриете.",
+    "more_options": "Още опции",
+    "loading": "Зареждане…",
+    "load_failed": "Папката не може да се зареди",
+    "retry": "Нов опит",
+    "no_results": "Няма съвпадащи елементи",
+    "view_options": "Опции за изглед",
+    "show_size": "Показване на размер",
+    "show_time": "Показване на дата",
+    "drop_hint": "Пуснете, за да качите в тази папка",
+    "confirm_upload": "Потвърждаване на качването",
+    "queue_title": "Опашка за качване ({count})",
+    "queue_added": "Добавени {added}, общо {total}",
+    "queue_folder_meta": "{files} файла · {size}",
+    "queue_total": "{rows} елемента · {size}",
+    "queue_upload": "Качи всичко",
+    "queue_clear": "Изчистване",
+    "queue_progress": "Качване {done}/{total}",
+    "queue_open": "Опашка за качване ({count})",
+    "folder_unreadable": "Браузърът не разгъна пуснатата папка. Използвайте ⋯ → Качване на папка.",
+    "folder_unreadable_some": "Пропуснати {count} нечетими папки. Използвайте ⋯ → Качване на папка.",
+    "remove": "Премахване",
+    "upload_target": "Местоположение",
+    "upload": "Качване",
+    "upload_total": "{total} файла · {size}",
+    "empty_hint": "В тази папка няма файлове. Използвайте бутоните по-горе за създаване или качване.",
+    "empty_files": "Няма файлове",
+    "new_file": "Нов файл",
+    "new_folder": "Нова папка",
+    "upload_files": "Качване на файлове",
+    "upload_folder": "Качване на папка",
+    "download_folder": "Изтегляне на папка",
+    "rename_folder": "Преименуване на папка",
+    "delete_folder": "Изтриване на папка",
+    "open": "Отваряне",
+    "save": "Запазване",
+    "format": "Форматиране",
+    "format_done": "Форматирано",
+    "format_no_change": "Вече е правилно форматирано",
+    "format_unsupported": "Няма форматер за този тип файл",
+    "lint_ok": "Синтаксисът е наред",
+    "lint_py_ok": "Интервалите са наред",
+    "lint_issues_one": "{count} забележка",
+    "lint_issues_other": "{count} забележки",
+    "lint_line": "Ред {line}: {message}",
+    "lint_syntax": "невалидно: {message}",
+    "lint_tab_indent": "използван е таб за отстъп (форматирането го заменя с интервали)",
+    "lint_trailing_space": "интервали в края на реда",
+    "lint_quote": "незатворени кавички",
+    "lint_odd_indent": "отстъпът {indent} не е кратен на 2",
+    "lint_no_colon_space": "липсва интервал след „{key}:“",
+    "lint_duplicate_key": "ключът „{key}“ се повтаря (първо на ред {line})",
+    "lint_final_newline": "няма нов ред в края на файла",
+    "lint_mixed_indent": "табове и интервали са смесени в отстъпа (форматирането не ги променя)",
+    "cancel": "Отказ",
+    "confirm": "Потвърждение",
+    "close": "Затваряне",
+    "rename": "Преименуване",
+    "delete": "Изтриване",
+    "edit": "Редактиране",
+    "download": "Изтегляне",
+    "preview": "Преглед",
+    "preview_fit": "Според прозореца",
+    "preview_actual": "Реален размер",
+    "preview_open": "Отваряне в нов раздел",
+    "preview_prev": "Предишна снимка",
+    "preview_next": "Следваща снимка",
+    "preview_loading": "Зареждане на снимка…",
+    "preview_failed": "Файлът не може да се отвори",
+    "preview_play": "Възпроизвеждане",
+    "current_name": "Текущо име",
+    "info": "Информация",
+    "info_title": "Информация за елемента",
+    "info_type": "Тип",
+    "info_size": "Заето място",
+    "info_contents": "Съдържание",
+    "info_files": "файла",
+    "info_folders": "папки",
+    "info_created": "Създаден",
+    "info_modified": "Променен",
+    "info_accessed": "Достъпен",
+    "info_permission": "Права",
+    "info_path": "Местоположение",
+    "info_unknown": "Неизвестно",
+    "info_loading": "Четене на данни…",
+    "read_only": "само за четене",
+    "read_write": "четене/запис",
+    "overwrite_hint": "Забележка: файлове със същото име ще бъдат презаписани.",
+    "unsupported_edit": "Този формат не може да се редактира като текст.",
+    "saved": "Запазено",
+    "saved_error": "Запазването се провали",
+    "request_failed": "Заявката се провали",
+    "no_files": "Първо изберете файлове",
+    "version": "Версия",
+    "author": "Автор",
+    "link": "Линк към проекта",
+    "unsaved": "Имате незапазени промени. Да ги изхвърлите ли?",
+    "new_name": "Ново име за {type}",
+    "upload_success": "Качени {success} от {total} файла",
+    "download_confirm": "Да се изтегли ли „{name}“?",
+    "download_confirm_folder": "Да се изтегли ли „{name}“? Първо ще бъде опаковано в zip.",
+    "delete_confirm": "Да се изтрие ли „{name}“? Това не може да се отмени.",
+    "items": "{count} файла"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Yn weladwy i weinyddwyr yn unig"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Dim ond un enghraifft a ganiateir."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Angen caniatâd gweinyddwr"
+    },
+    "path_outside_config": {
+      "message": "Mae'r llwybr y tu allan i gyfeiriadur ffurfweddu Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Ffeil heb ei chanfod"
+    },
+    "dir_not_found": {
+      "message": "Cyfeiriadur heb ei ganfod"
+    },
+    "format_not_supported": {
+      "message": "Ni ellir rhagolwg y fformat ffeil hwn ar-lein"
+    },
+    "video_too_large": {
+      "message": "Mae'r fideo dros 100 MB, lawrlwythwch ef i'w chwarae"
+    },
+    "image_too_large": {
+      "message": "Mae'r ddelwedd dros 32 MB, lawrlwythwch hi i'w gweld"
+    },
+    "invalid_domain": {
+      "message": "Parth integreiddio annilys"
+    },
+    "no_local_brand": {
+      "message": "Dim delwedd brand leol wedi'i chanfod"
+    },
+    "unknown_action": {
+      "message": "Gweithred anhysbys"
+    },
+    "read_failed": {
+      "message": "Methodd darllen: {err}"
+    },
+    "invalid_params": {
+      "message": "Paramedrau annilys"
+    },
+    "name_exists": {
+      "message": "Mae eitem â'r un enw eisoes yn bodoli"
+    },
+    "create_success": {
+      "message": "Wedi'i greu'n llwyddiannus"
+    },
+    "cannot_overwrite_root": {
+      "message": "Ni ellir trosysgrifo gwreiddgyff y ffurfweddiad"
+    },
+    "operation_success": {
+      "message": "Gweithrediad llwyddiannus"
+    },
+    "operation_failed": {
+      "message": "Methodd y gweithrediad: {err}"
+    },
+    "no_file_received": {
+      "message": "Dim ffeil wedi'i derbyn"
+    },
+    "upload_success": {
+      "message": "Wedi'i lwytho'n llwyddiannus"
+    },
+    "upload_failed": {
+      "message": "Methodd y lwytho: {err}"
+    },
+    "save_success": {
+      "message": "Wedi'i gadw'n llwyddiannus"
+    },
+    "save_failed": {
+      "message": "Methodd cadw: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Ni ellir dileu gwreiddgyff y ffurfweddiad"
+    },
+    "delete_success": {
+      "message": "Wedi'i ddileu'n llwyddiannus"
+    },
+    "delete_failed": {
+      "message": "Methodd dileu: {err}"
+    }
+  },
+  "common": {
+    "title": "Archwiliwr Ffeiliau",
+    "file": "ffeil",
+    "folder": "ffolder",
+    "files": "Ffeiliau",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Ffolder rhiant",
+    "refresh": "Adnewyddu",
+    "grid_view": "Teils",
+    "list_view": "Rhestr",
+    "filter_placeholder": "Hidlo yn ôl enw",
+    "search_placeholder": "Chwilio am ffeiliau",
+    "clear_search": "Clirio'r chwiliad",
+    "show_hide_sidebar": "Dangos/cuddio bar ochr Home Assistant",
+    "hint_touch": "Agorwch ddewislen ffeil i'w golygu, ei rhagolwg, ei lawrlwytho, ei hailenwi neu ei dileu.",
+    "more_options": "Mwy o opsiynau",
+    "loading": "Llwytho…",
+    "load_failed": "Methu llwytho'r ffolder hwn",
+    "retry": "Rhowch gynnig arall",
+    "no_results": "Dim eitemau sy'n cyfateb",
+    "view_options": "Opsiynau gwylio",
+    "show_size": "Dangos maint y ffeil",
+    "show_time": "Dangos dyddiad addasu",
+    "drop_hint": "Rhyddhewch i lwytho i'r ffolder hwn",
+    "confirm_upload": "Cadarnhau'r lwytho",
+    "queue_title": "Ciwb lwytho ({count})",
+    "queue_added": "{added} wedi'i ychwanegu, {total} yn y ciwb",
+    "queue_folder_meta": "{files} ffeil · {size}",
+    "queue_total": "{rows} eitem · {size}",
+    "queue_upload": "Llwytho popeth",
+    "queue_clear": "Clirio",
+    "queue_progress": "Llwytho {done}/{total}",
+    "queue_open": "Ciwb lwytho ({count})",
+    "folder_unreadable": "Nid oedd y porwr yn gallu agor y ffolder a lusgwyd. Defnyddiwch ⋯ → Llwytho ffolder i'w ddewis.",
+    "folder_unreadable_some": "Hepgorwyd {count} ffolder(au) na ellid eu darllen. Defnyddiwch ⋯ → Llwytho ffolder.",
+    "remove": "Dileu",
+    "upload_target": "Cyrchfan",
+    "upload": "Llwytho",
+    "upload_total": "{total} ffeil · {size}",
+    "empty_hint": "Dim ffeiliau yn y ffolder hwn. Defnyddiwch y botymau uchod i greu neu lwytho.",
+    "empty_files": "Dim ffeiliau",
+    "new_file": "Ffeil newydd",
+    "new_folder": "Ffolder newydd",
+    "upload_files": "Llwytho ffeiliau",
+    "upload_folder": "Llwytho ffolder",
+    "download_folder": "Lawrlwytho ffolder",
+    "rename_folder": "Ailenwi ffolder",
+    "delete_folder": "Dileu ffolder",
+    "open": "Agor",
+    "save": "Cadw",
+    "format": "Fformatio",
+    "format_done": "Wedi'i fformatio",
+    "format_no_change": "Eisoes mewn siâp",
+    "format_unsupported": "Dim fformatiwr ar gyfer y math hwn o ffeil",
+    "lint_ok": "Cystrawen IAWN",
+    "lint_py_ok": "Bylchau IAWN",
+    "lint_issues_one": "{count} awgrym",
+    "lint_issues_other": "{count} awgrym",
+    "lint_line": "Llinell {line}: {message}",
+    "lint_syntax": "ddim yn ddilys: {message}",
+    "lint_tab_indent": "tab a ddefnyddiwyd ar gyfer mewnoli (mae fformatio'n ei droi'n ofod)",
+    "lint_trailing_space": "bylchau ar ddiwedd y llinell",
+    "lint_quote": "dyfynnodau anghytbwys",
+    "lint_odd_indent": "mewnoliad o {indent} ddim yn lluosog o 2",
+    "lint_no_colon_space": "collwyd gofod ar ôl \"{key}:\"",
+    "lint_duplicate_key": "allwedd ddyblyg \"{key}\" (gyntaf ar linell {line})",
+    "lint_final_newline": "dim llinell newydd ar ddiwedd y ffeil",
+    "lint_mixed_indent": "tabiau a bylchau wedi'u cymysgu mewn mewnoliad (ddim yn newid hynny)",
+    "cancel": "Diddymu",
+    "confirm": "Cadarnhau",
+    "close": "Cau",
+    "rename": "Ailenwi",
+    "delete": "Dileu",
+    "edit": "Golygu",
+    "download": "Lawrlwytho",
+    "preview": "Rhagolwg",
+    "preview_fit": "Ffitio i'r ffenestr",
+    "preview_actual": "Maint gwirioneddol",
+    "preview_open": "Agor mewn tab newydd",
+    "preview_prev": "Delwedd flaenorol",
+    "preview_next": "Delwedd nesaf",
+    "preview_loading": "Llwytho delwedd…",
+    "preview_failed": "Methu agor y ffeil hon",
+    "preview_play": "Chwarae",
+    "current_name": "Enw cyfredol",
+    "info": "Gwybodaeth",
+    "info_title": "Gwybodaeth am eitem",
+    "info_type": "Math",
+    "info_size": "Lle a ddefnyddiwyd",
+    "info_contents": "Cynnwys",
+    "info_files": "ffeiliau",
+    "info_folders": "ffolderi",
+    "info_created": "Wedi'i greu",
+    "info_modified": "Wedi'i addasu",
+    "info_accessed": "Wedi'i agor",
+    "info_permission": "Caniatâd",
+    "info_path": "Lleoliad",
+    "info_unknown": "Anhysbys",
+    "info_loading": "Darllen manylion…",
+    "read_only": "Darllen yn unig",
+    "read_write": "darllen/ysgrifennu",
+    "overwrite_hint": "Nodyn: bydd ffeiliau â'r un enw yn cael eu throsysgrifo.",
+    "unsupported_edit": "Ni ellir golygu'r fformat ffeil hwn fel testun.",
+    "saved": "Wedi'i gadw",
+    "saved_error": "Methodd cadw",
+    "request_failed": "Methodd y cais",
+    "no_files": "Dewiswch ffeiliau yn gyntaf",
+    "version": "Fersiwn",
+    "author": "Awdur",
+    "link": "Dolenni i'r prosiect",
+    "unsaved": "Mae gennych newidiadau heb eu cadw. Gwaredu ohonynt?",
+    "new_name": "Enw newydd ar gyfer {type}",
+    "upload_success": "Llwythwyd {success} o {total} ffeil",
+    "download_confirm": "Lawrlwytho \"{name}\"?",
+    "download_confirm_folder": "Lawrlwytho \"{name}\"? Caiff ei becynnu i zip yn gyntaf.",
+    "delete_confirm": "Dileu \"{name}\"? Ni ellir dadwneud hyn.",
+    "items": "{count} ffeil"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Visibile solo agli amministratori"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "È consentita una sola istanza."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Richiesti permessi di amministratore"
+    },
+    "path_outside_config": {
+      "message": "Il percorso è fuori dalla directory di configurazione di Home Assistant"
+    },
+    "file_not_found": {
+      "message": "File non trovato"
+    },
+    "dir_not_found": {
+      "message": "Cartella non trovata"
+    },
+    "format_not_supported": {
+      "message": "Questo formato di file non può essere visualizzato online"
+    },
+    "video_too_large": {
+      "message": "Il video supera i 100 MB, scaricalo per riprodurlo"
+    },
+    "image_too_large": {
+      "message": "L’immagine supera i 32 MB, scaricala per visualizzarla"
+    },
+    "invalid_domain": {
+      "message": "Dominio di integrazione non valido"
+    },
+    "no_local_brand": {
+      "message": "Nessuna immagine del marchio locale trovata"
+    },
+    "unknown_action": {
+      "message": "Azione sconosciuta"
+    },
+    "read_failed": {
+      "message": "Lettura non riuscita: {err}"
+    },
+    "invalid_params": {
+      "message": "Parametri non validi"
+    },
+    "name_exists": {
+      "message": "Esiste già un elemento con questo nome"
+    },
+    "create_success": {
+      "message": "Creato con successo"
+    },
+    "cannot_overwrite_root": {
+      "message": "Impossibile sovrascrivere la directory radice di configurazione"
+    },
+    "operation_success": {
+      "message": "Operazione riuscita"
+    },
+    "operation_failed": {
+      "message": "Operazione non riuscita: {err}"
+    },
+    "no_file_received": {
+      "message": "Nessun file ricevuto"
+    },
+    "upload_success": {
+      "message": "Caricamento riuscito"
+    },
+    "upload_failed": {
+      "message": "Caricamento non riuscito: {err}"
+    },
+    "save_success": {
+      "message": "Salvato con successo"
+    },
+    "save_failed": {
+      "message": "Salvataggio non riuscito: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Impossibile eliminare la directory radice di configurazione"
+    },
+    "delete_success": {
+      "message": "Eliminato con successo"
+    },
+    "delete_failed": {
+      "message": "Eliminazione non riuscita: {err}"
+    }
+  },
+  "common": {
+    "title": "Esplora file",
+    "file": "file",
+    "folder": "cartella",
+    "files": "File",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Cartella superiore",
+    "refresh": "Aggiorna",
+    "grid_view": "Riquadri",
+    "list_view": "Elenco",
+    "filter_placeholder": "Filtra per nome",
+    "search_placeholder": "Cerca file",
+    "clear_search": "Cancella ricerca",
+    "show_hide_sidebar": "Mostra/nascondi la barra laterale di Home Assistant",
+    "hint_touch": "Apri il menu di un file per modificarlo, visualizzarlo, scaricarlo, rinominarlo o eliminarlo.",
+    "more_options": "Altre opzioni",
+    "loading": "Caricamento…",
+    "load_failed": "Impossibile caricare la cartella",
+    "retry": "Riprova",
+    "no_results": "Nessun elemento corrispondente",
+    "view_options": "Opzioni di visualizzazione",
+    "show_size": "Mostra dimensione file",
+    "show_time": "Mostra data di modifica",
+    "drop_hint": "Rilascia per caricare in questa cartella",
+    "confirm_upload": "Conferma caricamento",
+    "queue_title": "Coda di caricamento ({count})",
+    "queue_added": "{added} aggiunti, {total} in coda",
+    "queue_folder_meta": "{files} file · {size}",
+    "queue_total": "{rows} elementi · {size}",
+    "queue_upload": "Carica tutto",
+    "queue_clear": "Svuota",
+    "queue_progress": "Caricamento {done}/{total}",
+    "queue_open": "Coda di caricamento ({count})",
+    "folder_unreadable": "Questo browser non ha espanso la cartella trascinata. Usa ⋯ → Carica cartella per sceglierla.",
+    "folder_unreadable_some": "{count} cartella/e non leggibili ignorate. Usa ⋯ → Carica cartella.",
+    "remove": "Rimuovi",
+    "upload_target": "Destinazione",
+    "upload": "Carica",
+    "upload_total": "{total} file · {size}",
+    "empty_hint": "Nessun file in questa cartella. Usa i pulsanti sopra per creare o caricare.",
+    "empty_files": "Nessun file",
+    "new_file": "Nuovo file",
+    "new_folder": "Nuova cartella",
+    "upload_files": "Carica file",
+    "upload_folder": "Carica cartella",
+    "download_folder": "Scarica cartella",
+    "rename_folder": "Rinomina cartella",
+    "delete_folder": "Elimina cartella",
+    "open": "Apri",
+    "save": "Salva",
+    "format": "Formatta",
+    "format_done": "Formattato",
+    "format_no_change": "Già formattato correttamente",
+    "format_unsupported": "Nessun formattatore per questo tipo di file",
+    "lint_ok": "Sintassi OK",
+    "lint_py_ok": "Spazi OK",
+    "lint_issues_one": "{count} suggerimento",
+    "lint_issues_other": "{count} suggerimenti",
+    "lint_line": "Riga {line}: {message}",
+    "lint_syntax": "non valido: {message}",
+    "lint_tab_indent": "tab usato per l’indentazione (la formattazione lo sostituisce con spazi)",
+    "lint_trailing_space": "spazi alla fine della riga",
+    "lint_quote": "virgolette non chiuse",
+    "lint_odd_indent": "indentazione di {indent} non è un multiplo di 2",
+    "lint_no_colon_space": "spazio mancante dopo «{key}:»",
+    "lint_duplicate_key": "chiave «{key}» duplicata (prima alla riga {line})",
+    "lint_final_newline": "nessuna nuova riga alla fine del file",
+    "lint_mixed_indent": "tab e spazi misti nell’indentazione (la formattazione non li modifica)",
+    "cancel": "Annulla",
+    "confirm": "Conferma",
+    "close": "Chiudi",
+    "rename": "Rinomina",
+    "delete": "Elimina",
+    "edit": "Modifica",
+    "download": "Scarica",
+    "preview": "Anteprima",
+    "preview_fit": "Adatta alla finestra",
+    "preview_actual": "Dimensioni reali",
+    "preview_open": "Apri in nuova scheda",
+    "preview_prev": "Immagine precedente",
+    "preview_next": "Immagine successiva",
+    "preview_loading": "Caricamento immagine…",
+    "preview_failed": "Impossibile aprire questo file",
+    "preview_play": "Riproduci",
+    "current_name": "Nome attuale",
+    "info": "Info",
+    "info_title": "Informazioni sull’elemento",
+    "info_type": "Tipo",
+    "info_size": "Spazio usato",
+    "info_contents": "Contenuto",
+    "info_files": "file",
+    "info_folders": "cartelle",
+    "info_created": "Creato",
+    "info_modified": "Modificato",
+    "info_accessed": "Acceduto",
+    "info_permission": "Permessi",
+    "info_path": "Posizione",
+    "info_unknown": "Sconosciuto",
+    "info_loading": "Lettura dettagli…",
+    "read_only": "sola lettura",
+    "read_write": "lettura/scrittura",
+    "overwrite_hint": "Nota: i file con lo stesso nome verranno sovrascritti.",
+    "unsupported_edit": "Questo formato di file non può essere modificato come testo.",
+    "saved": "Salvato",
+    "saved_error": "Salvataggio non riuscito",
+    "request_failed": "Richiesta non riuscita",
+    "no_files": "Seleziona prima i file",
+    "version": "Versione",
+    "author": "Autore",
+    "link": "Link del progetto",
+    "unsaved": "Hai modifiche non salvate. Scartarle?",
+    "new_name": "Nuovo nome per {type}",
+    "upload_success": "Caricati {success} di {total} file",
+    "download_confirm": "Scaricare «{name}»?",
+    "download_confirm_folder": "Scaricare «{name}»? Verrà prima compresso in zip.",
+    "delete_confirm": "Eliminare «{name}»? Questa azione non può essere annullata.",
+    "items": "{count} file"
+  }
+}

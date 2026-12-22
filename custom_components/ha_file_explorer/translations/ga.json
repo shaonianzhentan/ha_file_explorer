@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Infheicthe ag riarthóirí amháin"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Ceadaítear sampla amháin amháin."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Teastaíonn cead riaracháin"
+    },
+    "path_outside_config": {
+      "message": "Tá an cosán lasmuigh d'fhillteán cumraíochta Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Comhad gan aimsiú"
+    },
+    "dir_not_found": {
+      "message": "Fillteán gan aimsiú"
+    },
+    "format_not_supported": {
+      "message": "Ní féidir réamhamharc a dhéanamh ar an bhformáid comhaid seo ar líne"
+    },
+    "video_too_large": {
+      "message": "Tá an físeán os cionn 100 MB, íoslódáil chun é a sheinm"
+    },
+    "image_too_large": {
+      "message": "Tá an íomhá os cionn 32 MB, íoslódáil chun í a fheiceáil"
+    },
+    "invalid_domain": {
+      "message": "Fearann comhtháthaithe neamhbhailí"
+    },
+    "no_local_brand": {
+      "message": "Níor aimsíodh íomhá brándála áitiúil"
+    },
+    "unknown_action": {
+      "message": "Gníomh anaithnid"
+    },
+    "read_failed": {
+      "message": "Theip ar léamh: {err}"
+    },
+    "invalid_params": {
+      "message": "Paraiméadair neamhbhailí"
+    },
+    "name_exists": {
+      "message": "Tá mír leis an ainm céanna ann cheana"
+    },
+    "create_success": {
+      "message": "Cruthaithe go rathúil"
+    },
+    "cannot_overwrite_root": {
+      "message": "Ní féidir an fillteán fréimhe cumraíochta a scríobh thar"
+    },
+    "operation_success": {
+      "message": "Gníomh rathúil"
+    },
+    "operation_failed": {
+      "message": "Theip ar an ngníomh: {err}"
+    },
+    "no_file_received": {
+      "message": "Níor fuarthas comhad"
+    },
+    "upload_success": {
+      "message": "Uaslódáilte go rathúil"
+    },
+    "upload_failed": {
+      "message": "Theip ar an uaslódáil: {err}"
+    },
+    "save_success": {
+      "message": "Sábháilte go rathúil"
+    },
+    "save_failed": {
+      "message": "Theip ar shábháil: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Ní féidir an fillteán fréimhe cumraíochta a scriosadh"
+    },
+    "delete_success": {
+      "message": "Scriosta go rathúil"
+    },
+    "delete_failed": {
+      "message": "Theip ar scriosadh: {err}"
+    }
+  },
+  "common": {
+    "title": "Brabhsálaí Comhad",
+    "file": "comhad",
+    "folder": "fillteán",
+    "files": "Comhaid",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Fillteán tuismitheora",
+    "refresh": "Athnuaigh",
+    "grid_view": "Tíleanna",
+    "list_view": "Liosta",
+    "filter_placeholder": "Scag de réir ainm",
+    "search_placeholder": "Cuardaigh comhaid",
+    "clear_search": "Glan an cuardach",
+    "show_hide_sidebar": "Taispeáin/folaigh barra taobh Home Assistant",
+    "hint_touch": "Oscail roghchlár comhaid chun é a chur in eagar, a réamhamharc, a íoslódáil, a athainmniú nó a scriosadh.",
+    "more_options": "Tuilleadh roghanna",
+    "loading": "Ag luchtú…",
+    "load_failed": "Níorbh fhéidir an fillteán seo a luchtú",
+    "retry": "Bain triail eile as",
+    "no_results": "Níor aimsíodh aon rud",
+    "view_options": "Roghanna féachana",
+    "show_size": "Taispeáin méid an chomhaid",
+    "show_time": "Taispeáin dáta an mhodhnaithe",
+    "drop_hint": "Scaoil chun uaslódáil isteach san fhillteán seo",
+    "confirm_upload": "Deimhnigh an uaslódáil",
+    "queue_title": "Scuaine uaslódála ({count})",
+    "queue_added": "{added} curtha leis, {total} sa scuaine",
+    "queue_folder_meta": "{files} comhad · {size}",
+    "queue_total": "{rows} míreanna · {size}",
+    "queue_upload": "Uaslódáil gach rud",
+    "queue_clear": "Glan",
+    "queue_progress": "Ag uaslódáil {done}/{total}",
+    "queue_open": "Scuaine uaslódála ({count})",
+    "folder_unreadable": "Níor oscail an brabhsálaí an fillteán a tarraingíodh. Úsáid ⋯ → Uaslódáil fillteán chun é a roghnú.",
+    "folder_unreadable_some": "Scipeáladh {count} fillteán nach raibh inléite. Úsáid ⋯ → Uaslódáil fillteán.",
+    "remove": "Bain",
+    "upload_target": "Ceann scríbe",
+    "upload": "Uaslódáil",
+    "upload_total": "{total} comhad · {size}",
+    "empty_hint": "Níl aon chomhad san fhillteán seo. Úsáid na cnaipí thuas chun comhad a chruthú nó a uaslódáil.",
+    "empty_files": "Níl comhaid ann",
+    "new_file": "Comhad nua",
+    "new_folder": "Fillteán nua",
+    "upload_files": "Uaslódáil comhaid",
+    "upload_folder": "Uaslódáil fillteán",
+    "download_folder": "Íoslódáil fillteán",
+    "rename_folder": "Athainmnigh fillteán",
+    "delete_folder": "Scrios fillteán",
+    "open": "Oscail",
+    "save": "Sábháil",
+    "format": "Formáid",
+    "format_done": "Formáidithe",
+    "format_no_change": "I gcruth cheana féin",
+    "format_unsupported": "Níl formáideoir ann don chineál comhaid seo",
+    "lint_ok": "Comhréir ceart",
+    "lint_py_ok": "Spásanna ceart",
+    "lint_issues_one": "{count} leid",
+    "lint_issues_other": "{count} leideanna",
+    "lint_line": "Líne {line}: {message}",
+    "lint_syntax": "neamhbhailí: {message}",
+    "lint_tab_indent": "tab úsáidte le haghaidh iontais (athraíonn an fhormáidiú é go spásanna)",
+    "lint_trailing_space": "spásanna ag deireadh na líne",
+    "lint_quote": "comharthaí athfhriotail neamhchothromaithe",
+    "lint_odd_indent": "níl iontas {indent} ina iolra de 2",
+    "lint_no_colon_space": "spás ar iarraidh tar éis \"{key}:\"",
+    "lint_duplicate_key": "eochair dhúbailte \"{key}\" (ar líne {line} ar dtús)",
+    "lint_final_newline": "níl líne nua ag deireadh an chomhaid",
+    "lint_mixed_indent": "tábaí agus spásanna measctha san iontas (ní athraíonn an fhormáidiú sin)",
+    "cancel": "Cealaigh",
+    "confirm": "Deimhnigh",
+    "close": "Dún",
+    "rename": "Athainmnigh",
+    "delete": "Scrios",
+    "edit": "Cuir in eagar",
+    "download": "Íoslódáil",
+    "preview": "Réamhamharc",
+    "preview_fit": "Feiliúnach don fhuinneog",
+    "preview_actual": "Fíormhéid",
+    "preview_open": "Oscail i gclárú nua",
+    "preview_prev": "Íomhá roimhe seo",
+    "preview_next": "An chéad íomhá eile",
+    "preview_loading": "Ag luchtú íomhá…",
+    "preview_failed": "Níorbh fhéidir an comhad seo a oscailt",
+    "preview_play": "Seinn",
+    "current_name": "Ainm reatha",
+    "info": "Eolas",
+    "info_title": "Eolas faoin mír",
+    "info_type": "Cineál",
+    "info_size": "Spás úsáidte",
+    "info_contents": "Ábhar",
+    "info_files": "comhaid",
+    "info_folders": "fillteáin",
+    "info_created": "Cruthaithe",
+    "info_modified": "Modhnaithe",
+    "info_accessed": "Oscailte",
+    "info_permission": "Ceadanna",
+    "info_path": "Suíomh",
+    "info_unknown": "Anaithnid",
+    "info_loading": "Ag léamh sonraí…",
+    "read_only": "léamh amháin",
+    "read_write": "léamh/scríobh",
+    "overwrite_hint": "Nóta: scríobhfar comhaid leis an ainm céanna thar cinn eile.",
+    "unsupported_edit": "Ní féidir an fhormáid comhaid seo a chur in eagar mar théacs.",
+    "saved": "Sábháilte",
+    "saved_error": "Theip ar shábháil",
+    "request_failed": "Theip ar an iarratas",
+    "no_files": "Roghnaigh comhaid ar dtús",
+    "version": "Leagan",
+    "author": "Údar",
+    "link": "Nasc an tionscadail",
+    "unsaved": "Tá athruithe gan sábháil agat. Iad a scriosadh?",
+    "new_name": "Ainm nua do {type}",
+    "upload_success": "Uaslódáladh {success} de {total} comhad",
+    "download_confirm": "Íoslódáil \"{name}\"?",
+    "download_confirm_folder": "Íoslódáil \"{name}\"? Cuirfear i zip ar dtús é.",
+    "delete_confirm": "Scrios \"{name}\"? Ní féidir é seo a chealú.",
+    "items": "{count} comhad"
+  }
+}

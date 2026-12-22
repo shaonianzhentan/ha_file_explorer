@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "גלוי רק למנהלים"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "מותר מופע אחד בלבד."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "נדרשות הרשאות מנהל"
+    },
+    "path_outside_config": {
+      "message": "הנתיב נמצא מחוץ לתיקיית ההגדרות של Home Assistant"
+    },
+    "file_not_found": {
+      "message": "הקובץ לא נמצא"
+    },
+    "dir_not_found": {
+      "message": "התיקייה לא נמצאה"
+    },
+    "format_not_supported": {
+      "message": "לא ניתן להציג תצוגה מקדימה של תבנית קובץ זו באינטרנט"
+    },
+    "video_too_large": {
+      "message": "הווידאו חורג מ-100 MB, הורידו אותו לנגינה"
+    },
+    "image_too_large": {
+      "message": "התמונה חורגת מ-32 MB, הורידו אותה לצפייה"
+    },
+    "invalid_domain": {
+      "message": "תחום אינטגרציה לא תקין"
+    },
+    "no_local_brand": {
+      "message": "לא נמצאה תמונת מותג מקומית"
+    },
+    "unknown_action": {
+      "message": "פעולה לא מוכרת"
+    },
+    "read_failed": {
+      "message": "הקריאה נכשלה: {err}"
+    },
+    "invalid_params": {
+      "message": "פרמטרים לא תקינים"
+    },
+    "name_exists": {
+      "message": "כבר קיים פריט עם שם זה"
+    },
+    "create_success": {
+      "message": "נוצר בהצלחה"
+    },
+    "cannot_overwrite_root": {
+      "message": "לא ניתן לדרוס את תיקיית השורש של ההגדרות"
+    },
+    "operation_success": {
+      "message": "הפעולה בוצעה"
+    },
+    "operation_failed": {
+      "message": "הפעולה נכשלה: {err}"
+    },
+    "no_file_received": {
+      "message": "לא התקבל קובץ"
+    },
+    "upload_success": {
+      "message": "הועלה בהצלחה"
+    },
+    "upload_failed": {
+      "message": "ההעלאה נכשלה: {err}"
+    },
+    "save_success": {
+      "message": "נשמר בהצלחה"
+    },
+    "save_failed": {
+      "message": "השמירה נכשלה: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "לא ניתן למחוק את תיקיית השורש של ההגדרות"
+    },
+    "delete_success": {
+      "message": "נמחק בהצלחה"
+    },
+    "delete_failed": {
+      "message": "המחיקה נכשלה: {err}"
+    }
+  },
+  "common": {
+    "title": "סייר הקבצים",
+    "file": "קובץ",
+    "folder": "תיקייה",
+    "files": "קבצים",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "תיקיית הורה",
+    "refresh": "רענון",
+    "grid_view": "אריחים",
+    "list_view": "רשימה",
+    "filter_placeholder": "סינון לפי שם",
+    "search_placeholder": "חיפוש קבצים",
+    "clear_search": "ניקוי חיפוש",
+    "show_hide_sidebar": "הצגה/הסתרה של סרגל הצד של Home Assistant",
+    "hint_touch": "פתחו את התפריט של קובץ כדי לערוך, להציג תצוגה מקדימה, להוריד, לשנות שם או למחוק אותו.",
+    "more_options": "אפשרויות נוספות",
+    "loading": "טוען…",
+    "load_failed": "לא ניתן לטעון את התיקייה",
+    "retry": "ניסיון חוזר",
+    "no_results": "אין פריטים תואמים",
+    "view_options": "אפשרויות תצוגה",
+    "show_size": "הצג גודל קובץ",
+    "show_time": "הצג תאריך שינוי",
+    "drop_hint": "שחררו להעלאה לתיקייה זו",
+    "confirm_upload": "אישור העלאה",
+    "queue_title": "תור העלאה ({count})",
+    "queue_added": "נוספו {added}, {total} בתור",
+    "queue_folder_meta": "{files} קבצים · {size}",
+    "queue_total": "{rows} פריטים · {size}",
+    "queue_upload": "העלאת הכול",
+    "queue_clear": "ניקוי",
+    "queue_progress": "מעלה {done}/{total}",
+    "queue_open": "תור העלאה ({count})",
+    "folder_unreadable": "הדפדפן לא פתח את התיקייה שנגררה. השתמשו ב-⋯ → העלאת תיקייה כדי לבחור אותה.",
+    "folder_unreadable_some": "דולגו {count} תיקיות שלא ניתן לקרוא. השתמשו ב-⋯ → העלאת תיקייה.",
+    "remove": "הסרה",
+    "upload_target": "יעד",
+    "upload": "העלאה",
+    "upload_total": "{total} קבצים · {size}",
+    "empty_hint": "אין קבצים בתיקייה זו. השתמשו בכפתורים למעלה ליצירה או העלאה.",
+    "empty_files": "אין קבצים",
+    "new_file": "קובץ חדש",
+    "new_folder": "תיקייה חדשה",
+    "upload_files": "העלאת קבצים",
+    "upload_folder": "העלאת תיקייה",
+    "download_folder": "הורדת תיקייה",
+    "rename_folder": "שינוי שם תיקייה",
+    "delete_folder": "מחיקת תיקייה",
+    "open": "פתיחה",
+    "save": "שמירה",
+    "format": "עיצוב",
+    "format_done": "עוצב",
+    "format_no_change": "כבר מעוצב כראוי",
+    "format_unsupported": "אין מעצב לסוג קובץ זה",
+    "lint_ok": "תחביר תקין",
+    "lint_py_ok": "רווחים תקינים",
+    "lint_issues_one": "{count} רמז",
+    "lint_issues_other": "{count} רמזים",
+    "lint_line": "שורה {line}: {message}",
+    "lint_syntax": "לא תקין: {message}",
+    "lint_tab_indent": "נעשה שימוש ב-tab להזחה (העיצוב מחליף אותו ברווחים)",
+    "lint_trailing_space": "רווחים בסוף השורה",
+    "lint_quote": "גרשיים לא סגורים",
+    "lint_odd_indent": "ההזחה {indent} אינה כפולה של 2",
+    "lint_no_colon_space": "חסר רווח אחרי “{key}:”",
+    "lint_duplicate_key": "המפתח “{key}” כפול (פעם ראשונה בשורה {line})",
+    "lint_final_newline": "אין שורה חדשה בסוף הקובץ",
+    "lint_mixed_indent": "tab ורווחים מעורבבים בהזחה (העיצוב לא משנה אותם)",
+    "cancel": "ביטול",
+    "confirm": "אישור",
+    "close": "סגירה",
+    "rename": "שינוי שם",
+    "delete": "מחיקה",
+    "edit": "עריכה",
+    "download": "הורדה",
+    "preview": "תצוגה מקדימה",
+    "preview_fit": "התאמה לחלון",
+    "preview_actual": "גודל מקורי",
+    "preview_open": "פתיחה בכרטיסייה חדשה",
+    "preview_prev": "תמונה קודמת",
+    "preview_next": "תמונה הבאה",
+    "preview_loading": "טוען תמונה…",
+    "preview_failed": "לא ניתן לפתוח קובץ זה",
+    "preview_play": "נגינה",
+    "current_name": "שם נוכחי",
+    "info": "מידע",
+    "info_title": "מידע על פריט",
+    "info_type": "סוג",
+    "info_size": "שטח בשימוש",
+    "info_contents": "תוכן",
+    "info_files": "קבצים",
+    "info_folders": "תיקיות",
+    "info_created": "נוצר",
+    "info_modified": "שונה",
+    "info_accessed": "נפתח",
+    "info_permission": "הרשאות",
+    "info_path": "מיקום",
+    "info_unknown": "לא ידוע",
+    "info_loading": "קורא פרטים…",
+    "read_only": "לקריאה בלבד",
+    "read_write": "קריאה/כתיבה",
+    "overwrite_hint": "הערה: קבצים עם אותו שם יוחלפו.",
+    "unsupported_edit": "לא ניתן לערוך את תבנית הקובץ הזו כטקסט.",
+    "saved": "נשמר",
+    "saved_error": "השמירה נכשלה",
+    "request_failed": "הבקשה נכשלה",
+    "no_files": "בחרו קבצים תחילה",
+    "version": "גרסה",
+    "author": "מחבר",
+    "link": "קישור לפרויקט",
+    "unsaved": "יש לכם שינויים שלא נשמרו. לוותר עליהם?",
+    "new_name": "שם חדש עבור {type}",
+    "upload_success": "הועלו {success} מתוך {total} קבצים",
+    "download_confirm": "להוריד את “{name}”?",
+    "download_confirm_folder": "להוריד את “{name}”? הוא ייארז תחילה כ-zip.",
+    "delete_confirm": "למחוק את “{name}”? לא ניתן לבטל פעולה זו.",
+    "items": "{count} קבצים"
+  }
+}

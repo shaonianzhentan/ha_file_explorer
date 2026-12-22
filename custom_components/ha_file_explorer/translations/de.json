@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Nur für Administratoren sichtbar"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Nur eine Instanz erlaubt."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Administratorberechtigung erforderlich"
+    },
+    "path_outside_config": {
+      "message": "Pfad liegt außerhalb des Home Assistant-Konfigurationsverzeichnisses"
+    },
+    "file_not_found": {
+      "message": "Datei nicht gefunden"
+    },
+    "dir_not_found": {
+      "message": "Verzeichnis nicht gefunden"
+    },
+    "format_not_supported": {
+      "message": "Dieses Dateiformat kann nicht online angezeigt werden"
+    },
+    "video_too_large": {
+      "message": "Video über 100 MB, bitte herunterladen zum Abspielen"
+    },
+    "image_too_large": {
+      "message": "Bild über 32 MB, bitte herunterladen zum Anzeigen"
+    },
+    "invalid_domain": {
+      "message": "Ungültige Integrationsdomäne"
+    },
+    "no_local_brand": {
+      "message": "Kein lokales Markenbild gefunden"
+    },
+    "unknown_action": {
+      "message": "Unbekannte Aktion"
+    },
+    "read_failed": {
+      "message": "Lesen fehlgeschlagen: {err}"
+    },
+    "invalid_params": {
+      "message": "Ungültige Parameter"
+    },
+    "name_exists": {
+      "message": "Element mit diesem Namen existiert bereits"
+    },
+    "create_success": {
+      "message": "Erfolgreich erstellt"
+    },
+    "cannot_overwrite_root": {
+      "message": "Kann das Konfigurations-Stammverzeichnis nicht überschreiben"
+    },
+    "operation_success": {
+      "message": "Vorgang erfolgreich"
+    },
+    "operation_failed": {
+      "message": "Vorgang fehlgeschlagen: {err}"
+    },
+    "no_file_received": {
+      "message": "Keine Datei empfangen"
+    },
+    "upload_success": {
+      "message": "Erfolgreich hochgeladen"
+    },
+    "upload_failed": {
+      "message": "Upload fehlgeschlagen: {err}"
+    },
+    "save_success": {
+      "message": "Erfolgreich gespeichert"
+    },
+    "save_failed": {
+      "message": "Speichern fehlgeschlagen: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Kann das Konfigurations-Stammverzeichnis nicht löschen"
+    },
+    "delete_success": {
+      "message": "Erfolgreich gelöscht"
+    },
+    "delete_failed": {
+      "message": "Löschen fehlgeschlagen: {err}"
+    }
+  },
+  "common": {
+    "title": "Datei-Explorer",
+    "file": "Datei",
+    "folder": "Ordner",
+    "files": "Dateien",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Übergeordneter Ordner",
+    "refresh": "Aktualisieren",
+    "grid_view": "Kacheln",
+    "list_view": "Liste",
+    "filter_placeholder": "Nach Name filtern",
+    "search_placeholder": "Dateien suchen",
+    "clear_search": "Suche löschen",
+    "show_hide_sidebar": "Home Assistant-Seitenleiste ein-/ausblenden",
+    "hint_touch": "Öffnen Sie das Menü einer Datei, um sie zu bearbeiten, in der Vorschau zu zeigen, herunterzuladen, umzubenennen oder zu löschen.",
+    "more_options": "Weitere Optionen",
+    "loading": "Wird geladen…",
+    "load_failed": "Ordner konnte nicht geladen werden",
+    "retry": "Erneut versuchen",
+    "no_results": "Keine passenden Elemente",
+    "view_options": "Ansichtsoptionen",
+    "show_size": "Dateigröße anzeigen",
+    "show_time": "Änderungsdatum anzeigen",
+    "drop_hint": "Loslassen, um in diesen Ordner hochzuladen",
+    "confirm_upload": "Upload bestätigen",
+    "queue_title": "Upload-Warteschlange ({count})",
+    "queue_added": "{added} hinzugefügt, {total} in der Warteschlange",
+    "queue_folder_meta": "{files} Dateien · {size}",
+    "queue_total": "{rows} Elemente · {size}",
+    "queue_upload": "Alle hochladen",
+    "queue_clear": "Leeren",
+    "queue_progress": "Wird hochgeladen {done}/{total}",
+    "queue_open": "Upload-Warteschlange ({count})",
+    "folder_unreadable": "Dieser Browser hat den abgelegten Ordner nicht erweitert. Verwenden Sie ⋯ → Ordner hochladen, um ihn auszuwählen.",
+    "folder_unreadable_some": "{count} nicht lesbare Ordner übersprungen. Verwenden Sie ⋯ → Ordner hochladen.",
+    "remove": "Entfernen",
+    "upload_target": "Ziel",
+    "upload": "Hochladen",
+    "upload_total": "{total} Dateien · {size}",
+    "empty_hint": "Keine Dateien in diesem Ordner. Verwenden Sie die Schaltflächen oben zum Erstellen oder Hochladen.",
+    "empty_files": "Keine Dateien",
+    "new_file": "Neue Datei",
+    "new_folder": "Neuer Ordner",
+    "upload_files": "Dateien hochladen",
+    "upload_folder": "Ordner hochladen",
+    "download_folder": "Ordner herunterladen",
+    "rename_folder": "Ordner umbenennen",
+    "delete_folder": "Ordner löschen",
+    "open": "Öffnen",
+    "save": "Speichern",
+    "format": "Formatieren",
+    "format_done": "Formatiert",
+    "format_no_change": "Bereits korrekt formatiert",
+    "format_unsupported": "Für diesen Dateityp gibt es keinen Formatter",
+    "lint_ok": "Syntax in Ordnung",
+    "lint_py_ok": "Leerzeichen in Ordnung",
+    "lint_issues_one": "{count} Hinweis",
+    "lint_issues_other": "{count} Hinweise",
+    "lint_line": "Zeile {line}: {message}",
+    "lint_syntax": "ungültig: {message}",
+    "lint_tab_indent": "Tab zur Einrückung verwendet (Formatierung ersetzt ihn durch Leerzeichen)",
+    "lint_trailing_space": "Leerzeichen am Zeilenende",
+    "lint_quote": "nicht geschlossene Anführungszeichen",
+    "lint_odd_indent": "Einrückung {indent} ist kein Vielfaches von 2",
+    "lint_no_colon_space": "Leerzeichen nach „{key}:“ fehlt",
+    "lint_duplicate_key": "Schlüssel „{key}“ doppelt (zuerst in Zeile {line})",
+    "lint_final_newline": "kein Zeilenumbruch am Dateiende",
+    "lint_mixed_indent": "Tabs und Leerzeichen in der Einrückung gemischt (Formatierung lässt sie unverändert)",
+    "cancel": "Abbrechen",
+    "confirm": "Bestätigen",
+    "close": "Schließen",
+    "rename": "Umbenennen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "download": "Herunterladen",
+    "preview": "Vorschau",
+    "preview_fit": "An Fenster anpassen",
+    "preview_actual": "Originalgröße",
+    "preview_open": "In neuem Tab öffnen",
+    "preview_prev": "Vorheriges Bild",
+    "preview_next": "Nächstes Bild",
+    "preview_loading": "Bild wird geladen…",
+    "preview_failed": "Datei konnte nicht geöffnet werden",
+    "preview_play": "Abspielen",
+    "current_name": "Aktueller Name",
+    "info": "Info",
+    "info_title": "Elementinformationen",
+    "info_type": "Typ",
+    "info_size": "Belegter Speicher",
+    "info_contents": "Inhalt",
+    "info_files": "Dateien",
+    "info_folders": "Ordner",
+    "info_created": "Erstellt",
+    "info_modified": "Geändert",
+    "info_accessed": "Zugegriffen",
+    "info_permission": "Berechtigungen",
+    "info_path": "Speicherort",
+    "info_unknown": "Unbekannt",
+    "info_loading": "Details werden gelesen…",
+    "read_only": "Nur lesen",
+    "read_write": "Lesen/Schreiben",
+    "overwrite_hint": "Hinweis: Dateien mit demselben Namen werden überschrieben.",
+    "unsupported_edit": "Dieses Dateiformat kann nicht als Text bearbeitet werden.",
+    "saved": "Gespeichert",
+    "saved_error": "Speichern fehlgeschlagen",
+    "request_failed": "Anfrage fehlgeschlagen",
+    "no_files": "Bitte zuerst Dateien auswählen",
+    "version": "Version",
+    "author": "Autor",
+    "link": "Projektlink",
+    "unsaved": "Sie haben ungespeicherte Änderungen. Verwerfen?",
+    "new_name": "Neuer Name für {type}",
+    "upload_success": "{success} von {total} Dateien hochgeladen",
+    "download_confirm": "„{name}“ herunterladen?",
+    "download_confirm_folder": "„{name}“ herunterladen? Es wird zuerst als ZIP gepackt.",
+    "delete_confirm": "„{name}“ löschen? Dies kann nicht rückgängig gemacht werden.",
+    "items": "{count} Dateien"
+  }
+}

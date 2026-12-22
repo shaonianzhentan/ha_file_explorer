@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "ხილულია მხოლოდ ადმინისტრატორებისთვის"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "დაშვებულია მხოლოდ ერთი ინსტანცია."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "საჭიროა ადმინისტრატორის ნებართვა"
+    },
+    "path_outside_config": {
+      "message": "გზა Home Assistant-ის კონფიგურაციის დირექტორიის გარეთ არის"
+    },
+    "file_not_found": {
+      "message": "ფაილი არ მოიძებნა"
+    },
+    "dir_not_found": {
+      "message": "საქაღალდე არ მოიძებნა"
+    },
+    "format_not_supported": {
+      "message": "ამ ფაილის ფორმატის ონლაინ ნახვა შეუძლებელია"
+    },
+    "video_too_large": {
+      "message": "ვიდეო 100 MB-ს აღემატება, ჩამოტვირთეთ დასაკვრელად"
+    },
+    "image_too_large": {
+      "message": "სურათი 32 MB-ს აღემატება, ჩამოტვირთეთ სანახავად"
+    },
+    "invalid_domain": {
+      "message": "არასწორი ინტეგრაციის დომენი"
+    },
+    "no_local_brand": {
+      "message": "ადგილობრივი ბრენდის სურათი არ მოიძებნა"
+    },
+    "unknown_action": {
+      "message": "უცნობი მოქმედება"
+    },
+    "read_failed": {
+      "message": "კითხვა ვერ მოხერხდა: {err}"
+    },
+    "invalid_params": {
+      "message": "არასწორი პარამეტრები"
+    },
+    "name_exists": {
+      "message": "ამავე სახელის ელემენტი უკვე არსებობს"
+    },
+    "create_success": {
+      "message": "წარმატებით შეიქმნა"
+    },
+    "cannot_overwrite_root": {
+      "message": "კონფიგურაციის ძირითადი დირექტორიის გადაწერა შეუძლებელია"
+    },
+    "operation_success": {
+      "message": "მოქმედება წარმატებულია"
+    },
+    "operation_failed": {
+      "message": "მოქმედება ვერ მოხერხდა: {err}"
+    },
+    "no_file_received": {
+      "message": "ფაილი არ მიღებულა"
+    },
+    "upload_success": {
+      "message": "წარმატებით ატვირთული"
+    },
+    "upload_failed": {
+      "message": "ატვირთვა ვერ მოხერხდა: {err}"
+    },
+    "save_success": {
+      "message": "წარმატებით შენახული"
+    },
+    "save_failed": {
+      "message": "შენახვა ვერ მოხერხდა: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "კონფიგურაციის ძირითადი დირექტორიის წაშლა შეუძლებელია"
+    },
+    "delete_success": {
+      "message": "წარმატებით წაშლილი"
+    },
+    "delete_failed": {
+      "message": "წაშლა ვერ მოხერხდა: {err}"
+    }
+  },
+  "common": {
+    "title": "ფაილების მმართველი",
+    "file": "ფაილი",
+    "folder": "საქაღალდე",
+    "files": "ფაილები",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "ზემდგომი საქაღალდე",
+    "refresh": "განახლება",
+    "grid_view": "ფილები",
+    "list_view": "სია",
+    "filter_placeholder": "ფილტრი სახელით",
+    "search_placeholder": "ფაილების ძებნა",
+    "clear_search": "ძებნის გასუფთავება",
+    "show_hide_sidebar": "Home Assistant-ის გვერდითი ზოლის ჩვენება/დამალვა",
+    "hint_touch": "გახსენით ფაილის მენიუ მის რედაქტირებად, წინასწარ დასათვალიერებლად, ჩამოსატვირთად, გადასარქმევად ან წასაშლელად.",
+    "more_options": "მეტი ვარიანტი",
+    "loading": "იტვირთება…",
+    "load_failed": "ამ საქაღალდის ჩატვირთვა ვერ მოხერხდა",
+    "retry": "კვლავ სცადეთ",
+    "no_results": "შესატყვისი ელემენტები არ არის",
+    "view_options": "ხედის ვარიანტები",
+    "show_size": "ფაილის ზომის ჩვენება",
+    "show_time": "ცვლილების თარიღის ჩვენება",
+    "drop_hint": "გაათავისუფლეთ ამ საქაღალდეში ასატვირთად",
+    "confirm_upload": "ატვირთვის დადასტურება",
+    "queue_title": "ატვირთვის რიგი ({count})",
+    "queue_added": "{added} დაემატა, {total} რიგში",
+    "queue_folder_meta": "{files} ფაილი · {size}",
+    "queue_total": "{rows} ელემენტი · {size}",
+    "queue_upload": "ყველაფრის ატვირთვა",
+    "queue_clear": "გასუფთავება",
+    "queue_progress": "ატვირთვა {done}/{total}",
+    "queue_open": "ატვირთვის რიგი ({count})",
+    "folder_unreadable": "ამ ბრაუზერმა ვერ გახსნა გადათრეული საქაღალდე. გამოიყენეთ ⋯ → საქაღალდის ატვირთვა.",
+    "folder_unreadable_some": "{count} წასაკითხი საქაღალდე გამოტოვებულია. გამოიყენეთ ⋯ → საქაღალდის ატვირთვა.",
+    "remove": "მოხსნა",
+    "upload_target": "დანიშნულება",
+    "upload": "ატვირთვა",
+    "upload_total": "{total} ფაილი · {size}",
+    "empty_hint": "ამ საქაღალდეში ფაილები არ არის. შესაქმნელად ან ასატვირთად გამოიყენეთ ზემოთ ღილაკები.",
+    "empty_files": "ფაილები არ არის",
+    "new_file": "ახალი ფაილი",
+    "new_folder": "ახალი საქაღალდე",
+    "upload_files": "ფაილების ატვირთვა",
+    "upload_folder": "საქაღალდის ატვირთვა",
+    "download_folder": "საქაღალდის ჩამოტვირთვა",
+    "rename_folder": "საქაღალდის გადარქმევა",
+    "delete_folder": "საქაღალდის წაშლა",
+    "open": "გახსნა",
+    "save": "შენახვა",
+    "format": "ფორმატირება",
+    "format_done": "ფორმატირებული",
+    "format_no_change": "უკვე სწორად არის ფორმატირებული",
+    "format_unsupported": "ამ ფაილის ტიპისთვის ფორმატერი არ არის",
+    "lint_ok": "სინტაქსი კარგია",
+    "lint_py_ok": "ინტერვალები კარგია",
+    "lint_issues_one": "{count} მინიშნება",
+    "lint_issues_other": "{count} მინიშნება",
+    "lint_line": "ხაზი {line}: {message}",
+    "lint_syntax": "არასწორია: {message}",
+    "lint_tab_indent": "შეღარისთვის გამოყენებულია tab (ფორმატირება მას ინტერვალებით ცვლის)",
+    "lint_trailing_space": "ინტერვალები ხაზის ბოლოში",
+    "lint_quote": "არადაბალანსებული ბრჭყალები",
+    "lint_odd_indent": "{indent} შეღარი 2-ის ჯერადი არ არის",
+    "lint_no_colon_space": "ინტერვალი აკლია «{key}:»-ის შემდეგ",
+    "lint_duplicate_key": "განმეორებული გასაღები «{key}» (პირველად ხაზზე {line})",
+    "lint_final_newline": "ფაილის ბოლოში ახალი ხაზი არ არის",
+    "lint_mixed_indent": "შეღარში tab-ები და ინტერვალები შერეულია (ფორმატირება არ ცვლის მათ)",
+    "cancel": "გაუქმება",
+    "confirm": "დადასტურება",
+    "close": "დახურვა",
+    "rename": "გადარქმევა",
+    "delete": "წაშლა",
+    "edit": "რედაქტირება",
+    "download": "ჩამოტვირთვა",
+    "preview": "წინასწარი დათვალიერება",
+    "preview_fit": "ფანჯარასთან მორგება",
+    "preview_actual": "რეალური ზომა",
+    "preview_open": "ახალ ჩანართში გახსნა",
+    "preview_prev": "წინა სურათი",
+    "preview_next": "შემდეგი სურათი",
+    "preview_loading": "სურათი იტვირთება…",
+    "preview_failed": "ამ ფაილის გახსნა ვერ მოხერხდა",
+    "preview_play": "დაკვრა",
+    "current_name": "მიმდინარე სახელი",
+    "info": "ინფორმაცია",
+    "info_title": "ელემენტის ინფორმაცია",
+    "info_type": "ტიპი",
+    "info_size": "დაკავებული ადგილი",
+    "info_contents": "შინაარსი",
+    "info_files": "ფაილი",
+    "info_folders": "საქაღალდე",
+    "info_created": "შექმნილი",
+    "info_modified": "შეცვლილი",
+    "info_accessed": "გახსნილი",
+    "info_permission": "ნებართვები",
+    "info_path": "მდებარეობა",
+    "info_unknown": "უცნობი",
+    "info_loading": "დეტალების კითხვა…",
+    "read_only": "მხოლოდ წასაკითხი",
+    "read_write": "წაკითხვა/ჩაწერა",
+    "overwrite_hint": "შენიშვნა: იგივე სახელის ფაილები გადაიწერება.",
+    "unsupported_edit": "ამ ფაილის ფორმატის ტექსტად რედაქტირება შეუძლებელია.",
+    "saved": "შენახული",
+    "saved_error": "შენახვა ვერ მოხერხდა",
+    "request_failed": "მოთხოვნა ვერ მოხერხდა",
+    "no_files": "ჯერ აირჩიეთ ფაილები",
+    "version": "ვერსია",
+    "author": "ავტორი",
+    "link": "პროექტის ბმული",
+    "unsaved": "გაქვთ შეუნახავი ცვლილებები. გადააგდოთ?",
+    "new_name": "ახალი {type} სახელი",
+    "upload_success": "ატვირთულია {success} {total} ფაილიდან",
+    "download_confirm": "ჩამოვტვირთოთ «{name}»?",
+    "download_confirm_folder": "ჩამოვტვირთოთ «{name}»? ჯერ zip-ში შეიფუთება.",
+    "delete_confirm": "წავშლოთ «{name}»? ამის გაუქმება შეუძლებელია.",
+    "items": "{count} ფაილი"
+  }
+}

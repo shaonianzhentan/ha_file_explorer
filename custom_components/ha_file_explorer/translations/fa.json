@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "قابل مشاهده فقط برای سرپرستان"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "تنها یک نمونه مجاز است."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "مجوز سرپرست لازم است"
+    },
+    "path_outside_config": {
+      "message": "مسیر خارج از پوشه پیکربندی Home Assistant است"
+    },
+    "file_not_found": {
+      "message": "فایل یافت نشد"
+    },
+    "dir_not_found": {
+      "message": "پوشه یافت نشد"
+    },
+    "format_not_supported": {
+      "message": "نمایش آنلاین این نوع فایل ممکن نیست"
+    },
+    "video_too_large": {
+      "message": "ویدیو بیش از 100 MB است، برای پخش بارگیری کنید"
+    },
+    "image_too_large": {
+      "message": "تصویر بیش از 32 MB است، برای مشاهده بارگیری کنید"
+    },
+    "invalid_domain": {
+      "message": "دامنه یکپارچگی نامعتبر"
+    },
+    "no_local_brand": {
+      "message": "تصویر برند محلی یافت نشد"
+    },
+    "unknown_action": {
+      "message": "عملیات ناشناخته"
+    },
+    "read_failed": {
+      "message": "خواندن ناموفق بود: {err}"
+    },
+    "invalid_params": {
+      "message": "پارامترهای نامعتبر"
+    },
+    "name_exists": {
+      "message": "موردی با این نام از قبل وجود دارد"
+    },
+    "create_success": {
+      "message": "با موفقیت ایجاد شد"
+    },
+    "cannot_overwrite_root": {
+      "message": "نمی توان پوشه ریشه پیکربندی را بازنویسی کرد"
+    },
+    "operation_success": {
+      "message": "عملیات موفق"
+    },
+    "operation_failed": {
+      "message": "عملیات ناموفق: {err}"
+    },
+    "no_file_received": {
+      "message": "هیچ فایلی دریافت نشد"
+    },
+    "upload_success": {
+      "message": "با موفقیت بارگذاری شد"
+    },
+    "upload_failed": {
+      "message": "بارگذاری ناموفق: {err}"
+    },
+    "save_success": {
+      "message": "با موفقیت ذخیره شد"
+    },
+    "save_failed": {
+      "message": "ذخیره ناموفق: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "نمی توان پوشه ریشه پیکربندی را حذف کرد"
+    },
+    "delete_success": {
+      "message": "با موفقیت حذف شد"
+    },
+    "delete_failed": {
+      "message": "حذف ناموفق: {err}"
+    }
+  },
+  "common": {
+    "title": "مدیر فایل",
+    "file": "فایل",
+    "folder": "پوشه",
+    "files": "فایل‌ها",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "پوشه والد",
+    "refresh": "تازه کردن",
+    "grid_view": "کاشی",
+    "list_view": "فهرست",
+    "filter_placeholder": "فیلتر بر اساس نام",
+    "search_placeholder": "جستجوی فایل",
+    "clear_search": "پاک کردن جستجو",
+    "show_hide_sidebar": "نمایش/پنهان کردن نوار کناری Home Assistant",
+    "hint_touch": "منوی یک فایل را باز کنید تا آن را ویرایش، پیش نمایش، بارگیری، تغییر نام یا حذف کنید.",
+    "more_options": "گزینه‌های بیشتر",
+    "loading": "بارگذاری…",
+    "load_failed": "بارگذاری پوشه ناموفق بود",
+    "retry": "دوباره تلاش کنید",
+    "no_results": "موردی یافت نشد",
+    "view_options": "گزینه‌های نمایش",
+    "show_size": "نمایش اندازه فایل",
+    "show_time": "نمایش تاریخ تغییر",
+    "drop_hint": "برای بارگذاری در این پوشه رها کنید",
+    "confirm_upload": "تایید بارگذاری",
+    "queue_title": "صف بارگذاری ({count})",
+    "queue_added": "{added} اضافه شد، {total} در صف",
+    "queue_folder_meta": "{files} فایل · {size}",
+    "queue_total": "{rows} مورد · {size}",
+    "queue_upload": "بارگذاری همه",
+    "queue_clear": "پاک کردن",
+    "queue_progress": "در حال بارگذاری {done}/{total}",
+    "queue_open": "صف بارگذاری ({count})",
+    "folder_unreadable": "این مرورگر پوشه رها شده را باز نکرد. از ⋯ → بارگذاری پوشه برای انتخاب آن استفاده کنید.",
+    "folder_unreadable_some": "{count} پوشه غیرقابل خواندن رد شد. از ⋯ → بارگذاری پوشه استفاده کنید.",
+    "remove": "حذف",
+    "upload_target": "مقصد",
+    "upload": "بارگذاری",
+    "upload_total": "{total} فایل · {size}",
+    "empty_hint": "هیچ فایلی در این پوشه نیست. از دکمه‌های بالا برای ایجاد یا بارگذاری استفاده کنید.",
+    "empty_files": "هیچ فایلی نیست",
+    "new_file": "فایل جدید",
+    "new_folder": "پوشه جدید",
+    "upload_files": "بارگذاری فایل",
+    "upload_folder": "بارگذاری پوشه",
+    "download_folder": "بارگیری پوشه",
+    "rename_folder": "تغییر نام پوشه",
+    "delete_folder": "حذف پوشه",
+    "open": "باز کردن",
+    "save": "ذخیره",
+    "format": "قالب بندی",
+    "format_done": "قالب بندی شد",
+    "format_no_change": "از قبل به درستی قالب بندی شده",
+    "format_unsupported": "قالب بندی کننده‌ای برای این نوع فایل وجود ندارد",
+    "lint_ok": "دستور زبان درست",
+    "lint_py_ok": "فاصله‌ها درست",
+    "lint_issues_one": "{count} نکته",
+    "lint_issues_other": "{count} نکته",
+    "lint_line": "خط {line}: {message}",
+    "lint_syntax": "نامعتبر: {message}",
+    "lint_tab_indent": "برای تورفتگی از tab استفاده شده (قالب بندی آن را با فاصله جایگزین میکند)",
+    "lint_trailing_space": "فاصله در پایان خط",
+    "lint_quote": "علامت نقل قول بسته نشده",
+    "lint_odd_indent": "تورفتگی {indent} مضربی از 2 نیست",
+    "lint_no_colon_space": "فاصله بعد از «{key}:» وجود ندارد",
+    "lint_duplicate_key": "کلید «{key}» تکراری است (اولین بار در خط {line})",
+    "lint_final_newline": "هیچ خط جدیدی در پایان فایل وجود ندارد",
+    "lint_mixed_indent": "tab و فاصله در تورفتگی مخلوط شده (قالب بندی آنها را تغییر نمیدهد)",
+    "cancel": "لغو",
+    "confirm": "تایید",
+    "close": "بستن",
+    "rename": "تغییر نام",
+    "delete": "حذف",
+    "edit": "ویرایش",
+    "download": "بارگیری",
+    "preview": "پیش نمایش",
+    "preview_fit": "تناسب با پنجره",
+    "preview_actual": "اندازه اصلی",
+    "preview_open": "باز کردن در برگه جدید",
+    "preview_prev": "تصویر قبلی",
+    "preview_next": "تصویر بعدی",
+    "preview_loading": "بارگذاری تصویر…",
+    "preview_failed": "این فایل باز نشد",
+    "preview_play": "پخش",
+    "current_name": "نام فعلی",
+    "info": "اطلاعات",
+    "info_title": "اطلاعات مورد",
+    "info_type": "نوع",
+    "info_size": "فضای استفاده شده",
+    "info_contents": "محتوا",
+    "info_files": "فایل",
+    "info_folders": "پوشه",
+    "info_created": "ایجاد شده",
+    "info_modified": "تغییر یافته",
+    "info_accessed": "دسترسی شده",
+    "info_permission": "مجوزها",
+    "info_path": "مکان",
+    "info_unknown": "ناشناخته",
+    "info_loading": "در حال خواندن جزئیات…",
+    "read_only": "فقط خواندنی",
+    "read_write": "خواندن/نوشتن",
+    "overwrite_hint": "توجه: فایل‌های با نام مشابه بازنویسی خواهند شد.",
+    "unsupported_edit": "این قالب فایل را نمیتوان به عنوان متن ویرایش کرد.",
+    "saved": "ذخیره شد",
+    "saved_error": "ذخیره ناموفق",
+    "request_failed": "درخواست ناموفق",
+    "no_files": "لطفا ابتدا فایلها را انتخاب کنید",
+    "version": "نسخه",
+    "author": "نویسنده",
+    "link": "لینک پروژه",
+    "unsaved": "تغییرات ذخیره نشدهای دارید. آنها را رد کنید؟",
+    "new_name": "نام جدید برای {type}",
+    "upload_success": "{success} از {total} فایل بارگذاری شد",
+    "download_confirm": "بارگیری «{name}»؟",
+    "download_confirm_folder": "بارگیری «{name}»؟ ابتدا به zip فشرده میشود.",
+    "delete_confirm": "حذف «{name}»؟ این عمل قابل برگشت نیست.",
+    "items": "{count} فایل"
+  }
+}

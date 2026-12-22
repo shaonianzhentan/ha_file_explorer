@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Видно лише адміністраторам"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Дозволений лише один примірник."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Потрібні права адміністратора"
+    },
+    "path_outside_config": {
+      "message": "Шлях поза каталогом конфігурації Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Файл не знайдено"
+    },
+    "dir_not_found": {
+      "message": "Папку не знайдено"
+    },
+    "format_not_supported": {
+      "message": "Цей формат файлу не можна переглянути онлайн"
+    },
+    "video_too_large": {
+      "message": "Відео більше 100 МБ, завантажте його для відтворення"
+    },
+    "image_too_large": {
+      "message": "Зображення більше 32 МБ, завантажте його для перегляду"
+    },
+    "invalid_domain": {
+      "message": "Недійсний домен інтеграції"
+    },
+    "no_local_brand": {
+      "message": "Локальне зображення бренду не знайдено"
+    },
+    "unknown_action": {
+      "message": "Невідома дія"
+    },
+    "read_failed": {
+      "message": "Помилка читання: {err}"
+    },
+    "invalid_params": {
+      "message": "Недійсні параметри"
+    },
+    "name_exists": {
+      "message": "Елемент з такою назвою вже існує"
+    },
+    "create_success": {
+      "message": "Створено успішно"
+    },
+    "cannot_overwrite_root": {
+      "message": "Не можна перезаписати кореневий каталог конфігурації"
+    },
+    "operation_success": {
+      "message": "Операція успішна"
+    },
+    "operation_failed": {
+      "message": "Операція не вдалася: {err}"
+    },
+    "no_file_received": {
+      "message": "Файл не отримано"
+    },
+    "upload_success": {
+      "message": "Завантажено успішно"
+    },
+    "upload_failed": {
+      "message": "Помилка завантаження: {err}"
+    },
+    "save_success": {
+      "message": "Збережено успішно"
+    },
+    "save_failed": {
+      "message": "Помилка збереження: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Не можна видалити кореневий каталог конфігурації"
+    },
+    "delete_success": {
+      "message": "Видалено успішно"
+    },
+    "delete_failed": {
+      "message": "Помилка видалення: {err}"
+    }
+  },
+  "common": {
+    "title": "Файловий менеджер",
+    "file": "файл",
+    "folder": "папка",
+    "files": "Файли",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Наверх",
+    "refresh": "Оновити",
+    "grid_view": "Плитка",
+    "list_view": "Список",
+    "filter_placeholder": "Фільтр за назвою",
+    "search_placeholder": "Пошук файлів",
+    "clear_search": "Очистити пошук",
+    "show_hide_sidebar": "Показати/приховати бічну панель Home Assistant",
+    "hint_touch": "Відкрийте меню файлу, щоб редагувати, переглянути, завантажити, перейменувати або видалити його.",
+    "more_options": "Додатково",
+    "loading": "Завантаження…",
+    "load_failed": "Не вдалося завантажити папку",
+    "retry": "Повторити",
+    "no_results": "Нічого не знайдено",
+    "view_options": "Параметри виду",
+    "show_size": "Показувати розмір",
+    "show_time": "Показувати дату",
+    "drop_hint": "Відпустіть, щоб завантажити в цю папку",
+    "confirm_upload": "Підтвердити завантаження",
+    "queue_title": "Черга завантаження ({count})",
+    "queue_added": "Додано {added}, всього {total}",
+    "queue_folder_meta": "{files} файлів · {size}",
+    "queue_total": "{rows} елементів · {size}",
+    "queue_upload": "Завантажити все",
+    "queue_clear": "Очистити",
+    "queue_progress": "Завантаження {done}/{total}",
+    "queue_open": "Черга завантаження ({count})",
+    "folder_unreadable": "Браузер не розгорнув папку при перетаскуванні. Використовуйте ⋯ → Завантажити папку.",
+    "folder_unreadable_some": "Пропущено {count} нечитаємих папок. Використовуйте ⋯ → Завантажити папку.",
+    "remove": "Видалити",
+    "upload_target": "Призначення",
+    "upload": "Завантажити",
+    "upload_total": "{total} файлів · {size}",
+    "empty_hint": "У цій папці немає файлів. Створіть або завантажте їх кнопками вище.",
+    "empty_files": "Немає файлів",
+    "new_file": "Новий файл",
+    "new_folder": "Нова папка",
+    "upload_files": "Завантажити файли",
+    "upload_folder": "Завантажити папку",
+    "download_folder": "Завантажити папку",
+    "rename_folder": "Перейменувати папку",
+    "delete_folder": "Видалити папку",
+    "open": "Відкрити",
+    "save": "Зберегти",
+    "format": "Форматувати",
+    "format_done": "Відформатовано",
+    "format_no_change": "Формат уже коректний",
+    "format_unsupported": "Для цього типу файлу немає форматтера",
+    "lint_ok": "Синтаксис нормальний",
+    "lint_py_ok": "Пробіли нормальні",
+    "lint_issues_one": "{count} зауваження",
+    "lint_issues_other": "{count} зауважень",
+    "lint_line": "Рядок {line}: {message}",
+    "lint_syntax": "недійсне: {message}",
+    "lint_tab_indent": "табуляція у відступі (формат замінить її пробілами)",
+    "lint_trailing_space": "пробіли в кінці рядка",
+    "lint_quote": "непарні лапки",
+    "lint_odd_indent": "відступ {indent} не кратний 2",
+    "lint_no_colon_space": "пробіл після «{key}:» відсутній",
+    "lint_duplicate_key": "ключ «{key}» повторюється (спочатку в рядку {line})",
+    "lint_final_newline": "немає переводу рядка в кінці файлу",
+    "lint_mixed_indent": "табуляція і пробіли змішані у відступі (формат їх не змінює)",
+    "cancel": "Скасувати",
+    "confirm": "Підтвердити",
+    "close": "Закрити",
+    "rename": "Перейменувати",
+    "delete": "Видалити",
+    "edit": "Редагувати",
+    "download": "Завантажити",
+    "preview": "Попередній перегляд",
+    "preview_fit": "За розміром вікна",
+    "preview_actual": "Реальний розмір",
+    "preview_open": "Відкрити в новій вкладці",
+    "preview_prev": "Попереднє зображення",
+    "preview_next": "Наступне зображення",
+    "preview_loading": "Завантаження зображення…",
+    "preview_failed": "Не вдалося відкрити файл",
+    "preview_play": "Відтворити",
+    "current_name": "Поточне ім'я",
+    "info": "Відомості",
+    "info_title": "Відомості про об'єкт",
+    "info_type": "Тип",
+    "info_size": "Зайнято місця",
+    "info_contents": "Вміст",
+    "info_files": "файлів",
+    "info_folders": "папок",
+    "info_created": "Створено",
+    "info_modified": "Змінено",
+    "info_accessed": "Відкрито",
+    "info_permission": "Права",
+    "info_path": "Розташування",
+    "info_unknown": "Невідомо",
+    "info_loading": "Читання відомостей…",
+    "read_only": "лише читання",
+    "read_write": "читання/запис",
+    "overwrite_hint": "Увага: файли з такою самою назвою будуть перезаписані.",
+    "unsupported_edit": "Цей формат не можна редагувати як текст.",
+    "saved": "Збережено",
+    "saved_error": "Помилка збереження",
+    "request_failed": "Помилка запиту",
+    "no_files": "Спочатку виберіть файли",
+    "version": "Версія",
+    "author": "Автор",
+    "link": "Посилання на проєкт",
+    "unsaved": "Є незбережені зміни. Скасувати їх?",
+    "new_name": "Нове ім'я для {type}",
+    "upload_success": "Завантажено {success} із {total} файлів",
+    "download_confirm": "Завантажити «{name}»?",
+    "download_confirm_folder": "Завантажити папку «{name}»? Спочатку вона буде упакована в zip.",
+    "delete_confirm": "Видалити «{name}»? Цю дію не можна скасувати.",
+    "items": "{count} файлів"
+  }
+}

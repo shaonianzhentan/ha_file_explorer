@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Nähtav ainult administraatoritele"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Lubatud on ainult üks eksemplar."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Administraatoriõigused on nõutavad"
+    },
+    "path_outside_config": {
+      "message": "Tee on väljaspool Home Assistanti konfiguratsioonikausta"
+    },
+    "file_not_found": {
+      "message": "Faili ei leitud"
+    },
+    "dir_not_found": {
+      "message": "Kausta ei leitud"
+    },
+    "format_not_supported": {
+      "message": "Selle failivormingu eelvaade pole võrgus võimalik"
+    },
+    "video_too_large": {
+      "message": "Video ületab 100 MB, laadige alla esitamiseks"
+    },
+    "image_too_large": {
+      "message": "Pilt ületab 32 MB, laadige alla vaatamiseks"
+    },
+    "invalid_domain": {
+      "message": "Vigane integratsioonidomeen"
+    },
+    "no_local_brand": {
+      "message": "Kohalikku kaubamärgipilti ei leitud"
+    },
+    "unknown_action": {
+      "message": "Tundmatu toiming"
+    },
+    "read_failed": {
+      "message": "Lugemine ebaõnnestus: {err}"
+    },
+    "invalid_params": {
+      "message": "Vigased parameetrid"
+    },
+    "name_exists": {
+      "message": "Selle nimega kirje on juba olemas"
+    },
+    "create_success": {
+      "message": "Loodud"
+    },
+    "cannot_overwrite_root": {
+      "message": "Konfiguratsiooni juurkausta ei saa üle kirjutada"
+    },
+    "operation_success": {
+      "message": "Toiming õnnestus"
+    },
+    "operation_failed": {
+      "message": "Toiming ebaõnnestus: {err}"
+    },
+    "no_file_received": {
+      "message": "Ühtegi faili ei saadud"
+    },
+    "upload_success": {
+      "message": "Üles laaditud"
+    },
+    "upload_failed": {
+      "message": "Üleslaadimine ebaõnnestus: {err}"
+    },
+    "save_success": {
+      "message": "Salvestatud"
+    },
+    "save_failed": {
+      "message": "Salvestamine ebaõnnestus: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Konfiguratsiooni juurkausta ei saa kustutada"
+    },
+    "delete_success": {
+      "message": "Kustutatud"
+    },
+    "delete_failed": {
+      "message": "Kustutamine ebaõnnestus: {err}"
+    }
+  },
+  "common": {
+    "title": "Failihaldur",
+    "file": "fail",
+    "folder": "kaust",
+    "files": "Failid",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Ülemkaust",
+    "refresh": "Värskenda",
+    "grid_view": "Plaadid",
+    "list_view": "Loend",
+    "filter_placeholder": "Filtreeri nime järgi",
+    "search_placeholder": "Otsi faile",
+    "clear_search": "Tühjenda otsing",
+    "show_hide_sidebar": "Näita/peida Home Assistanti külgriba",
+    "hint_touch": "Avage faili menüü, et seda redigeerida, eelvaadata, alla laadida, ümber nimetada või kustutada.",
+    "more_options": "Rohkem valikuid",
+    "loading": "Laadimine…",
+    "load_failed": "Kausta laadimine ebaõnnestus",
+    "retry": "Proovi uuesti",
+    "no_results": "Vasteid ei leitud",
+    "view_options": "Vaatevalikud",
+    "show_size": "Näita faili suurust",
+    "show_time": "Näita muutmise kuupäeva",
+    "drop_hint": "Vabasta, et laadida sellesse kausta",
+    "confirm_upload": "Kinnita üleslaadimine",
+    "queue_title": "Üleslaadimise järjekord ({count})",
+    "queue_added": "Lisatud {added}, järjekorras {total}",
+    "queue_folder_meta": "{files} faili · {size}",
+    "queue_total": "{rows} kirjet · {size}",
+    "queue_upload": "Laadi kõik üles",
+    "queue_clear": "Tühjenda",
+    "queue_progress": "Üleslaadimine {done}/{total}",
+    "queue_open": "Üleslaadimise järjekord ({count})",
+    "folder_unreadable": "See brauser ei laiendanud lohistatud kausta. Kasutage ⋯ → Laadi kaust üles.",
+    "folder_unreadable_some": "Vahele jäeti {count} loetamatut kausta. Kasutage ⋯ → Laadi kaust üles.",
+    "remove": "Eemalda",
+    "upload_target": "Sihtkoht",
+    "upload": "Laadi üles",
+    "upload_total": "{total} faili · {size}",
+    "empty_hint": "Selles kaustas pole faile. Loomiseks või üleslaadimiseks kasutage ülal olevaid nuppe.",
+    "empty_files": "Faile pole",
+    "new_file": "Uus fail",
+    "new_folder": "Uus kaust",
+    "upload_files": "Laadi failid üles",
+    "upload_folder": "Laadi kaust üles",
+    "download_folder": "Laadi kaust alla",
+    "rename_folder": "Nimeta kaust ümber",
+    "delete_folder": "Kustuta kaust",
+    "open": "Ava",
+    "save": "Salvesta",
+    "format": "Vormista",
+    "format_done": "Vormistatud",
+    "format_no_change": "Juba korralikult vormistatud",
+    "format_unsupported": "Selle failitüübi jaoks pole vormindajat",
+    "lint_ok": "Süntaks korrektne",
+    "lint_py_ok": "Tühikud on korralikud",
+    "lint_issues_one": "{count} vihje",
+    "lint_issues_other": "{count} vihjet",
+    "lint_line": "Rida {line}: {message}",
+    "lint_syntax": "vigane: {message}",
+    "lint_tab_indent": "taadi kasutatud taanduseks (vormistamine asendab selle tühikutega)",
+    "lint_trailing_space": "tühikud rea lõpus",
+    "lint_quote": "sulgemata jutumärgid",
+    "lint_odd_indent": "taandus {indent} ei ole 2 kordne",
+    "lint_no_colon_space": "puudub tühik pärast „{key}:“",
+    "lint_duplicate_key": "võti „{key}“ on dubleeritud (esimene real {line})",
+    "lint_final_newline": "faili lõpus puudub reavahetus",
+    "lint_mixed_indent": "taadid ja tühikud on taanduses segunenud (vormistamine ei muuda neid)",
+    "cancel": "Loobu",
+    "confirm": "Kinnita",
+    "close": "Sulge",
+    "rename": "Nimeta ümber",
+    "delete": "Kustuta",
+    "edit": "Redigeeri",
+    "download": "Laadi alla",
+    "preview": "Eelvaade",
+    "preview_fit": "Sobita akna suurusega",
+    "preview_actual": "Tegelik suurus",
+    "preview_open": "Ava uues vahekaardis",
+    "preview_prev": "Eelmine pilt",
+    "preview_next": "Järgmine pilt",
+    "preview_loading": "Pildi laadimine…",
+    "preview_failed": "Faili ei saanud avada",
+    "preview_play": "Esita",
+    "current_name": "Praegune nimi",
+    "info": "Teave",
+    "info_title": "Kirje teave",
+    "info_type": "Tüüp",
+    "info_size": "Kasutatud ruum",
+    "info_contents": "Sisu",
+    "info_files": "faili",
+    "info_folders": "kausta",
+    "info_created": "Loodud",
+    "info_modified": "Muudetud",
+    "info_accessed": "Avatud",
+    "info_permission": "Õigused",
+    "info_path": "Asukoht",
+    "info_unknown": "Teadmata",
+    "info_loading": "Üksikasjade lugemine…",
+    "read_only": "ainult lugemiseks",
+    "read_write": "lugemine/kirjutamine",
+    "overwrite_hint": "Märkus: sama nimega failid kirjutatakse üle.",
+    "unsupported_edit": "Selle failivormingu redigeerimine tekstina pole võimalik.",
+    "saved": "Salvestatud",
+    "saved_error": "Salvestamine ebaõnnestus",
+    "request_failed": "Päring ebaõnnestus",
+    "no_files": "Valige esmalt failid",
+    "version": "Versioon",
+    "author": "Autor",
+    "link": "Projekti link",
+    "unsaved": "Teil on salvestamata muudatused. Kas loobute neist?",
+    "new_name": "Uus nimi: {type}",
+    "upload_success": "Üles laaditud {success} / {total} faili",
+    "download_confirm": "Laadida alla „{name}”?",
+    "download_confirm_folder": "Laadida alla „{name}”? See pakitakse esmalt zipi.",
+    "delete_confirm": "Kustutada „{name}”? Seda ei saa tagasi võtta.",
+    "items": "{count} faili"
+  }
+}

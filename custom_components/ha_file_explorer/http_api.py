@@ -1,6 +1,7 @@
 """HTTP API used by the File Explorer custom panel."""
 from __future__ import annotations
 
+import json
 import re
 from pathlib import Path
 from urllib.parse import quote
@@ -37,35 +38,23 @@ BRAND_DOMAIN = re.compile(r"^[a-z0-9_]+$")
 BRAND_FILES_DARK = ("dark_icon.png", "icon.png")
 BRAND_FILES_LIGHT = ("icon.png",)
 
-# Chinese fallbacks for the translation keys below, used when the user's
-# language has no translations for this integration (e.g. before a reload).
-DEFAULT_MSGS = {
-    "path_outside_config": "路径不在 Home Assistant 配置目录内",
-    "admin_required": "需要管理员权限",
-    "file_not_found": "文件不存在",
-    "dir_not_found": "目录不存在",
-    "format_not_supported": "该文件格式不支持在线预览",
-    "video_too_large": "视频超过 100 MB，请下载后播放",
-    "image_too_large": "图片超过 32 MB，请下载后查看",
-    "invalid_domain": "域名不合法",
-    "no_local_brand": "没有本地品牌图",
-    "unknown_action": "未知操作",
-    "read_failed": "读取失败：{err}",
-    "invalid_params": "参数错误",
-    "name_exists": "已存在相同名称",
-    "create_success": "创建成功",
-    "cannot_overwrite_root": "不能覆盖配置根目录",
-    "operation_success": "操作成功",
-    "operation_failed": "操作失败：{err}",
-    "no_file_received": "没有收到文件",
-    "upload_success": "上传成功",
-    "upload_failed": "上传失败：{err}",
-    "save_success": "保存成功",
-    "save_failed": "保存失败：{err}",
-    "cannot_delete_root": "不能删除配置根目录",
-    "delete_success": "删除成功",
-    "delete_failed": "删除失败：{err}",
-}
+def _english_messages() -> dict[str, str]:
+    """Read the English exception messages from the single translation source."""
+    try:
+        data = json.loads(
+            (Path(__file__).parent / "translations" / "en.json").read_text(encoding="utf-8")
+        )
+    except (OSError, ValueError):
+        return {}
+    exceptions = data.get("exceptions", {})
+    return {
+        key: value.get("message", "")
+        for key, value in exceptions.items()
+        if isinstance(value, dict) and isinstance(value.get("message"), str)
+    }
+
+
+DEFAULT_MSGS = _english_messages()
 
 # Image extensions the panel can preview in its dialog, mapped to the MIME type
 # the proxy answers with. Keep in sync with IMAGE_MIME in www/modules/format.js.
@@ -141,7 +130,7 @@ class HttpApi(HomeAssistantView):
         return self.json({"code": 1, "msg": msg}, status_code=status)
 
     async def _msg(self, request: web.Request, key: str, **kwargs: object) -> str:
-        """Translate a key via the user's HA language, with a Chinese fallback.
+        """Translate a key via the user's HA language, with an English fallback.
 
         The fetched table is cached on the request so one call handles several
         messages without re-reading the translation files.

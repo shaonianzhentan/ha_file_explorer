@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Só visible para administradores"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Só se permite unha instancia."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Requírese permiso de administrador"
+    },
+    "path_outside_config": {
+      "message": "A ruta está fóra do directorio de configuración de Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Ficheiro non atopado"
+    },
+    "dir_not_found": {
+      "message": "Cartafol non atopado"
+    },
+    "format_not_supported": {
+      "message": "Este formato de ficheiro non se pode ver en liña"
+    },
+    "video_too_large": {
+      "message": "O vídeo supera os 100 MB, descárgao para reproducilo"
+    },
+    "image_too_large": {
+      "message": "A imaxe supera os 32 MB, descárgaa para vela"
+    },
+    "invalid_domain": {
+      "message": "Dominio de integración non válido"
+    },
+    "no_local_brand": {
+      "message": "Non se atopou ningunha imaxe de marca local"
+    },
+    "unknown_action": {
+      "message": "Acción descoñecida"
+    },
+    "read_failed": {
+      "message": "Erro ao ler: {err}"
+    },
+    "invalid_params": {
+      "message": "Parámetros non válidos"
+    },
+    "name_exists": {
+      "message": "Xa existe un elemento co mesmo nome"
+    },
+    "create_success": {
+      "message": "Creado correctamente"
+    },
+    "cannot_overwrite_root": {
+      "message": "Non se pode sobrescribir o directorio raíz de configuración"
+    },
+    "operation_success": {
+      "message": "Operación correcta"
+    },
+    "operation_failed": {
+      "message": "Operación fallida: {err}"
+    },
+    "no_file_received": {
+      "message": "Non se recibiu ningún ficheiro"
+    },
+    "upload_success": {
+      "message": "Subido correctamente"
+    },
+    "upload_failed": {
+      "message": "Erro ao subir: {err}"
+    },
+    "save_success": {
+      "message": "Gardado correctamente"
+    },
+    "save_failed": {
+      "message": "Erro ao gardar: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Non se pode eliminar o directorio raíz de configuración"
+    },
+    "delete_success": {
+      "message": "Eliminado correctamente"
+    },
+    "delete_failed": {
+      "message": "Erro ao eliminar: {err}"
+    }
+  },
+  "common": {
+    "title": "Explorador de ficheiros",
+    "file": "ficheiro",
+    "folder": "cartafol",
+    "files": "Ficheiros",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Cartafol pai",
+    "refresh": "Actualizar",
+    "grid_view": "Mosaicos",
+    "list_view": "Lista",
+    "filter_placeholder": "Filtrar por nome",
+    "search_placeholder": "Buscar ficheiros",
+    "clear_search": "Borrar a busca",
+    "show_hide_sidebar": "Mostrar/ocultar a barra lateral de Home Assistant",
+    "hint_touch": "Abre o menú dun ficheiro para editalo, velo, descargalo, renomealo ou eliminalo.",
+    "more_options": "Máis opcións",
+    "loading": "Cargando…",
+    "load_failed": "Non se puido cargar este cartafol",
+    "retry": "Tentar de novo",
+    "no_results": "Non hai elementos coincidentes",
+    "view_options": "Opcións de vista",
+    "show_size": "Mostrar o tamaño do ficheiro",
+    "show_time": "Mostrar a data de modificación",
+    "drop_hint": "Solta para subir a este cartafol",
+    "confirm_upload": "Confirmar a subida",
+    "queue_title": "Cola de subida ({count})",
+    "queue_added": "{added} engadidos, {total} na cola",
+    "queue_folder_meta": "{files} ficheiros · {size}",
+    "queue_total": "{rows} elementos · {size}",
+    "queue_upload": "Subir todo",
+    "queue_clear": "Limpar",
+    "queue_progress": "Subindo {done}/{total}",
+    "queue_open": "Cola de subida ({count})",
+    "folder_unreadable": "Este navegador non abriu o cartafol arrastrado. Usa ⋯ → Subir cartafol para escollelo.",
+    "folder_unreadable_some": "Omítense {count} cartafoles ilexibles. Usa ⋯ → Subir cartafol.",
+    "remove": "Quitar",
+    "upload_target": "Destino",
+    "upload": "Subir",
+    "upload_total": "{total} ficheiros · {size}",
+    "empty_hint": "Non hai ficheiros neste cartafol. Usa os botóns de arriba para crear ou subir.",
+    "empty_files": "Non hai ficheiros",
+    "new_file": "Novo ficheiro",
+    "new_folder": "Novo cartafol",
+    "upload_files": "Subir ficheiros",
+    "upload_folder": "Subir cartafol",
+    "download_folder": "Descargar cartafol",
+    "rename_folder": "Renomear cartafol",
+    "delete_folder": "Eliminar cartafol",
+    "open": "Abrir",
+    "save": "Gardar",
+    "format": "Formatar",
+    "format_done": "Formateado",
+    "format_no_change": "Xa está correctamente formatado",
+    "format_unsupported": "Non hai formatador para este tipo de ficheiro",
+    "lint_ok": "Sintaxe correcta",
+    "lint_py_ok": "Espazos correctos",
+    "lint_issues_one": "{count} suxestión",
+    "lint_issues_other": "{count} suxestións",
+    "lint_line": "Liña {line}: {message}",
+    "lint_syntax": "non válido: {message}",
+    "lint_tab_indent": "usouse unha tabulación para a indentación (o formato cámbiaa por espazos)",
+    "lint_trailing_space": "espazos ao final da liña",
+    "lint_quote": "comiñas sen pechar",
+    "lint_odd_indent": "a indentación de {indent} non é múltiplo de 2",
+    "lint_no_colon_space": "falta un espazo despois de «{key}:»",
+    "lint_duplicate_key": "clave «{key}» duplicada (primeira na liña {line})",
+    "lint_final_newline": "non hai salto de liña ao final do ficheiro",
+    "lint_mixed_indent": "tabulacións e espazos mesturados na indentación (o formato non os cambia)",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "close": "Pechar",
+    "rename": "Renomear",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "download": "Descargar",
+    "preview": "Vista previa",
+    "preview_fit": "Axustar á xanela",
+    "preview_actual": "Tamaño real",
+    "preview_open": "Abrir nunha nova pestana",
+    "preview_prev": "Imaxe anterior",
+    "preview_next": "Imaxe seguinte",
+    "preview_loading": "Cargando imaxe…",
+    "preview_failed": "Non se puido abrir este ficheiro",
+    "preview_play": "Reproducir",
+    "current_name": "Nome actual",
+    "info": "Información",
+    "info_title": "Información do elemento",
+    "info_type": "Tipo",
+    "info_size": "Espazo usado",
+    "info_contents": "Contido",
+    "info_files": "ficheiros",
+    "info_folders": "cartafoles",
+    "info_created": "Creado",
+    "info_modified": "Modificado",
+    "info_accessed": "Aberto",
+    "info_permission": "Permisos",
+    "info_path": "Localización",
+    "info_unknown": "Descoñecido",
+    "info_loading": "Lendo detalles…",
+    "read_only": "só lectura",
+    "read_write": "lectura/escritura",
+    "overwrite_hint": "Nota: os ficheiros co mesmo nome serán sobrescritos.",
+    "unsupported_edit": "Este formato de ficheiro non se pode editar como texto.",
+    "saved": "Gardado",
+    "saved_error": "Erro ao gardar",
+    "request_failed": "Erro na solicitude",
+    "no_files": "Selecciona ficheiros primeiro",
+    "version": "Versión",
+    "author": "Autor",
+    "link": "Ligazón do proxecto",
+    "unsaved": "Tes cambios sen gardar. Descartalos?",
+    "new_name": "Novo nome para {type}",
+    "upload_success": "Subíronse {success} de {total} ficheiros",
+    "download_confirm": "Descargar «{name}»?",
+    "download_confirm_folder": "Descargar «{name}»? Primeiro empaquetarase nun zip.",
+    "delete_confirm": "Eliminar «{name}»? Isto non se pode desfacer.",
+    "items": "{count} ficheiros"
+  }
+}

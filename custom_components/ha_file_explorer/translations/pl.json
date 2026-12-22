@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Widoczne tylko dla administratorów"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Dozwolona jest tylko jedna instancja."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Wymagane uprawnienia administratora"
+    },
+    "path_outside_config": {
+      "message": "Ścieżka jest poza katalogiem konfiguracyjnym Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Plik nie znaleziony"
+    },
+    "dir_not_found": {
+      "message": "Folder nie znaleziony"
+    },
+    "format_not_supported": {
+      "message": "Ten format pliku nie może być wyświetlony online"
+    },
+    "video_too_large": {
+      "message": "Wideo przekracza 100 MB, pobierz je, aby odtworzyć"
+    },
+    "image_too_large": {
+      "message": "Obraz przekracza 32 MB, pobierz go, aby wyświetlić"
+    },
+    "invalid_domain": {
+      "message": "Nieprawidłowa domena integracji"
+    },
+    "no_local_brand": {
+      "message": "Nie znaleziono lokalnego obrazu marki"
+    },
+    "unknown_action": {
+      "message": "Nieznana akcja"
+    },
+    "read_failed": {
+      "message": "Błąd odczytu: {err}"
+    },
+    "invalid_params": {
+      "message": "Nieprawidłowe parametry"
+    },
+    "name_exists": {
+      "message": "Element o tej nazwie już istnieje"
+    },
+    "create_success": {
+      "message": "Utworzono pomyślnie"
+    },
+    "cannot_overwrite_root": {
+      "message": "Nie można nadpisać głównego katalogu konfiguracji"
+    },
+    "operation_success": {
+      "message": "Operacja zakończona"
+    },
+    "operation_failed": {
+      "message": "Operacja nie powiodła się: {err}"
+    },
+    "no_file_received": {
+      "message": "Nie otrzymano pliku"
+    },
+    "upload_success": {
+      "message": "Przesłano pomyślnie"
+    },
+    "upload_failed": {
+      "message": "Przesyłanie nie powiodło się: {err}"
+    },
+    "save_success": {
+      "message": "Zapisano pomyślnie"
+    },
+    "save_failed": {
+      "message": "Zapis nie powiódł się: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Nie można usunąć głównego katalogu konfiguracji"
+    },
+    "delete_success": {
+      "message": "Usunięto pomyślnie"
+    },
+    "delete_failed": {
+      "message": "Usuwanie nie powiodło się: {err}"
+    }
+  },
+  "common": {
+    "title": "Eksplorator plików",
+    "file": "plik",
+    "folder": "folder",
+    "files": "Pliki",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Folder nadrzędny",
+    "refresh": "Odśwież",
+    "grid_view": "Kafelki",
+    "list_view": "Lista",
+    "filter_placeholder": "Filtruj według nazwy",
+    "search_placeholder": "Szukaj plików",
+    "clear_search": "Wyczyść wyszukiwanie",
+    "show_hide_sidebar": "Pokaż/ukryj pasek boczny Home Assistant",
+    "hint_touch": "Otwórz menu pliku, aby go edytować, wyświetlić podgląd, pobrać, zmienić nazwę lub usunąć.",
+    "more_options": "Więcej opcji",
+    "loading": "Ładowanie…",
+    "load_failed": "Nie udało się wczytać folderu",
+    "retry": "Ponów",
+    "no_results": "Brak pasujących elementów",
+    "view_options": "Opcje widoku",
+    "show_size": "Pokaż rozmiar pliku",
+    "show_time": "Pokaż datę modyfikacji",
+    "drop_hint": "Upuść, aby przesłać do tego folderu",
+    "confirm_upload": "Potwierdź przesyłanie",
+    "queue_title": "Kolejka przesyłania ({count})",
+    "queue_added": "Dodano {added}, w kolejce {total}",
+    "queue_folder_meta": "{files} plików · {size}",
+    "queue_total": "{rows} elementów · {size}",
+    "queue_upload": "Prześlij wszystko",
+    "queue_clear": "Wyczyść",
+    "queue_progress": "Przesyłanie {done}/{total}",
+    "queue_open": "Kolejka przesyłania ({count})",
+    "folder_unreadable": "Ta przeglądarka nie rozwinęła upuszczonego folderu. Użyj ⋯ → Prześlij folder, aby go wybrać.",
+    "folder_unreadable_some": "Pominięto {count} nieczytelnych folderów. Użyj ⋯ → Prześlij folder.",
+    "remove": "Usuń",
+    "upload_target": "Miejsce docelowe",
+    "upload": "Prześlij",
+    "upload_total": "{total} plików · {size}",
+    "empty_hint": "Brak plików w tym folderze. Użyj przycisków powyżej, aby utworzyć lub przesłać.",
+    "empty_files": "Brak plików",
+    "new_file": "Nowy plik",
+    "new_folder": "Nowy folder",
+    "upload_files": "Prześlij pliki",
+    "upload_folder": "Prześlij folder",
+    "download_folder": "Pobierz folder",
+    "rename_folder": "Zmień nazwę folderu",
+    "delete_folder": "Usuń folder",
+    "open": "Otwórz",
+    "save": "Zapisz",
+    "format": "Formatuj",
+    "format_done": "Sformatowano",
+    "format_no_change": "Już poprawnie sformatowano",
+    "format_unsupported": "Brak formattera dla tego typu pliku",
+    "lint_ok": "Składnia OK",
+    "lint_py_ok": "Spacje OK",
+    "lint_issues_one": "{count} wskazówka",
+    "lint_issues_other": "{count} wskazówek",
+    "lint_line": "Wiersz {line}: {message}",
+    "lint_syntax": "nieprawidłowe: {message}",
+    "lint_tab_indent": "tab użyty do wcięcia (formatowanie zamieni go na spacje)",
+    "lint_trailing_space": "spacje na końcu wiersza",
+    "lint_quote": "niezamknięte cudzysłowy",
+    "lint_odd_indent": "wcięcie {indent} nie jest wielokrotnością 2",
+    "lint_no_colon_space": "brak spacji po «{key}:»",
+    "lint_duplicate_key": "klucz «{key}» powtórzony (pierwszy w wierszu {line})",
+    "lint_final_newline": "brak nowej linii na końcu pliku",
+    "lint_mixed_indent": "taby i spacje wymieszane we wcięciu (formatowanie tego nie zmienia)",
+    "cancel": "Anuluj",
+    "confirm": "Potwierdź",
+    "close": "Zamknij",
+    "rename": "Zmień nazwę",
+    "delete": "Usuń",
+    "edit": "Edytuj",
+    "download": "Pobierz",
+    "preview": "Podgląd",
+    "preview_fit": "Dopasuj do okna",
+    "preview_actual": "Rozmiar rzeczywisty",
+    "preview_open": "Otwórz w nowej karcie",
+    "preview_prev": "Poprzedni obraz",
+    "preview_next": "Następny obraz",
+    "preview_loading": "Ładowanie obrazu…",
+    "preview_failed": "Nie udało się otworzyć tego pliku",
+    "preview_play": "Odtwórz",
+    "current_name": "Aktualna nazwa",
+    "info": "Info",
+    "info_title": "Informacje o elemencie",
+    "info_type": "Typ",
+    "info_size": "Zajęte miejsce",
+    "info_contents": "Zawartość",
+    "info_files": "plików",
+    "info_folders": "folderów",
+    "info_created": "Utworzono",
+    "info_modified": "Zmodyfikowano",
+    "info_accessed": "Użyto",
+    "info_permission": "Uprawnienia",
+    "info_path": "Lokalizacja",
+    "info_unknown": "Nieznane",
+    "info_loading": "Odczytywanie szczegółów…",
+    "read_only": "tylko do odczytu",
+    "read_write": "odczyt/zapis",
+    "overwrite_hint": "Uwaga: pliki o tej samej nazwie zostaną nadpisane.",
+    "unsupported_edit": "Tego formatu pliku nie można edytować jako tekstu.",
+    "saved": "Zapisano",
+    "saved_error": "Błąd zapisu",
+    "request_failed": "Żądanie nie powiodło się",
+    "no_files": "Najpierw wybierz pliki",
+    "version": "Wersja",
+    "author": "Autor",
+    "link": "Link do projektu",
+    "unsaved": "Masz niezapisane zmiany. Odrzucić?",
+    "new_name": "Nowa nazwa dla {type}",
+    "upload_success": "Przesłano {success} z {total} plików",
+    "download_confirm": "Pobrać «{name}»?",
+    "download_confirm_folder": "Pobrać «{name}»? Najpierw zostanie spakowany do zip.",
+    "delete_confirm": "Usunąć «{name}»? Tej operacji nie można cofnąć.",
+    "items": "{count} plików"
+  }
+}

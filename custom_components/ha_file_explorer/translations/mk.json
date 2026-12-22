@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Видливо само за администратори"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Дозволен е само еден примерок."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Потребни се администраторски дозволи"
+    },
+    "path_outside_config": {
+      "message": "Патеката е надвор од конфигурациската папка на Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Датотеката не е пронајдена"
+    },
+    "dir_not_found": {
+      "message": "Папката не е пронајдена"
+    },
+    "format_not_supported": {
+      "message": "Овој формат не може да се прегледа онлајн"
+    },
+    "video_too_large": {
+      "message": "Видеото надминува 100 MB, преземете го"
+    },
+    "image_too_large": {
+      "message": "Сликата надминува 32 MB, преземете ја"
+    },
+    "invalid_domain": {
+      "message": "Неважечки домен на интеграција"
+    },
+    "no_local_brand": {
+      "message": "Нема локална слика на брендот"
+    },
+    "unknown_action": {
+      "message": "Непозната дејност"
+    },
+    "read_failed": {
+      "message": "Читањето не успеа: {err}"
+    },
+    "invalid_params": {
+      "message": "Неважечки параметри"
+    },
+    "name_exists": {
+      "message": "Веќе постои ставка со ова име"
+    },
+    "create_success": {
+      "message": "Успешно создадено"
+    },
+    "cannot_overwrite_root": {
+      "message": "Не може да се презапише главната конфигурациска папка"
+    },
+    "operation_success": {
+      "message": "Дејноста успеа"
+    },
+    "operation_failed": {
+      "message": "Дејноста не успеа: {err}"
+    },
+    "no_file_received": {
+      "message": "Нема добиена датотека"
+    },
+    "upload_success": {
+      "message": "Успешно качено"
+    },
+    "upload_failed": {
+      "message": "Качувањето не успеа: {err}"
+    },
+    "save_success": {
+      "message": "Успешно зачувано"
+    },
+    "save_failed": {
+      "message": "Зачувувањето не успеа: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Не може да се избрише главната конфигурациска папка"
+    },
+    "delete_success": {
+      "message": "Успешно избришано"
+    },
+    "delete_failed": {
+      "message": "Бришењето не успеа: {err}"
+    }
+  },
+  "common": {
+    "title": "Управувач со датотеки",
+    "file": "датотека",
+    "folder": "папка",
+    "files": "Датотеки",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Нагоре",
+    "refresh": "Освежи",
+    "grid_view": "Плочки",
+    "list_view": "Листа",
+    "filter_placeholder": "Филтрирај по име",
+    "search_placeholder": "Пребарувај датотеки",
+    "clear_search": "Исчисти пребарување",
+    "show_hide_sidebar": "Прикажи/сокри ја страничната лента на Home Assistant",
+    "hint_touch": "Отворете го менито на датотека за да ја уредите, прегледате, преземете, преименувате или избришете.",
+    "more_options": "Повеќе опции",
+    "loading": "Вчитавање…",
+    "load_failed": "Папката не може да се вчита",
+    "retry": "Обиди се повторно",
+    "no_results": "Нема совпаѓачки ставки",
+    "view_options": "Опции за приказ",
+    "show_size": "Прикажи големина",
+    "show_time": "Прикажи датум на промена",
+    "drop_hint": "Опуштете за да качите во оваа папка",
+    "confirm_upload": "Потврди качување",
+    "queue_title": "Ред за качување ({count})",
+    "queue_added": "Додадени {added}, вкупно {total}",
+    "queue_folder_meta": "{files} датотеки · {size}",
+    "queue_total": "{rows} ставки · {size}",
+    "queue_upload": "Качи сè",
+    "queue_clear": "Исчисти",
+    "queue_progress": "Качување {done}/{total}",
+    "queue_open": "Ред за качување ({count})",
+    "folder_unreadable": "Овој прелистувач не ја отвори папката што ја превлековте. Користете ⋯ → Качи папка.",
+    "folder_unreadable_some": "Пропуснати {count} нечитачки папки. Користете ⋯ → Качи папка.",
+    "remove": "Отстрани",
+    "upload_target": "Одредиште",
+    "upload": "Качи",
+    "upload_total": "{total} датотеки · {size}",
+    "empty_hint": "Нема датотеки во оваа папка. Користете ги копчињата погоре за создавање или качување.",
+    "empty_files": "Нема датотеки",
+    "new_file": "Нова датотека",
+    "new_folder": "Нова папка",
+    "upload_files": "Качи датотеки",
+    "upload_folder": "Качи папка",
+    "download_folder": "Превземи папка",
+    "rename_folder": "Преименувај папка",
+    "delete_folder": "Избриши папка",
+    "open": "Отвори",
+    "save": "Зачувај",
+    "format": "Форматирај",
+    "format_done": "Форматирано",
+    "format_no_change": "Веќе правилно форматирано",
+    "format_unsupported": "Нема форматер за овој тип датотека",
+    "lint_ok": "Синтаксата е во ред",
+    "lint_py_ok": "Празнините се во ред",
+    "lint_issues_one": "{count} забелешка",
+    "lint_issues_other": "{count} забелешки",
+    "lint_line": "Ред {line}: {message}",
+    "lint_syntax": "неважечко: {message}",
+    "lint_tab_indent": "таб е искористен за вовлекување (форматирањето го заменува со празнини)",
+    "lint_trailing_space": "празнини на крајот од редот",
+    "lint_quote": "незатворени наводници",
+    "lint_odd_indent": "вовлекувањето {indent} не е деливо со 2",
+    "lint_no_colon_space": "недостасува празнина по „{key}:“",
+    "lint_duplicate_key": "клучот „{key}“ се повторува (првпат на ред {line})",
+    "lint_final_newline": "нема нов ред на крајот од датотеката",
+    "lint_mixed_indent": "табови и празнини се измешани во вовлекувањето (форматирањето не ги менува)",
+    "cancel": "Откажи",
+    "confirm": "Потврди",
+    "close": "Затвори",
+    "rename": "Преименувај",
+    "delete": "Избриши",
+    "edit": "Уреди",
+    "download": "Превземи",
+    "preview": "Преглед",
+    "preview_fit": "Прилагоди на прозорецот",
+    "preview_actual": "Вистинска големина",
+    "preview_open": "Отвори во ново окно",
+    "preview_prev": "Претходна слика",
+    "preview_next": "Следна слика",
+    "preview_loading": "Вчитавање слика…",
+    "preview_failed": "Датотеката не може да се отвори",
+    "preview_play": "Пушти",
+    "current_name": "Сегашно име",
+    "info": "Информации",
+    "info_title": "Информации за ставката",
+    "info_type": "Тип",
+    "info_size": "Искористен простор",
+    "info_contents": "Содржина",
+    "info_files": "датотеки",
+    "info_folders": "папки",
+    "info_created": "Создадена",
+    "info_modified": "Променета",
+    "info_accessed": "Отворена",
+    "info_permission": "Дозволи",
+    "info_path": "Локација",
+    "info_unknown": "Непознато",
+    "info_loading": "Читање детали…",
+    "read_only": "само за читање",
+    "read_write": "читање/пишување",
+    "overwrite_hint": "Забелешка: датотеки со исто име ќе бидат презапишани.",
+    "unsupported_edit": "Овој формат не може да се уреди како текст.",
+    "saved": "Зачувано",
+    "saved_error": "Зачувувањето не успеа",
+    "request_failed": "Барањето не успеа",
+    "no_files": "Прво изберете датотеки",
+    "version": "Верзија",
+    "author": "Автор",
+    "link": "Линк до проектот",
+    "unsaved": "Имате незачувани промени. Да ги отфрлите?",
+    "new_name": "Ново име за {type}",
+    "upload_success": "Качени {success} од {total} датотеки",
+    "download_confirm": "Да се превземе „{name}“?",
+    "download_confirm_folder": "Да се превземе „{name}“? Прво ќе биде спакувано во zip.",
+    "delete_confirm": "Да се избрише „{name}“? Ова не може да се поништи.",
+    "items": "{count} датотеки"
+  }
+}

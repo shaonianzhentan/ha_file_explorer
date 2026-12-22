@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Csak rendszergazdák láthatják"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Csak egy példány engedélyezett."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Rendszergazdai jogosultság szükséges"
+    },
+    "path_outside_config": {
+      "message": "Az útvonal a Home Assistant konfigurációs könyvtárán kívül van"
+    },
+    "file_not_found": {
+      "message": "A fájl nem található"
+    },
+    "dir_not_found": {
+      "message": "A mappa nem található"
+    },
+    "format_not_supported": {
+      "message": "Ez a fájlformátum nem tekinthető meg online"
+    },
+    "video_too_large": {
+      "message": "A videó meghaladja a 100 MB-ot, töltse le a lejátszáshoz"
+    },
+    "image_too_large": {
+      "message": "A kép meghaladja a 32 MB-ot, töltse le a megtekintéshez"
+    },
+    "invalid_domain": {
+      "message": "Érvénytelen integrációs domén"
+    },
+    "no_local_brand": {
+      "message": "Nem található helyi márkakép"
+    },
+    "unknown_action": {
+      "message": "Ismeretlen művelet"
+    },
+    "read_failed": {
+      "message": "Olvasási hiba: {err}"
+    },
+    "invalid_params": {
+      "message": "Érvénytelen paraméterek"
+    },
+    "name_exists": {
+      "message": "Már létezik ilyen nevű elem"
+    },
+    "create_success": {
+      "message": "Sikeresen létrehozva"
+    },
+    "cannot_overwrite_root": {
+      "message": "A konfigurációs gyökérkönyvtár nem írható felül"
+    },
+    "operation_success": {
+      "message": "A művelet sikerült"
+    },
+    "operation_failed": {
+      "message": "A művelet sikertelen: {err}"
+    },
+    "no_file_received": {
+      "message": "Nem érkezett fájl"
+    },
+    "upload_success": {
+      "message": "Sikeresen feltöltve"
+    },
+    "upload_failed": {
+      "message": "A feltöltés sikertelen: {err}"
+    },
+    "save_success": {
+      "message": "Sikeresen mentve"
+    },
+    "save_failed": {
+      "message": "A mentés sikertelen: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "A konfigurációs gyökérkönyvtár nem törölhető"
+    },
+    "delete_success": {
+      "message": "Sikeresen törölve"
+    },
+    "delete_failed": {
+      "message": "A törlés sikertelen: {err}"
+    }
+  },
+  "common": {
+    "title": "Fájlkezelő",
+    "file": "fájl",
+    "folder": "mappa",
+    "files": "Fájlok",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Szülőmappa",
+    "refresh": "Frissítés",
+    "grid_view": "Csempék",
+    "list_view": "Lista",
+    "filter_placeholder": "Szűrés név szerint",
+    "search_placeholder": "Fájlok keresése",
+    "clear_search": "Keresés törlése",
+    "show_hide_sidebar": "Home Assistant oldalsáv megjelenítése/elrejtése",
+    "hint_touch": "Nyissa meg egy fájl menüjét a szerkesztéshez, előnézethez, letöltéshez, átnevezéshez vagy törléshez.",
+    "more_options": "Több lehetőség",
+    "loading": "Betöltés…",
+    "load_failed": "A mappa betöltése nem sikerült",
+    "retry": "Újra",
+    "no_results": "Nincs egyező elem",
+    "view_options": "Nézeti beállítások",
+    "show_size": "Fájlméret megjelenítése",
+    "show_time": "Módosítás dátumának megjelenítése",
+    "drop_hint": "Engedje el a feltöltéshez ebbe a mappába",
+    "confirm_upload": "Feltöltés megerősítése",
+    "queue_title": "Feltöltési sor ({count})",
+    "queue_added": "{added} hozzáadva, {total} a sorban",
+    "queue_folder_meta": "{files} fájl · {size}",
+    "queue_total": "{rows} elem · {size}",
+    "queue_upload": "Összes feltöltése",
+    "queue_clear": "Törlés",
+    "queue_progress": "Feltöltés {done}/{total}",
+    "queue_open": "Feltöltési sor ({count})",
+    "folder_unreadable": "Ez a böngésző nem bontotta ki a behúzott mappát. Használja a ⋯ → Mappa feltöltése lehetőséget.",
+    "folder_unreadable_some": "{count} olvashatatlan mappa kihagyva. Használja a ⋯ → Mappa feltöltése lehetőséget.",
+    "remove": "Eltávolítás",
+    "upload_target": "Cél",
+    "upload": "Feltöltés",
+    "upload_total": "{total} fájl · {size}",
+    "empty_hint": "Nincsenek fájlok ebben a mappában. A fenti gombokkal létrehozhat vagy feltölthet.",
+    "empty_files": "Nincsenek fájlok",
+    "new_file": "Új fájl",
+    "new_folder": "Új mappa",
+    "upload_files": "Fájlok feltöltése",
+    "upload_folder": "Mappa feltöltése",
+    "download_folder": "Mappa letöltése",
+    "rename_folder": "Mappa átnevezése",
+    "delete_folder": "Mappa törlése",
+    "open": "Megnyitás",
+    "save": "Mentés",
+    "format": "Formátum",
+    "format_done": "Formázva",
+    "format_no_change": "Már megfelelően formázva",
+    "format_unsupported": "Nincs formátumozó ehhez a fájltípushoz",
+    "lint_ok": "Szintaxis rendben",
+    "lint_py_ok": "Szóközök rendben",
+    "lint_issues_one": "{count} tipp",
+    "lint_issues_other": "{count} tipp",
+    "lint_line": "{line}. sor: {message}",
+    "lint_syntax": "érvénytelen: {message}",
+    "lint_tab_indent": "tab használata a behúzáshoz (a formázás szóközökre cseréli)",
+    "lint_trailing_space": "szóközök a sor végén",
+    "lint_quote": "nem zárt idézőjelek",
+    "lint_odd_indent": "a {indent} behúzás nem 2 többszöröse",
+    "lint_no_colon_space": "hiányzó szóköz a „{key}:” után",
+    "lint_duplicate_key": "a „{key}” kulcs duplikált (először a {line}. sorban)",
+    "lint_final_newline": "nincs új sor a fájl végén",
+    "lint_mixed_indent": "tab és szóközök keverve a behúzásban (a formázás nem változtat rajta)",
+    "cancel": "Mégse",
+    "confirm": "Megerősítés",
+    "close": "Bezárás",
+    "rename": "Átnevezés",
+    "delete": "Törlés",
+    "edit": "Szerkesztés",
+    "download": "Letöltés",
+    "preview": "Előnézet",
+    "preview_fit": "Illesztés az ablakhoz",
+    "preview_actual": "Eredeti méret",
+    "preview_open": "Megnyitás új lapon",
+    "preview_prev": "Előző kép",
+    "preview_next": "Következő kép",
+    "preview_loading": "Kép betöltése…",
+    "preview_failed": "A fájl nem nyitható meg",
+    "preview_play": "Lejátszás",
+    "current_name": "Jelenlegi név",
+    "info": "Info",
+    "info_title": "Elem adatai",
+    "info_type": "Típus",
+    "info_size": "Felhasznált hely",
+    "info_contents": "Tartalom",
+    "info_files": "fájl",
+    "info_folders": "mappa",
+    "info_created": "Létrehozva",
+    "info_modified": "Módosítva",
+    "info_accessed": "Megnyitva",
+    "info_permission": "Jogosultságok",
+    "info_path": "Hely",
+    "info_unknown": "Ismeretlen",
+    "info_loading": "Részletek olvasása…",
+    "read_only": "csak olvasható",
+    "read_write": "olvasás/írás",
+    "overwrite_hint": "Megjegyzés: az azonos nevű fájlok felülírásra kerülnek.",
+    "unsupported_edit": "Ez a fájltípus nem szerkeszthető szövegként.",
+    "saved": "Mentve",
+    "saved_error": "Mentés sikertelen",
+    "request_failed": "A kérés sikertelen",
+    "no_files": "Először válasszon fájlokat",
+    "version": "Verzió",
+    "author": "Szerző",
+    "link": "Projekt link",
+    "unsaved": "Nem mentett módosításai vannak. Elveti őket?",
+    "new_name": "Új név: {type}",
+    "upload_success": "{success} / {total} fájl feltöltve",
+    "download_confirm": "Letölti a(z) „{name}”-t?",
+    "download_confirm_folder": "Letölti a(z) „{name}” mappát? Először zip-be csomagoljuk.",
+    "delete_confirm": "Törli a(z) „{name}”-t? Ez nem vonható vissza.",
+    "items": "{count} fájl"
+  }
+}

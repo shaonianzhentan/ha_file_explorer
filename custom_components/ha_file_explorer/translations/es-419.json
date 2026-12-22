@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Visible solo para administradores"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Solo se permite una instancia."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Se requieren permisos de administrador"
+    },
+    "path_outside_config": {
+      "message": "La ruta está fuera del directorio de configuración de Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Archivo no encontrado"
+    },
+    "dir_not_found": {
+      "message": "Carpeta no encontrada"
+    },
+    "format_not_supported": {
+      "message": "Este formato de archivo no se puede ver en línea"
+    },
+    "video_too_large": {
+      "message": "El video supera los 100 MB, descárgalo para reproducirlo"
+    },
+    "image_too_large": {
+      "message": "La imagen supera los 32 MB, descárgala para verla"
+    },
+    "invalid_domain": {
+      "message": "Dominio de integración no válido"
+    },
+    "no_local_brand": {
+      "message": "No se encontró ninguna imagen de marca local"
+    },
+    "unknown_action": {
+      "message": "Acción desconocida"
+    },
+    "read_failed": {
+      "message": "Error al leer: {err}"
+    },
+    "invalid_params": {
+      "message": "Parámetros no válidos"
+    },
+    "name_exists": {
+      "message": "Ya existe un elemento con el mismo nombre"
+    },
+    "create_success": {
+      "message": "Creado correctamente"
+    },
+    "cannot_overwrite_root": {
+      "message": "No se puede sobrescribir el directorio raíz de configuración"
+    },
+    "operation_success": {
+      "message": "Operación correcta"
+    },
+    "operation_failed": {
+      "message": "Operación fallida: {err}"
+    },
+    "no_file_received": {
+      "message": "No se recibió ningún archivo"
+    },
+    "upload_success": {
+      "message": "Subido correctamente"
+    },
+    "upload_failed": {
+      "message": "Error al subir: {err}"
+    },
+    "save_success": {
+      "message": "Guardado correctamente"
+    },
+    "save_failed": {
+      "message": "Error al guardar: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "No se puede eliminar el directorio raíz de configuración"
+    },
+    "delete_success": {
+      "message": "Eliminado correctamente"
+    },
+    "delete_failed": {
+      "message": "Error al eliminar: {err}"
+    }
+  },
+  "common": {
+    "title": "Explorador de archivos",
+    "file": "archivo",
+    "folder": "carpeta",
+    "files": "Archivos",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Carpeta superior",
+    "refresh": "Actualizar",
+    "grid_view": "Mosaicos",
+    "list_view": "Lista",
+    "filter_placeholder": "Filtrar por nombre",
+    "search_placeholder": "Buscar archivos",
+    "clear_search": "Borrar búsqueda",
+    "show_hide_sidebar": "Mostrar/ocultar la barra lateral de Home Assistant",
+    "hint_touch": "Abre el menú de un archivo para editarlo, verlo, descargarlo, renombrarlo o eliminarlo.",
+    "more_options": "Más opciones",
+    "loading": "Cargando…",
+    "load_failed": "No se pudo cargar esta carpeta",
+    "retry": "Reintentar",
+    "no_results": "No hay elementos coincidentes",
+    "view_options": "Opciones de vista",
+    "show_size": "Mostrar tamaño del archivo",
+    "show_time": "Mostrar fecha de modificación",
+    "drop_hint": "Suelta para subir a esta carpeta",
+    "confirm_upload": "Confirmar carga",
+    "queue_title": "Cola de carga ({count})",
+    "queue_added": "{added} agregados, {total} en la cola",
+    "queue_folder_meta": "{files} archivos · {size}",
+    "queue_total": "{rows} elementos · {size}",
+    "queue_upload": "Subir todo",
+    "queue_clear": "Limpiar",
+    "queue_progress": "Subiendo {done}/{total}",
+    "queue_open": "Cola de carga ({count})",
+    "folder_unreadable": "Este navegador no abrió la carpeta arrastrada. Usa ⋯ → Subir carpeta para seleccionarla.",
+    "folder_unreadable_some": "Se omitieron {count} carpetas ilegibles. Usa ⋯ → Subir carpeta.",
+    "remove": "Quitar",
+    "upload_target": "Destino",
+    "upload": "Subir",
+    "upload_total": "{total} archivos · {size}",
+    "empty_hint": "No hay archivos en esta carpeta. Usa los botones de arriba para crear o subir.",
+    "empty_files": "No hay archivos",
+    "new_file": "Nuevo archivo",
+    "new_folder": "Nueva carpeta",
+    "upload_files": "Subir archivos",
+    "upload_folder": "Subir carpeta",
+    "download_folder": "Descargar carpeta",
+    "rename_folder": "Renombrar carpeta",
+    "delete_folder": "Eliminar carpeta",
+    "open": "Abrir",
+    "save": "Guardar",
+    "format": "Formatear",
+    "format_done": "Formateado",
+    "format_no_change": "Ya está bien formateado",
+    "format_unsupported": "No hay formateador para este tipo de archivo",
+    "lint_ok": "Sintaxis correcta",
+    "lint_py_ok": "Espacios correctos",
+    "lint_issues_one": "{count} sugerencia",
+    "lint_issues_other": "{count} sugerencias",
+    "lint_line": "Línea {line}: {message}",
+    "lint_syntax": "no válido: {message}",
+    "lint_tab_indent": "se usó una tabulación para la indentación (el formateo la cambia por espacios)",
+    "lint_trailing_space": "espacios al final de la línea",
+    "lint_quote": "comillas sin cerrar",
+    "lint_odd_indent": "la indentación de {indent} no es múltiplo de 2",
+    "lint_no_colon_space": "falta un espacio después de «{key}:»",
+    "lint_duplicate_key": "clave «{key}» duplicada (primera en la línea {line})",
+    "lint_final_newline": "no hay salto de línea al final del archivo",
+    "lint_mixed_indent": "tabulaciones y espacios mezclados en la indentación (el formateo no los cambia)",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "close": "Cerrar",
+    "rename": "Renombrar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "download": "Descargar",
+    "preview": "Vista previa",
+    "preview_fit": "Ajustar a la ventana",
+    "preview_actual": "Tamaño real",
+    "preview_open": "Abrir en una pestaña nueva",
+    "preview_prev": "Imagen anterior",
+    "preview_next": "Imagen siguiente",
+    "preview_loading": "Cargando imagen…",
+    "preview_failed": "No se pudo abrir este archivo",
+    "preview_play": "Reproducir",
+    "current_name": "Nombre actual",
+    "info": "Información",
+    "info_title": "Información del elemento",
+    "info_type": "Tipo",
+    "info_size": "Espacio usado",
+    "info_contents": "Contenido",
+    "info_files": "archivos",
+    "info_folders": "carpetas",
+    "info_created": "Creado",
+    "info_modified": "Modificado",
+    "info_accessed": "Abierto",
+    "info_permission": "Permisos",
+    "info_path": "Ubicación",
+    "info_unknown": "Desconocido",
+    "info_loading": "Leyendo detalles…",
+    "read_only": "solo lectura",
+    "read_write": "lectura/escritura",
+    "overwrite_hint": "Nota: los archivos con el mismo nombre se sobrescribirán.",
+    "unsupported_edit": "Este formato de archivo no se puede editar como texto.",
+    "saved": "Guardado",
+    "saved_error": "Error al guardar",
+    "request_failed": "Error en la solicitud",
+    "no_files": "Selecciona archivos primero",
+    "version": "Versión",
+    "author": "Autor",
+    "link": "Enlace del proyecto",
+    "unsaved": "Tienes cambios sin guardar. ¿Descartarlos?",
+    "new_name": "Nuevo nombre para {type}",
+    "upload_success": "Se subieron {success} de {total} archivos",
+    "download_confirm": "¿Descargar «{name}»?",
+    "download_confirm_folder": "¿Descargar «{name}»? Primero se empaqueta en un zip.",
+    "delete_confirm": "¿Eliminar «{name}»? Esta acción no se puede deshacer.",
+    "items": "{count} archivos"
+  }
+}

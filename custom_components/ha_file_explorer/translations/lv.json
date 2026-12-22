@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Redzams tikai administratoriem"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Atļauts tikai viens gadījums."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Nepieciešamas administratora atļaujas"
+    },
+    "path_outside_config": {
+      "message": "Ceļš ir ārpus Home Assistant konfigurācijas mapes"
+    },
+    "file_not_found": {
+      "message": "Fails nav atrasts"
+    },
+    "dir_not_found": {
+      "message": "Mape nav atrasta"
+    },
+    "format_not_supported": {
+      "message": "Šo faila formātu nevar skatīt tiešsaistē"
+    },
+    "video_too_large": {
+      "message": "Video pārsniedz 100 MB, lejupielādējiet to"
+    },
+    "image_too_large": {
+      "message": "Attēls pārsniedz 32 MB, lejupielādējiet to"
+    },
+    "invalid_domain": {
+      "message": "Nederīgs integrācijas domēns"
+    },
+    "no_local_brand": {
+      "message": "Nav atrasts vietējais zīmola attēls"
+    },
+    "unknown_action": {
+      "message": "Nezināma darbība"
+    },
+    "read_failed": {
+      "message": "Lasīšana neizdevās: {err}"
+    },
+    "invalid_params": {
+      "message": "Nederīgi parametri"
+    },
+    "name_exists": {
+      "message": "Vienums ar šādu nosaukumu jau pastāv"
+    },
+    "create_success": {
+      "message": "Izveidots veiksmīgi"
+    },
+    "cannot_overwrite_root": {
+      "message": "Nevar pārrakstīt konfigurācijas saknes mapi"
+    },
+    "operation_success": {
+      "message": "Darbība izdevusies"
+    },
+    "operation_failed": {
+      "message": "Darbība neizdevusies: {err}"
+    },
+    "no_file_received": {
+      "message": "Fails nav saņemts"
+    },
+    "upload_success": {
+      "message": "Augšupielādēts veiksmīgi"
+    },
+    "upload_failed": {
+      "message": "Augšupielāde neizdevās: {err}"
+    },
+    "save_success": {
+      "message": "Saglabāts veiksmīgi"
+    },
+    "save_failed": {
+      "message": "Saglabāšana neizdevās: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Nevar izdzēst konfigurācijas saknes mapi"
+    },
+    "delete_success": {
+      "message": "Izdzēsts veiksmīgi"
+    },
+    "delete_failed": {
+      "message": "Izdzēšana neizdevās: {err}"
+    }
+  },
+  "common": {
+    "title": "Failu pārvaldnieks",
+    "file": "fails",
+    "folder": "mape",
+    "files": "Faili",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Vecākmape",
+    "refresh": "Atsvaidzināt",
+    "grid_view": "Flīzes",
+    "list_view": "Saraksts",
+    "filter_placeholder": "Filtrēt pēc nosaukuma",
+    "search_placeholder": "Meklēt failus",
+    "clear_search": "Notīrīt meklēšanu",
+    "show_hide_sidebar": "Rādīt/paslēpt Home Assistant sānu joslu",
+    "hint_touch": "Atveriet faila izvēlni, lai to rediģētu, priekšskatītu, lejupielādētu, pārdēvētu vai dzēstu.",
+    "more_options": "Vairāk iespēju",
+    "loading": "Ielādē…",
+    "load_failed": "Neizdevās ielādēt mapi",
+    "retry": "Mēģināt vēlreiz",
+    "no_results": "Nav atbilstošu vienumu",
+    "view_options": "Skata iespējas",
+    "show_size": "Rādīt faila izmēru",
+    "show_time": "Rādīt izmaiņu datumu",
+    "drop_hint": "Atlaidiet, lai augšupielādētu šajā mapē",
+    "confirm_upload": "Apstiprināt augšupielādi",
+    "queue_title": "Augšupielādes rinda ({count})",
+    "queue_added": "Pievienoti {added}, rindā {total}",
+    "queue_folder_meta": "{files} faili · {size}",
+    "queue_total": "{rows} vienumi · {size}",
+    "queue_upload": "Augšupielādēt visu",
+    "queue_clear": "Notīrīt",
+    "queue_progress": "Augšupielādē {done}/{total}",
+    "queue_open": "Augšupielādes rinda ({count})",
+    "folder_unreadable": "Šis pārlūks neizvērsa nomesto mapi. Izmantojiet ⋯ → Augšupielādēt mapi.",
+    "folder_unreadable_some": "Izlaistas {count} nelasāmas mapes. Izmantojiet ⋯ → Augšupielādēt mapi.",
+    "remove": "Noņemt",
+    "upload_target": "Mērķis",
+    "upload": "Augšupielādēt",
+    "upload_total": "{total} faili · {size}",
+    "empty_hint": "Šajā mapē nav failu. Izmantojiet augstāk esošās pogas izveidei vai augšupielādei.",
+    "empty_files": "Nav failu",
+    "new_file": "Jauns fails",
+    "new_folder": "Jauna mape",
+    "upload_files": "Augšupielādēt failus",
+    "upload_folder": "Augšupielādēt mapi",
+    "download_folder": "Lejupielādēt mapi",
+    "rename_folder": "Pārdēvēt mapi",
+    "delete_folder": "Dzēst mapi",
+    "open": "Atvērt",
+    "save": "Saglabāt",
+    "format": "Formatēt",
+    "format_done": "Formatēts",
+    "format_no_change": "Jau pareizi formatēts",
+    "format_unsupported": "Šim faila tipam nav formātētāja",
+    "lint_ok": "Sintakse kārtībā",
+    "lint_py_ok": "Atstarpes kārtībā",
+    "lint_issues_one": "{count} padoms",
+    "lint_issues_other": "{count} padomi",
+    "lint_line": "Rinda {line}: {message}",
+    "lint_syntax": "nederīgs: {message}",
+    "lint_tab_indent": "tab izmantots atkāpei (formatēšana to nomainīs ar atstarpēm)",
+    "lint_trailing_space": "atstarpes rindas beigās",
+    "lint_quote": "neslēgtas pēdiņas",
+    "lint_odd_indent": "atkāpe {indent} nav 2 reizinājums",
+    "lint_no_colon_space": "trūkst atstarpes pēc „{key}:“",
+    "lint_duplicate_key": "atslēga „{key}“ atkārtojas (pirmoreiz rindā {line})",
+    "lint_final_newline": "faila beigās nav jaunas rindas",
+    "lint_mixed_indent": "tab un atstarpes jauktas atkāpē (formatēšana tās nemaina)",
+    "cancel": "Atcelt",
+    "confirm": "Apstiprināt",
+    "close": "Aizvērt",
+    "rename": "Pārdēvēt",
+    "delete": "Dzēst",
+    "edit": "Rediģēt",
+    "download": "Lejupielādēt",
+    "preview": "Priekšskatījums",
+    "preview_fit": "Pielāgot logam",
+    "preview_actual": "Īstais izmērs",
+    "preview_open": "Atvērt jaunā cilnē",
+    "preview_prev": "Iepriekšējais attēls",
+    "preview_next": "Nākamais attēls",
+    "preview_loading": "Ielādē attēlu…",
+    "preview_failed": "Neizdevās atvērt failu",
+    "preview_play": "Atskaņot",
+    "current_name": "Pašreizējais nosaukums",
+    "info": "Informācija",
+    "info_title": "Vienuma informācija",
+    "info_type": "Tips",
+    "info_size": "Izmantotā vieta",
+    "info_contents": "Saturs",
+    "info_files": "faili",
+    "info_folders": "mapes",
+    "info_created": "Izveidots",
+    "info_modified": "Mainīts",
+    "info_accessed": "Atvērts",
+    "info_permission": "Tiesības",
+    "info_path": "Atrašanās vieta",
+    "info_unknown": "Nezināms",
+    "info_loading": "Lasīt informāciju…",
+    "read_only": "tikai lasīšanai",
+    "read_write": "lasīšana/rakstīšana",
+    "overwrite_hint": "Piezīme: faili ar tādu pašu nosaukumu tiks pārrakstīti.",
+    "unsupported_edit": "Šo faila formātu nevar rediģēt kā tekstu.",
+    "saved": "Saglabāts",
+    "saved_error": "Saglabāšana neizdevās",
+    "request_failed": "Pieprasījums neizdevās",
+    "no_files": "Vispirms atlasiet failus",
+    "version": "Versija",
+    "author": "Autors",
+    "link": "Projekta saite",
+    "unsaved": "Jums ir nesaglabātas izmaiņas. Vai tās atmest?",
+    "new_name": "Jauns nosaukums: {type}",
+    "upload_success": "Augšupielādēti {success} no {total} failiem",
+    "download_confirm": "Lejupielādēt „{name}”?",
+    "download_confirm_folder": "Lejupielādēt „{name}”? Vispirms tas tiks iesaiņots zip.",
+    "delete_confirm": "Dzēst „{name}”? Šo darbību nevar atsaukt.",
+    "items": "{count} faili"
+  }
+}

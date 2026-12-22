@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "เห็นเฉพาะผู้ดูแลระบบ"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "อนุญาตให้มีได้เพียงอินสแตนซ์เดียว"
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "ต้องการสิทธิ์ผู้ดูแลระบบ"
+    },
+    "path_outside_config": {
+      "message": "เส้นทางอยู่นอกโฟลเดอร์การตั้งค่า Home Assistant"
+    },
+    "file_not_found": {
+      "message": "ไม่พบไฟล์"
+    },
+    "dir_not_found": {
+      "message": "ไม่พบโฟลเดอร์"
+    },
+    "format_not_supported": {
+      "message": "ไม่สามารถดูตัวอย่างรูปแบบไฟล์นี้ทางออนไลน์"
+    },
+    "video_too_large": {
+      "message": "วิดีโอเกิน 100 MB กรุณาดาวน์โหลดเพื่อเล่น"
+    },
+    "image_too_large": {
+      "message": "รูปภาพเกิน 32 MB กรุณาดาวน์โหลดเพื่อดู"
+    },
+    "invalid_domain": {
+      "message": "โดเมนการผสานรวมไม่ถูกต้อง"
+    },
+    "no_local_brand": {
+      "message": "ไม่พบรูปแบรนด์ในเครื่อง"
+    },
+    "unknown_action": {
+      "message": "การกระทำที่ไม่รู้จัก"
+    },
+    "read_failed": {
+      "message": "อ่านไม่สำเร็จ: {err}"
+    },
+    "invalid_params": {
+      "message": "พารามิเตอร์ไม่ถูกต้อง"
+    },
+    "name_exists": {
+      "message": "มีรายการชื่อนี้อยู่แล้ว"
+    },
+    "create_success": {
+      "message": "สร้างสำเร็จ"
+    },
+    "cannot_overwrite_root": {
+      "message": "ไม่สามารถเขียนทับโฟลเดอร์รากการตั้งค่า"
+    },
+    "operation_success": {
+      "message": "ดำเนินการสำเร็จ"
+    },
+    "operation_failed": {
+      "message": "ดำเนินการไม่สำเร็จ: {err}"
+    },
+    "no_file_received": {
+      "message": "ไม่ได้รับไฟล์"
+    },
+    "upload_success": {
+      "message": "อัปโหลดสำเร็จ"
+    },
+    "upload_failed": {
+      "message": "อัปโหลดไม่สำเร็จ: {err}"
+    },
+    "save_success": {
+      "message": "บันทึกสำเร็จ"
+    },
+    "save_failed": {
+      "message": "บันทึกไม่สำเร็จ: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "ไม่สามารถลบโฟลเดอร์รากการตั้งค่า"
+    },
+    "delete_success": {
+      "message": "ลบสำเร็จ"
+    },
+    "delete_failed": {
+      "message": "ลบไม่สำเร็จ: {err}"
+    }
+  },
+  "common": {
+    "title": "ตัวจัดการไฟล์",
+    "file": "ไฟล์",
+    "folder": "โฟลเดอร์",
+    "files": "ไฟล์",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "โฟลเดอร์หลัก",
+    "refresh": "รีเฟรช",
+    "grid_view": "ไทล์",
+    "list_view": "รายการ",
+    "filter_placeholder": "กรองตามชื่อ",
+    "search_placeholder": "ค้นหาไฟล์",
+    "clear_search": "ล้างการค้นหา",
+    "show_hide_sidebar": "แสดง/ซ่อนแถบด้านข้าง Home Assistant",
+    "hint_touch": "เปิดเมนูของไฟล์เพื่อแก้ไข ดูตัวอย่าง ดาวน์โหลด เปลี่ยนชื่อ หรือลบ",
+    "more_options": "ตัวเลือกเพิ่มเติม",
+    "loading": "กำลังโหลด…",
+    "load_failed": "ไม่สามารถโหลดโฟลเดอร์",
+    "retry": "ลองอีกครั้ง",
+    "no_results": "ไม่พบรายการที่ตรง",
+    "view_options": "ตัวเลือกการมองเห็น",
+    "show_size": "แสดงขนาดไฟล์",
+    "show_time": "แสดงวันที่แก้ไข",
+    "drop_hint": "ปล่อยเพื่ออัปโหลดไปยังโฟลเดอร์นี้",
+    "confirm_upload": "ยืนยันการอัปโหลด",
+    "queue_title": "คิวอัปโหลด ({count})",
+    "queue_added": "เพิ่ม {added} รายการ ในคิว {total}",
+    "queue_folder_meta": "{files} ไฟล์ · {size}",
+    "queue_total": "{rows} รายการ · {size}",
+    "queue_upload": "อัปโหลดทั้งหมด",
+    "queue_clear": "ล้าง",
+    "queue_progress": "กำลังอัปโหลด {done}/{total}",
+    "queue_open": "คิวอัปโหลด ({count})",
+    "folder_unreadable": "เบราว์เซอร์นี้ไม่ได้ขยายโฟลเดอร์ที่ลากมา ใช้ ⋯ → อัปโหลดโฟลเดอร์เพื่อเลือก",
+    "folder_unreadable_some": "ข้ามโฟลเดอร์ที่อ่านไม่ได้ {count} รายการ ใช้ ⋯ → อัปโหลดโฟลเดอร์",
+    "remove": "ลบออก",
+    "upload_target": "ปลายทาง",
+    "upload": "อัปโหลด",
+    "upload_total": "{total} ไฟล์ · {size}",
+    "empty_hint": "ไม่มีไฟล์ในโฟลเดอร์นี้ ใช้ปุ่มด้านบนเพื่อสร้างหรืออัปโหลด",
+    "empty_files": "ไม่มีไฟล์",
+    "new_file": "ไฟล์ใหม่",
+    "new_folder": "โฟลเดอร์ใหม่",
+    "upload_files": "อัปโหลดไฟล์",
+    "upload_folder": "อัปโหลดโฟลเดอร์",
+    "download_folder": "ดาวน์โหลดโฟลเดอร์",
+    "rename_folder": "เปลี่ยนชื่อโฟลเดอร์",
+    "delete_folder": "ลบโฟลเดอร์",
+    "open": "เปิด",
+    "save": "บันทึก",
+    "format": "จัดรูปแบบ",
+    "format_done": "จัดรูปแบบแล้ว",
+    "format_no_change": "จัดรูปแบบถูกต้องแล้ว",
+    "format_unsupported": "ไม่มีตัวจัดรูปแบบสำหรับไฟล์ประเภทนี้",
+    "lint_ok": "ไวยากรณ์ถูกต้อง",
+    "lint_py_ok": "ช่องว่างถูกต้อง",
+    "lint_issues_one": "{count} คำแนะนำ",
+    "lint_issues_other": "{count} คำแนะนำ",
+    "lint_line": "บรรทัด {line}: {message}",
+    "lint_syntax": "ไม่ถูกต้อง: {message}",
+    "lint_tab_indent": "ใช้ tab สำหรับการเยื้อง (การจัดรูปแบบจะเปลี่ยนเป็นช่องว่าง)",
+    "lint_trailing_space": "ช่องว่างท้ายบรรทัด",
+    "lint_quote": "เครื่องหมายคำพูดไม่ปิด",
+    "lint_odd_indent": "การเยื้อง {indent} ไม่ใช่ตัวคูณของ 2",
+    "lint_no_colon_space": "ขาดช่องว่างหลัง “{key}:”",
+    "lint_duplicate_key": "คีย์ “{key}” ซ้ำ (ครั้งแรกบรรทัด {line})",
+    "lint_final_newline": "ไม่มีบรรทัดใหม่ท้ายไฟล์",
+    "lint_mixed_indent": "ผสม tab และช่องว่างในการเยื้อง (การจัดรูปแบบไม่เปลี่ยน)",
+    "cancel": "ยกเลิก",
+    "confirm": "ยืนยัน",
+    "close": "ปิด",
+    "rename": "เปลี่ยนชื่อ",
+    "delete": "ลบ",
+    "edit": "แก้ไข",
+    "download": "ดาวน์โหลด",
+    "preview": "ดูตัวอย่าง",
+    "preview_fit": "พอดีหน้าต่าง",
+    "preview_actual": "ขนาดจริง",
+    "preview_open": "เปิดในแท็บใหม่",
+    "preview_prev": "รูปก่อนหน้า",
+    "preview_next": "รูปถัดไป",
+    "preview_loading": "กำลังโหลดรูป…",
+    "preview_failed": "ไม่สามารถเปิดไฟล์นี้",
+    "preview_play": "เล่น",
+    "current_name": "ชื่อปัจจุบัน",
+    "info": "ข้อมูล",
+    "info_title": "ข้อมูลรายการ",
+    "info_type": "ประเภท",
+    "info_size": "พื้นที่ใช้",
+    "info_contents": "เนื้อหา",
+    "info_files": "ไฟล์",
+    "info_folders": "โฟลเดอร์",
+    "info_created": "สร้างเมื่อ",
+    "info_modified": "แก้ไขเมื่อ",
+    "info_accessed": "เข้าถึงเมื่อ",
+    "info_permission": "สิทธิ์",
+    "info_path": "ตำแหน่ง",
+    "info_unknown": "ไม่ทราบ",
+    "info_loading": "กำลังอ่านรายละเอียด…",
+    "read_only": "อ่านเท่านั้น",
+    "read_write": "อ่าน/เขียน",
+    "overwrite_hint": "หมายเหตุ: ไฟล์ชื่อเดียวกันจะถูกเขียนทับ",
+    "unsupported_edit": "ไม่สามารถแก้ไขไฟล์ประเภทนี้เป็นข้อความได้",
+    "saved": "บันทึกแล้ว",
+    "saved_error": "บันทึกไม่สำเร็จ",
+    "request_failed": "คำขอไม่สำเร็จ",
+    "no_files": "กรุณาเลือกไฟล์ก่อน",
+    "version": "เวอร์ชัน",
+    "author": "ผู้เขียน",
+    "link": "ลิงก์โปรเจกต์",
+    "unsaved": "มีการเปลี่ยนแปลงที่ยังไม่บันทึก ยกเลิกหรือไม่?",
+    "new_name": "ชื่อใหม่สำหรับ {type}",
+    "upload_success": "อัปโหลด {success} จาก {total} ไฟล์",
+    "download_confirm": "ดาวน์โหลด “{name}”?",
+    "download_confirm_folder": "ดาวน์โหลด “{name}”? จะถูกบีบเป็น zip ก่อน",
+    "delete_confirm": "ลบ “{name}”? ไม่สามารถย้อนกลับได้",
+    "items": "{count} ไฟล์"
+  }
+}

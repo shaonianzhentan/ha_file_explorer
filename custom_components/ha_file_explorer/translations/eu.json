@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Administratzaileentzat soilik ikusgai"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Instantzia bakarra onartzen da."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Administratzaile-baimena behar da"
+    },
+    "path_outside_config": {
+      "message": "Bidea Home Assistanten konfigurazio-karpetatik kanpo dago"
+    },
+    "file_not_found": {
+      "message": "Fitxategia ez da aurkitu"
+    },
+    "dir_not_found": {
+      "message": "Karpeta ez da aurkitu"
+    },
+    "format_not_supported": {
+      "message": "Fitxategi-formatu hau ezin da linean aurreikusi"
+    },
+    "video_too_large": {
+      "message": "Bideoak 100 MB gainditzen ditu, deskargatu erreproduzitzeko"
+    },
+    "image_too_large": {
+      "message": "Irudiak 32 MB gainditzen ditu, deskargatu ikusteko"
+    },
+    "invalid_domain": {
+      "message": "Integrazio-domeinu baliogabea"
+    },
+    "no_local_brand": {
+      "message": "Ez da tokiko marka-irudirik aurkitu"
+    },
+    "unknown_action": {
+      "message": "Ekintza ezezaguna"
+    },
+    "read_failed": {
+      "message": "Irakurtzeak huts egin du: {err}"
+    },
+    "invalid_params": {
+      "message": "Parametro baliogabeak"
+    },
+    "name_exists": {
+      "message": "Izen bereko elementu bat dago jada"
+    },
+    "create_success": {
+      "message": "Arrakastaz sortuta"
+    },
+    "cannot_overwrite_root": {
+      "message": "Ezin da konfigurazio-karpeta nagusia gainidatzi"
+    },
+    "operation_success": {
+      "message": "Eragiketa arrakastatsua"
+    },
+    "operation_failed": {
+      "message": "Eragiketak huts egin du: {err}"
+    },
+    "no_file_received": {
+      "message": "Ez da fitxategirik jaso"
+    },
+    "upload_success": {
+      "message": "Arrakastaz igota"
+    },
+    "upload_failed": {
+      "message": "Igoerak huts egin du: {err}"
+    },
+    "save_success": {
+      "message": "Arrakastaz gordeta"
+    },
+    "save_failed": {
+      "message": "Gordetzeak huts egin du: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Ezin da konfigurazio-karpeta nagusia ezabatu"
+    },
+    "delete_success": {
+      "message": "Arrakastaz ezabatuta"
+    },
+    "delete_failed": {
+      "message": "Ezabaketak huts egin du: {err}"
+    }
+  },
+  "common": {
+    "title": "Fitxategi-esploratzailea",
+    "file": "fitxategi",
+    "folder": "karpeta",
+    "files": "Fitxategiak",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Goiko karpeta",
+    "refresh": "Freskatu",
+    "grid_view": "Fitxak",
+    "list_view": "Zerrenda",
+    "filter_placeholder": "Iragazi izenaren arabera",
+    "search_placeholder": "Bilatu fitxategiak",
+    "clear_search": "Garbitu bilaketa",
+    "show_hide_sidebar": "Erakutsi/ezkutatu Home Assistanten albo-barra",
+    "hint_touch": "Ireki fitxategi baten menua editatzeko, aurreikusteko, deskargatzeko, izena aldatzeko edo ezabatzeko.",
+    "more_options": "Aukera gehiago",
+    "loading": "Kargatzen…",
+    "load_failed": "Ezin izan da karpeta hau kargatu",
+    "retry": "Saiatu berriro",
+    "no_results": "Ez dago bat datorren elementurik",
+    "view_options": "Ikusteko aukerak",
+    "show_size": "Erakutsi fitxategiaren tamaina",
+    "show_time": "Erakutsi aldaketa-data",
+    "drop_hint": "Askatu karpeta honetan igotzeko",
+    "confirm_upload": "Berretsi igoera",
+    "queue_title": "Igoera-ilara ({count})",
+    "queue_added": "{added} gehitu dira, {total} ilaran",
+    "queue_folder_meta": "{files} fitxategi · {size}",
+    "queue_total": "{rows} elementu · {size}",
+    "queue_upload": "Igo dena",
+    "queue_clear": "Garbitu",
+    "queue_progress": "Igotzen {done}/{total}",
+    "queue_open": "Igoera-ilara ({count})",
+    "folder_unreadable": "Nabigatzaileak ez du arrastatutako karpeta ireki. Erabili ⋯ → Igo karpeta hautatzeko.",
+    "folder_unreadable_some": "{count} karpeta irakurtezin baztertu dira. Erabili ⋯ → Igo karpeta.",
+    "remove": "Kendu",
+    "upload_target": "Helmuga",
+    "upload": "Igo",
+    "upload_total": "{total} fitxategi · {size}",
+    "empty_hint": "Ez dago fitxategirik karpeta honetan. Erabili goiko botoiak sortzeko edo igotzeko.",
+    "empty_files": "Ez dago fitxategirik",
+    "new_file": "Fitxategi berria",
+    "new_folder": "Karpeta berria",
+    "upload_files": "Igo fitxategiak",
+    "upload_folder": "Igo karpeta",
+    "download_folder": "Deskargatu karpeta",
+    "rename_folder": "Aldatu karpetaren izena",
+    "delete_folder": "Ezabatu karpeta",
+    "open": "Ireki",
+    "save": "Gorde",
+    "format": "Formatu",
+    "format_done": "Formatatuta",
+    "format_no_change": "Dagoeneko ondo formatatuta",
+    "format_unsupported": "Ez dago formatatzailerik fitxategi mota honetarako",
+    "lint_ok": "Sintaxia zuzena",
+    "lint_py_ok": "Tarteak zuzenak",
+    "lint_issues_one": "{count} aholku",
+    "lint_issues_other": "{count} aholku",
+    "lint_line": "{line} lerroa: {message}",
+    "lint_syntax": "baliogabea: {message}",
+    "lint_tab_indent": "tabulazioa erabili da koskak egiteko (formatatzean espazioekin ordezkatzen da)",
+    "lint_trailing_space": "lerroaren amaierako espazioak",
+    "lint_quote": "komatxo orekatu gabeak",
+    "lint_odd_indent": "{indent} koska ez da 2ren multiploa",
+    "lint_no_colon_space": "espazioa falta da «{key}:» ondoren",
+    "lint_duplicate_key": "«{key}» gakoa bikoiztuta dago (lehenengo {line} lerroan)",
+    "lint_final_newline": "ez dago lerro berririk fitxategiaren amaieran",
+    "lint_mixed_indent": "tabulazioak eta espazioak nahastuta daude kosketan (formatatzeak ez du aldatzen)",
+    "cancel": "Utzi",
+    "confirm": "Berretsi",
+    "close": "Itxi",
+    "rename": "Aldatu izena",
+    "delete": "Ezabatu",
+    "edit": "Editatu",
+    "download": "Deskargatu",
+    "preview": "Aurrebista",
+    "preview_fit": "Egokitu leihora",
+    "preview_actual": "Benetako tamaina",
+    "preview_open": "Ireki fitxa berrian",
+    "preview_prev": "Aurreko irudia",
+    "preview_next": "Hurrengo irudia",
+    "preview_loading": "Irudia kargatzen…",
+    "preview_failed": "Ezin izan da fitxategi hau ireki",
+    "preview_play": "Erreproduzitu",
+    "current_name": "Uneko izena",
+    "info": "Informazioa",
+    "info_title": "Elementuaren informazioa",
+    "info_type": "Mota",
+    "info_size": "Erabilitako lekua",
+    "info_contents": "Edukia",
+    "info_files": "fitxategi",
+    "info_folders": "karpeta",
+    "info_created": "Sortuta",
+    "info_modified": "Aldatuta",
+    "info_accessed": "Irekita",
+    "info_permission": "Baimenak",
+    "info_path": "Kokapena",
+    "info_unknown": "Ezezaguna",
+    "info_loading": "Xehetasunak irakurtzen…",
+    "read_only": "irakurtzeko soilik",
+    "read_write": "irakurtzeko/idazteko",
+    "overwrite_hint": "Oharra: izen bereko fitxategiak gainidatziko dira.",
+    "unsupported_edit": "Fitxategi-formatu hau ezin da testu gisa editatu.",
+    "saved": "Gordeta",
+    "saved_error": "Gordetzeak huts egin du",
+    "request_failed": "Eskaerak huts egin du",
+    "no_files": "Hautatu fitxategiak lehenengo",
+    "version": "Bertsioa",
+    "author": "Egilea",
+    "link": "Proiektuaren esteka",
+    "unsaved": "Gorde gabeko aldaketak dituzu. Baztertu?",
+    "new_name": "{type} izen berria",
+    "upload_success": "{total} fitxategietatik {success} igo dira",
+    "download_confirm": "Deskargatu «{name}»?",
+    "download_confirm_folder": "Deskargatu «{name}»? Lehenengo zip batean paketatuko da.",
+    "delete_confirm": "Ezabatu «{name}»? Hau ezin da desegin.",
+    "items": "{count} fitxategi"
+  }
+}

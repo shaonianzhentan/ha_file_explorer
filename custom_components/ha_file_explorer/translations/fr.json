@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Visible uniquement par les administrateurs"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Une seule instance autorisée."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Autorisation administrateur requise"
+    },
+    "path_outside_config": {
+      "message": "Le chemin est hors du répertoire de configuration de Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Fichier introuvable"
+    },
+    "dir_not_found": {
+      "message": "Dossier introuvable"
+    },
+    "format_not_supported": {
+      "message": "Ce format de fichier ne peut pas être prévisualisé en ligne"
+    },
+    "video_too_large": {
+      "message": "La vidéo dépasse 100 Mo, veuillez la télécharger pour la lire"
+    },
+    "image_too_large": {
+      "message": "L’image dépasse 32 Mo, veuillez la télécharger pour la voir"
+    },
+    "invalid_domain": {
+      "message": "Domaine d’intégration invalide"
+    },
+    "no_local_brand": {
+      "message": "Aucune image de marque locale trouvée"
+    },
+    "unknown_action": {
+      "message": "Action inconnue"
+    },
+    "read_failed": {
+      "message": "Échec de la lecture : {err}"
+    },
+    "invalid_params": {
+      "message": "Paramètres invalides"
+    },
+    "name_exists": {
+      "message": "Un élément portant ce nom existe déjà"
+    },
+    "create_success": {
+      "message": "Création réussie"
+    },
+    "cannot_overwrite_root": {
+      "message": "Impossible d’écraser le répertoire racine de configuration"
+    },
+    "operation_success": {
+      "message": "Opération réussie"
+    },
+    "operation_failed": {
+      "message": "Opération échouée : {err}"
+    },
+    "no_file_received": {
+      "message": "Aucun fichier reçu"
+    },
+    "upload_success": {
+      "message": "Téléversement réussi"
+    },
+    "upload_failed": {
+      "message": "Échec du téléversement : {err}"
+    },
+    "save_success": {
+      "message": "Enregistrement réussi"
+    },
+    "save_failed": {
+      "message": "Échec de l’enregistrement : {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Impossible de supprimer le répertoire racine de configuration"
+    },
+    "delete_success": {
+      "message": "Suppression réussie"
+    },
+    "delete_failed": {
+      "message": "Échec de la suppression : {err}"
+    }
+  },
+  "common": {
+    "title": "Explorateur de fichiers",
+    "file": "fichier",
+    "folder": "dossier",
+    "files": "Fichiers",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Dossier parent",
+    "refresh": "Actualiser",
+    "grid_view": "Tuiles",
+    "list_view": "Liste",
+    "filter_placeholder": "Filtrer par nom",
+    "search_placeholder": "Rechercher des fichiers",
+    "clear_search": "Effacer la recherche",
+    "show_hide_sidebar": "Afficher/masquer la barre latérale Home Assistant",
+    "hint_touch": "Ouvrez le menu d’un fichier pour le modifier, le prévisualiser, le télécharger, le renommer ou le supprimer.",
+    "more_options": "Plus d’options",
+    "loading": "Chargement…",
+    "load_failed": "Échec du chargement du dossier",
+    "retry": "Réessayer",
+    "no_results": "Aucun élément correspondant",
+    "view_options": "Options d’affichage",
+    "show_size": "Afficher la taille des fichiers",
+    "show_time": "Afficher la date de modification",
+    "drop_hint": "Relâchez pour téléverser dans ce dossier",
+    "confirm_upload": "Confirmer le téléversement",
+    "queue_title": "File de téléversement ({count})",
+    "queue_added": "{added} ajouté(s), {total} dans la file",
+    "queue_folder_meta": "{files} fichiers · {size}",
+    "queue_total": "{rows} éléments · {size}",
+    "queue_upload": "Tout téléverser",
+    "queue_clear": "Vider",
+    "queue_progress": "Téléversement {done}/{total}",
+    "queue_open": "File de téléversement ({count})",
+    "folder_unreadable": "Ce navigateur n’a pas développé le dossier déposé. Utilisez ⋯ → Téléverser un dossier pour le choisir.",
+    "folder_unreadable_some": "{count} dossier(s) illisible(s) ignoré(s). Utilisez ⋯ → Téléverser un dossier.",
+    "remove": "Retirer",
+    "upload_target": "Destination",
+    "upload": "Téléverser",
+    "upload_total": "{total} fichiers · {size}",
+    "empty_hint": "Aucun fichier dans ce dossier. Utilisez les boutons ci-dessus pour créer ou téléverser.",
+    "empty_files": "Aucun fichier",
+    "new_file": "Nouveau fichier",
+    "new_folder": "Nouveau dossier",
+    "upload_files": "Téléverser des fichiers",
+    "upload_folder": "Téléverser un dossier",
+    "download_folder": "Télécharger le dossier",
+    "rename_folder": "Renommer le dossier",
+    "delete_folder": "Supprimer le dossier",
+    "open": "Ouvrir",
+    "save": "Enregistrer",
+    "format": "Formater",
+    "format_done": "Formaté",
+    "format_no_change": "Déjà correctement formaté",
+    "format_unsupported": "Aucun formateur pour ce type de fichier",
+    "lint_ok": "Syntaxe correcte",
+    "lint_py_ok": "Espacements corrects",
+    "lint_issues_one": "{count} remarque",
+    "lint_issues_other": "{count} remarques",
+    "lint_line": "Ligne {line} : {message}",
+    "lint_syntax": "non valide : {message}",
+    "lint_tab_indent": "tabulation utilisée pour l’indentation (le formatage la remplace par des espaces)",
+    "lint_trailing_space": "espaces en fin de ligne",
+    "lint_quote": "guillemets non fermés",
+    "lint_odd_indent": "indentation de {indent} n’est pas un multiple de 2",
+    "lint_no_colon_space": "espace manquant après « {key}: »",
+    "lint_duplicate_key": "clé « {key} » en double (première fois ligne {line})",
+    "lint_final_newline": "pas de saut de ligne à la fin du fichier",
+    "lint_mixed_indent": "tabulations et espaces mélangés dans l’indentation (le formatage ne les modifie pas)",
+    "cancel": "Annuler",
+    "confirm": "Confirmer",
+    "close": "Fermer",
+    "rename": "Renommer",
+    "delete": "Supprimer",
+    "edit": "Modifier",
+    "download": "Télécharger",
+    "preview": "Aperçu",
+    "preview_fit": "Ajuster à la fenêtre",
+    "preview_actual": "Taille réelle",
+    "preview_open": "Ouvrir dans un nouvel onglet",
+    "preview_prev": "Image précédente",
+    "preview_next": "Image suivante",
+    "preview_loading": "Chargement de l’image…",
+    "preview_failed": "Impossible d’ouvrir ce fichier",
+    "preview_play": "Lecture",
+    "current_name": "Nom actuel",
+    "info": "Infos",
+    "info_title": "Informations sur l’élément",
+    "info_type": "Type",
+    "info_size": "Espace utilisé",
+    "info_contents": "Contenu",
+    "info_files": "fichiers",
+    "info_folders": "dossiers",
+    "info_created": "Créé",
+    "info_modified": "Modifié",
+    "info_accessed": "Accédé",
+    "info_permission": "Permissions",
+    "info_path": "Emplacement",
+    "info_unknown": "Inconnu",
+    "info_loading": "Lecture des détails…",
+    "read_only": "lecture seule",
+    "read_write": "lecture/écriture",
+    "overwrite_hint": "Remarque : les fichiers portant le même nom seront remplacés.",
+    "unsupported_edit": "Ce format de fichier ne peut pas être modifié comme texte.",
+    "saved": "Enregistré",
+    "saved_error": "Échec de l’enregistrement",
+    "request_failed": "Échec de la requête",
+    "no_files": "Veuillez d’abord sélectionner des fichiers",
+    "version": "Version",
+    "author": "Auteur",
+    "link": "Lien du projet",
+    "unsaved": "Vous avez des modifications non enregistrées. Les abandonner ?",
+    "new_name": "Nouveau nom pour {type}",
+    "upload_success": "{success} fichier(s) téléversé(s) sur {total}",
+    "download_confirm": "Télécharger « {name} » ?",
+    "download_confirm_folder": "Télécharger « {name} » ? Il sera d’abord compressé en zip.",
+    "delete_confirm": "Supprimer « {name} » ? Cette action est irréversible.",
+    "items": "{count} fichiers"
+  }
+}

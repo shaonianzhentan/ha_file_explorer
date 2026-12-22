@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Vidljivo samo administratorima"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Dozvoljena je samo jedna instanca."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Potrebna su administratorska ovlašćenja"
+    },
+    "path_outside_config": {
+      "message": "Putanja je izvan konfiguracionog direktorijuma Home Assistant-a"
+    },
+    "file_not_found": {
+      "message": "Datoteka nije pronađena"
+    },
+    "dir_not_found": {
+      "message": "Fascikla nije pronađena"
+    },
+    "format_not_supported": {
+      "message": "Ovaj format datoteke se ne može pregledati na mreži"
+    },
+    "video_too_large": {
+      "message": "Video prelazi 100 MB, preuzmite ga za reprodukciju"
+    },
+    "image_too_large": {
+      "message": "Slika prelazi 32 MB, preuzmite je za prikaz"
+    },
+    "invalid_domain": {
+      "message": "Nevažeći domen integracije"
+    },
+    "no_local_brand": {
+      "message": "Lokalna slika brenda nije pronađena"
+    },
+    "unknown_action": {
+      "message": "Nepoznata radnja"
+    },
+    "read_failed": {
+      "message": "Čitanje nije uspelo: {err}"
+    },
+    "invalid_params": {
+      "message": "Nevažeći parametri"
+    },
+    "name_exists": {
+      "message": "Stavka sa ovim nazivom već postoji"
+    },
+    "create_success": {
+      "message": "Uspešno kreirano"
+    },
+    "cannot_overwrite_root": {
+      "message": "Ne može se prepisati koreni direktorijum konfiguracije"
+    },
+    "operation_success": {
+      "message": "Operacija uspešna"
+    },
+    "operation_failed": {
+      "message": "Operacija nije uspela: {err}"
+    },
+    "no_file_received": {
+      "message": "Nije primljena datoteka"
+    },
+    "upload_success": {
+      "message": "Uspešno otpremljeno"
+    },
+    "upload_failed": {
+      "message": "Otpremanje nije uspelo: {err}"
+    },
+    "save_success": {
+      "message": "Uspešno sačuvano"
+    },
+    "save_failed": {
+      "message": "Čuvanje nije uspelo: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Ne može se obrisati koreni direktorijum konfiguracije"
+    },
+    "delete_success": {
+      "message": "Uspešno obrisano"
+    },
+    "delete_failed": {
+      "message": "Brisanje nije uspelo: {err}"
+    }
+  },
+  "common": {
+    "title": "Upravljač datotekama",
+    "file": "datoteka",
+    "folder": "fascikla",
+    "files": "Datoteke",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Nagore",
+    "refresh": "Osveži",
+    "grid_view": "Pločice",
+    "list_view": "Lista",
+    "filter_placeholder": "Filtriraj po nazivu",
+    "search_placeholder": "Pretraži datoteke",
+    "clear_search": "Očisti pretragu",
+    "show_hide_sidebar": "Prikaži/sakrij bočnu traku Home Assistant-a",
+    "hint_touch": "Otvorite meni datoteke da biste je uredili, pregledali, preuzeli, preimenovali ili obrisali.",
+    "more_options": "Više opcija",
+    "loading": "Učitavanje…",
+    "load_failed": "Nije moguće učitati fasciklu",
+    "retry": "Pokušaj ponovo",
+    "no_results": "Nema podudarnih stavki",
+    "view_options": "Opcije prikaza",
+    "show_size": "Prikaži veličinu datoteke",
+    "show_time": "Prikaži datum izmene",
+    "drop_hint": "Otpustite da biste otpremili u ovu fasciklu",
+    "confirm_upload": "Potvrdi otpremanje",
+    "queue_title": "Red otpremanja ({count})",
+    "queue_added": "Dodato {added}, u redu {total}",
+    "queue_folder_meta": "{files} datoteka · {size}",
+    "queue_total": "{rows} stavki · {size}",
+    "queue_upload": "Otpremi sve",
+    "queue_clear": "Očisti",
+    "queue_progress": "Otpremanje {done}/{total}",
+    "queue_open": "Red otpremanja ({count})",
+    "folder_unreadable": "Ovaj pregledač nije otvorio prevučenu fasciklu. Koristite ⋯ → Otpremi fasciklu.",
+    "folder_unreadable_some": "Preskočeno {count} nečitljivih fascikli. Koristite ⋯ → Otpremi fasciklu.",
+    "remove": "Ukloni",
+    "upload_target": "Odredište",
+    "upload": "Otpremi",
+    "upload_total": "{total} datoteka · {size}",
+    "empty_hint": "Nema datoteka u ovoj fascikli. Koristite dugmad iznad za stvaranje ili otpremanje.",
+    "empty_files": "Nema datoteka",
+    "new_file": "Nova datoteka",
+    "new_folder": "Nova fascikla",
+    "upload_files": "Otpremi datoteke",
+    "upload_folder": "Otpremi fasciklu",
+    "download_folder": "Preuzmi fasciklu",
+    "rename_folder": "Preimenuj fasciklu",
+    "delete_folder": "Obriši fasciklu",
+    "open": "Otvori",
+    "save": "Sačuvaj",
+    "format": "Formatiraj",
+    "format_done": "Formatirano",
+    "format_no_change": "Već ispravno formatirano",
+    "format_unsupported": "Nema formatera za ovu vrstu datoteke",
+    "lint_ok": "Sintaksa ispravna",
+    "lint_py_ok": "Razmaci ispravni",
+    "lint_issues_one": "{count} savet",
+    "lint_issues_other": "{count} saveta",
+    "lint_line": "Red {line}: {message}",
+    "lint_syntax": "nije važeće: {message}",
+    "lint_tab_indent": "tab korišćen za uvlačenje (formatiranje ga zamenjuje razmacima)",
+    "lint_trailing_space": "razmaci na kraju reda",
+    "lint_quote": "nezatvoreni navodnici",
+    "lint_odd_indent": "uvlačenje {indent} nije deljivo sa 2",
+    "lint_no_colon_space": "nedostaje razmak posle „{key}:“",
+    "lint_duplicate_key": "ključ „{key}“ se ponavlja (prvi put u redu {line})",
+    "lint_final_newline": "nema novog reda na kraju datoteke",
+    "lint_mixed_indent": "tab i razmaci pomešani u uvlačenju (formatiranje ih ne menja)",
+    "cancel": "Otkaži",
+    "confirm": "Potvrdi",
+    "close": "Zatvori",
+    "rename": "Preimenuj",
+    "delete": "Obriši",
+    "edit": "Uredi",
+    "download": "Preuzmi",
+    "preview": "Pregled",
+    "preview_fit": "Prilagodi prozoru",
+    "preview_actual": "Stvarna veličina",
+    "preview_open": "Otvori u novom prozoru",
+    "preview_prev": "Prethodna slika",
+    "preview_next": "Sledeća slika",
+    "preview_loading": "Učitavanje slike…",
+    "preview_failed": "Datoteka se ne može otvoriti",
+    "preview_play": "Pusti",
+    "current_name": "Trenutni naziv",
+    "info": "Informacije",
+    "info_title": "Informacije o stavki",
+    "info_type": "Tip",
+    "info_size": "Zauzeto",
+    "info_contents": "Sadržaj",
+    "info_files": "datoteka",
+    "info_folders": "fascikli",
+    "info_created": "Napravljeno",
+    "info_modified": "Izmenjeno",
+    "info_accessed": "Otvoreno",
+    "info_permission": "Dozvole",
+    "info_path": "Lokacija",
+    "info_unknown": "Nepoznato",
+    "info_loading": "Čitanje detalja…",
+    "read_only": "samo za čitanje",
+    "read_write": "čitanje/pisanje",
+    "overwrite_hint": "Napomena: datoteke istog naziva će biti prepisane.",
+    "unsupported_edit": "Ovaj format datoteke se ne može urediti kao tekst.",
+    "saved": "Sačuvano",
+    "saved_error": "Čuvanje nije uspelo",
+    "request_failed": "Zahtev nije uspeo",
+    "no_files": "Prvo izaberite datoteke",
+    "version": "Verzija",
+    "author": "Autor",
+    "link": "Link projekta",
+    "unsaved": "Imate nesačuvane izmene. Da ih odbacite?",
+    "new_name": "Novo ime za {type}",
+    "upload_success": "Otpremljeno {success} od {total} datoteka",
+    "download_confirm": "Preuzeti „{name}”?",
+    "download_confirm_folder": "Preuzeti „{name}”? Prvo će biti zapakovano u zip.",
+    "delete_confirm": "Obrisati „{name}”? Ova radnja se ne može poništiti.",
+    "items": "{count} datoteka"
+  }
+}

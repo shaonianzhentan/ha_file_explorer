@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "管理者のみ表示"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "インスタンスは 1 つだけ許可されます。"
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "管理者権限が必要です"
+    },
+    "path_outside_config": {
+      "message": "パスが Home Assistant 設定ディレクトリの外にあります"
+    },
+    "file_not_found": {
+      "message": "ファイルが見つかりません"
+    },
+    "dir_not_found": {
+      "message": "フォルダーが見つかりません"
+    },
+    "format_not_supported": {
+      "message": "このファイル形式はオンラインでプレビューできません"
+    },
+    "video_too_large": {
+      "message": "動画が 100 MB を超えています。ダウンロードして再生してください"
+    },
+    "image_too_large": {
+      "message": "画像が 32 MB を超えています。ダウンロードして表示してください"
+    },
+    "invalid_domain": {
+      "message": "無効な集成ドメインです"
+    },
+    "no_local_brand": {
+      "message": "ローカル ブランド画像が見つかりません"
+    },
+    "unknown_action": {
+      "message": "不明な操作です"
+    },
+    "read_failed": {
+      "message": "読み取りに失敗しました: {err}"
+    },
+    "invalid_params": {
+      "message": "パラメーターが無効です"
+    },
+    "name_exists": {
+      "message": "同じ名前の項目が既に存在します"
+    },
+    "create_success": {
+      "message": "作成しました"
+    },
+    "cannot_overwrite_root": {
+      "message": "設定ルート ディレクトリを上書きできません"
+    },
+    "operation_success": {
+      "message": "操作に成功しました"
+    },
+    "operation_failed": {
+      "message": "操作に失敗しました: {err}"
+    },
+    "no_file_received": {
+      "message": "ファイルを受信していません"
+    },
+    "upload_success": {
+      "message": "アップロードしました"
+    },
+    "upload_failed": {
+      "message": "アップロードに失敗しました: {err}"
+    },
+    "save_success": {
+      "message": "保存しました"
+    },
+    "save_failed": {
+      "message": "保存に失敗しました: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "設定ルート ディレクトリを削除できません"
+    },
+    "delete_success": {
+      "message": "削除しました"
+    },
+    "delete_failed": {
+      "message": "削除に失敗しました: {err}"
+    }
+  },
+  "common": {
+    "title": "ファイル エクスプローラー",
+    "file": "ファイル",
+    "folder": "フォルダー",
+    "files": "ファイル",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "親フォルダー",
+    "refresh": "更新",
+    "grid_view": "タイル",
+    "list_view": "一覧",
+    "filter_placeholder": "名前でフィルター",
+    "search_placeholder": "ファイルを検索",
+    "clear_search": "検索をクリア",
+    "show_hide_sidebar": "Home Assistant のサイドバーを表示/非表示",
+    "hint_touch": "ファイルのメニューを開くと、編集、プレビュー、ダウンロード、名前変更、削除ができます。",
+    "more_options": "その他のオプション",
+    "loading": "読み込み中…",
+    "load_failed": "フォルダーを読み込めませんでした",
+    "retry": "再試行",
+    "no_results": "一致する項目がありません",
+    "view_options": "表示オプション",
+    "show_size": "ファイルサイズを表示",
+    "show_time": "更新日時を表示",
+    "drop_hint": "ドロップしてこのフォルダーにアップロード",
+    "confirm_upload": "アップロードを確認",
+    "queue_title": "アップロード キュー ({count})",
+    "queue_added": "{added} 件追加、キューに {total} 件",
+    "queue_folder_meta": "{files} ファイル · {size}",
+    "queue_total": "{rows} 項目 · {size}",
+    "queue_upload": "すべてアップロード",
+    "queue_clear": "クリア",
+    "queue_progress": "アップロード中 {done}/{total}",
+    "queue_open": "アップロード キュー ({count})",
+    "folder_unreadable": "このブラウザーはドロップしたフォルダーを展開できませんでした。⋯ → フォルダーをアップロード で選択してください。",
+    "folder_unreadable_some": "読み取れないフォルダーを {count} 件スキップしました。⋯ → フォルダーをアップロード を使用してください。",
+    "remove": "削除",
+    "upload_target": "保存先",
+    "upload": "アップロード",
+    "upload_total": "{total} ファイル · {size}",
+    "empty_hint": "このフォルダーにはファイルがありません。上のボタンで作成またはアップロードできます。",
+    "empty_files": "ファイルがありません",
+    "new_file": "新しいファイル",
+    "new_folder": "新しいフォルダー",
+    "upload_files": "ファイルをアップロード",
+    "upload_folder": "フォルダーをアップロード",
+    "download_folder": "フォルダーをダウンロード",
+    "rename_folder": "フォルダーの名前を変更",
+    "delete_folder": "フォルダーを削除",
+    "open": "開く",
+    "save": "保存",
+    "format": "整形",
+    "format_done": "整形しました",
+    "format_no_change": "すでに整形済みです",
+    "format_unsupported": "このファイル形式にはフォーマッターがありません",
+    "lint_ok": "構文 OK",
+    "lint_py_ok": "空白 OK",
+    "lint_issues_one": "{count} 件のヒント",
+    "lint_issues_other": "{count} 件のヒント",
+    "lint_line": "{line} 行目: {message}",
+    "lint_syntax": "無効です: {message}",
+    "lint_tab_indent": "インデントにタブが使用されています（整形でスペースに置き換えます）",
+    "lint_trailing_space": "行末の余分な空白",
+    "lint_quote": "引用符が閉じられていません",
+    "lint_odd_indent": "インデント {indent} は 2 の倍数ではありません",
+    "lint_no_colon_space": "「{key}:」の後に空白がありません",
+    "lint_duplicate_key": "キー「{key}」が重複しています（最初は {line} 行目）",
+    "lint_final_newline": "ファイル末尾に改行がありません",
+    "lint_mixed_indent": "インデントにタブとスペースが混在しています（整形では変更しません）",
+    "cancel": "キャンセル",
+    "confirm": "確認",
+    "close": "閉じる",
+    "rename": "名前を変更",
+    "delete": "削除",
+    "edit": "編集",
+    "download": "ダウンロード",
+    "preview": "プレビュー",
+    "preview_fit": "ウィンドウに合わせる",
+    "preview_actual": "原寸大",
+    "preview_open": "新しいタブで開く",
+    "preview_prev": "前の画像",
+    "preview_next": "次の画像",
+    "preview_loading": "画像を読み込み中…",
+    "preview_failed": "このファイルを開けませんでした",
+    "preview_play": "再生",
+    "current_name": "現在の名前",
+    "info": "情報",
+    "info_title": "項目の情報",
+    "info_type": "種類",
+    "info_size": "使用領域",
+    "info_contents": "内容",
+    "info_files": "ファイル",
+    "info_folders": "フォルダー",
+    "info_created": "作成日時",
+    "info_modified": "更新日時",
+    "info_accessed": "アクセス日時",
+    "info_permission": "権限",
+    "info_path": "場所",
+    "info_unknown": "不明",
+    "info_loading": "詳細を読み取り中…",
+    "read_only": "読み取り専用",
+    "read_write": "読み取り/書き込み",
+    "overwrite_hint": "注意: 同じ名前のファイルは上書きされます。",
+    "unsupported_edit": "このファイル形式はテキストとして編集できません。",
+    "saved": "保存しました",
+    "saved_error": "保存に失敗しました",
+    "request_failed": "リクエストに失敗しました",
+    "no_files": "先にファイルを選択してください",
+    "version": "バージョン",
+    "author": "作者",
+    "link": "プロジェクト リンク",
+    "unsaved": "未保存の変更があります。破棄しますか？",
+    "new_name": "{type} の新しい名前",
+    "upload_success": "{total} ファイル中 {success} ファイルをアップロードしました",
+    "download_confirm": "「{name}」をダウンロードしますか？",
+    "download_confirm_folder": "「{name}」をダウンロードしますか？最初に zip に圧縮されます。",
+    "delete_confirm": "「{name}」を削除しますか？この操作は取り消せません。",
+    "items": "{count} ファイル"
+  }
+}

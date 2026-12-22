@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Sýnlegt aðeins stjórnendum"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Aðeins einu tilviki er leyft."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Stjórnunarheimildir krafist"
+    },
+    "path_outside_config": {
+      "message": "Slóðin er utan stillingamöppu Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Skráin finnst ekki"
+    },
+    "dir_not_found": {
+      "message": "Mappan finnst ekki"
+    },
+    "format_not_supported": {
+      "message": "Ekki er hægt að forskoða þessa skráargerð á netinu"
+    },
+    "video_too_large": {
+      "message": "Myndbandið er yfir 100 MB, hlaðið niður til að spila"
+    },
+    "image_too_large": {
+      "message": "Myndin er yfir 32 MB, hlaðið niður til að sjá"
+    },
+    "invalid_domain": {
+      "message": "Ógilt samþættingarlén"
+    },
+    "no_local_brand": {
+      "message": "Engin staðbundin vörumerkjamynd fannst"
+    },
+    "unknown_action": {
+      "message": "Óþekkt aðgerð"
+    },
+    "read_failed": {
+      "message": "Lestrar mistókst: {err}"
+    },
+    "invalid_params": {
+      "message": "Ógildar breytur"
+    },
+    "name_exists": {
+      "message": "Hlutur með þetta nafn er þegar til"
+    },
+    "create_success": {
+      "message": "Búið til"
+    },
+    "cannot_overwrite_root": {
+      "message": "Ekki er hægt að skrifa yfir rótarmöppu stillinga"
+    },
+    "operation_success": {
+      "message": "Aðgerð tókst"
+    },
+    "operation_failed": {
+      "message": "Aðgerð mistókst: {err}"
+    },
+    "no_file_received": {
+      "message": "Engin skrá barst"
+    },
+    "upload_success": {
+      "message": "Hlaðið upp"
+    },
+    "upload_failed": {
+      "message": "Upphleðsla mistókst: {err}"
+    },
+    "save_success": {
+      "message": "Vistað"
+    },
+    "save_failed": {
+      "message": "Vistun mistókst: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Ekki er hægt að eyða rótarmöppu stillinga"
+    },
+    "delete_success": {
+      "message": "Eytt"
+    },
+    "delete_failed": {
+      "message": "Eyðing mistókst: {err}"
+    }
+  },
+  "common": {
+    "title": "Skráarstjóri",
+    "file": "skrá",
+    "folder": "mappa",
+    "files": "Skrár",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Yfir mappa",
+    "refresh": "Endurnýja",
+    "grid_view": "Flísar",
+    "list_view": "Listi",
+    "filter_placeholder": "Sía eftir nafni",
+    "search_placeholder": "Leita að skrám",
+    "clear_search": "Hreinsa leit",
+    "show_hide_sidebar": "Sýna/fela hliðarstiku Home Assistant",
+    "hint_touch": "Opnaðu valmynd skrár til að breyta, forskoða, hlaða niður, endurnefna eða eyða henni.",
+    "more_options": "Fleiri valkostir",
+    "loading": "Hleður…",
+    "load_failed": "Tókst ekki að hlaða möppunni",
+    "retry": "Reyndu aftur",
+    "no_results": "Engir samsvarandi hlutir",
+    "view_options": "Sýningarvalkostir",
+    "show_size": "Sýna stærð skrár",
+    "show_time": "Sýna breytingardagsetningu",
+    "drop_hint": "Slepptu til að hlaða upp í þessa möppu",
+    "confirm_upload": "Staðfesta upphleðslu",
+    "queue_title": "Upphleðsluröð ({count})",
+    "queue_added": "{added} bætt við, {total} í röðinni",
+    "queue_folder_meta": "{files} skrár · {size}",
+    "queue_total": "{rows} hlutir · {size}",
+    "queue_upload": "Hlaða öllu upp",
+    "queue_clear": "Hreinsa",
+    "queue_progress": "Hleð upp {done}/{total}",
+    "queue_open": "Upphleðsluröð ({count})",
+    "folder_unreadable": "Þessi vafri opnaði ekki möppuna sem var dregin. Notaðu ⋯ → Hlaða upp möppu.",
+    "folder_unreadable_some": "{count} ólesanlegum möppum sleppt. Notaðu ⋯ → Hlaða upp möppu.",
+    "remove": "Fjarlægja",
+    "upload_target": "Áfangastaður",
+    "upload": "Hlaða upp",
+    "upload_total": "{total} skrár · {size}",
+    "empty_hint": "Engar skrár í þessari möppu. Notaðu hnappana hér að ofan til að búa til eða hlaða upp.",
+    "empty_files": "Engar skrár",
+    "new_file": "Ný skrá",
+    "new_folder": "Ný mappa",
+    "upload_files": "Hlaða upp skrám",
+    "upload_folder": "Hlaða upp möppu",
+    "download_folder": "Hlaða niður möppu",
+    "rename_folder": "Endurnefna möppu",
+    "delete_folder": "Eyða möppu",
+    "open": "Opna",
+    "save": "Vista",
+    "format": "Sníða",
+    "format_done": "Snúið",
+    "format_no_change": "Þegar rétt snúið",
+    "format_unsupported": "Ekki snið fyrir þessa skráargerð",
+    "lint_ok": "Málfræði í lagi",
+    "lint_py_ok": "Bil í lagi",
+    "lint_issues_one": "{count} ábending",
+    "lint_issues_other": "{count} ábendingar",
+    "lint_line": "Lína {line}: {message}",
+    "lint_syntax": "ógilt: {message}",
+    "lint_tab_indent": "tab notað til inndráttar (sníðing skiptir því út fyrir bil)",
+    "lint_trailing_space": "bil á enda línunnar",
+    "lint_quote": "ólokuð gæsalappir",
+    "lint_odd_indent": "inndrátturinn {indent} er ekki margfeldi af 2",
+    "lint_no_colon_space": "vantar bil eftir „{key}:“",
+    "lint_duplicate_key": "lykillinn „{key}“ er tvítekinn (fyrst á línu {line})",
+    "lint_final_newline": "engin línuskil á enda skrárinnar",
+    "lint_mixed_indent": "tab og bil blönduð í inndráttinum (sníðing breytir því ekki)",
+    "cancel": "Hætta",
+    "confirm": "Staðfesta",
+    "close": "Loka",
+    "rename": "Endurnefna",
+    "delete": "Eyða",
+    "edit": "Breyta",
+    "download": "Hlaða niður",
+    "preview": "Forskoðun",
+    "preview_fit": "Aðlaga að glugga",
+    "preview_actual": "Raunveruleg stærð",
+    "preview_open": "Opna í nýjum flipa",
+    "preview_prev": "Fyrri mynd",
+    "preview_next": "Næsta mynd",
+    "preview_loading": "Hleð mynd…",
+    "preview_failed": "Tókst ekki að opna skrána",
+    "preview_play": "Spila",
+    "current_name": "Núverandi nafn",
+    "info": "Upplýsingar",
+    "info_title": "Upplýsingar um hlut",
+    "info_type": "Tegund",
+    "info_size": "Notað pláss",
+    "info_contents": "Innihald",
+    "info_files": "skrár",
+    "info_folders": "möppur",
+    "info_created": "Búið til",
+    "info_modified": "Breytt",
+    "info_accessed": "Opið",
+    "info_permission": "Heimildir",
+    "info_path": "Staðsetning",
+    "info_unknown": "Óþekkt",
+    "info_loading": "Læs upplýsingar…",
+    "read_only": "lesaðeins",
+    "read_write": "lesa/skrifa",
+    "overwrite_hint": "Athugið: skrár með sama nafni verða skrifaðar yfir.",
+    "unsupported_edit": "Ekki er hægt að breyta þessari skráargerð sem texta.",
+    "saved": "Vistað",
+    "saved_error": "Vistun mistókst",
+    "request_failed": "Beiðni mistókst",
+    "no_files": "Veldu skrár fyrst",
+    "version": "Útgáfa",
+    "author": "Höfundur",
+    "link": "Tengill verkefnins",
+    "unsaved": "Þú ert með óvistaðar breytingar. Hætta við þær?",
+    "new_name": "Nýtt nafn fyrir {type}",
+    "upload_success": "{success} af {total} skrám hlaðið upp",
+    "download_confirm": "Hlaða niður „{name}”?",
+    "download_confirm_folder": "Hlaða niður „{name}”? Hún verður fyrst pakkað í zip.",
+    "delete_confirm": "Eyða „{name}”? Ekki er hægt að afturkalla þetta.",
+    "items": "{count} skrár"
+  }
+}

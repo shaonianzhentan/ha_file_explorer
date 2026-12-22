@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Ορατό μόνο για διαχειριστές"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Επιτρέπεται μόνο μία παρουσία."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Απαιτούνται δικαιώματα διαχειριστή"
+    },
+    "path_outside_config": {
+      "message": "Η διαδρομή είναι εκτός του φακέλου ρυθμίσεων του Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Το αρχείο δεν βρέθηκε"
+    },
+    "dir_not_found": {
+      "message": "Ο φάκελος δεν βρέθηκε"
+    },
+    "format_not_supported": {
+      "message": "Η μορφή αυτού του αρχείου δεν μπορεί να προεπισκοπηθεί online"
+    },
+    "video_too_large": {
+      "message": "Το βίντεο υπερβαίνει τα 100 MB, κατεβάστε το για αναπαραγωγή"
+    },
+    "image_too_large": {
+      "message": "Η εικόνα υπερβαίνει τα 32 MB, κατεβάστε την για προβολή"
+    },
+    "invalid_domain": {
+      "message": "Μη έγκυρος τομέας ενσωμάτωσης"
+    },
+    "no_local_brand": {
+      "message": "Δεν βρέθηκε τοπική εικόνα επωνυμίας"
+    },
+    "unknown_action": {
+      "message": "Άγνωστη ενέργεια"
+    },
+    "read_failed": {
+      "message": "Η ανάγνωση απέτυχε: {err}"
+    },
+    "invalid_params": {
+      "message": "Μη έγκυρες παράμετροι"
+    },
+    "name_exists": {
+      "message": "Υπάρχει ήδη αντικείμενο με αυτό το όνομα"
+    },
+    "create_success": {
+      "message": "Δημιουργήθηκε με επιτυχία"
+    },
+    "cannot_overwrite_root": {
+      "message": "Δεν είναι δυνατή η αντικατάσταση του ριζικού φακέλου ρυθμίσεων"
+    },
+    "operation_success": {
+      "message": "Η ενέργεια ολοκληρώθηκε"
+    },
+    "operation_failed": {
+      "message": "Η ενέργεια απέτυχε: {err}"
+    },
+    "no_file_received": {
+      "message": "Δεν ελήφθη αρχείο"
+    },
+    "upload_success": {
+      "message": "Η μεταφόρτωση ολοκληρώθηκε"
+    },
+    "upload_failed": {
+      "message": "Η μεταφόρτωση απέτυχε: {err}"
+    },
+    "save_success": {
+      "message": "Αποθηκεύτηκε"
+    },
+    "save_failed": {
+      "message": "Η αποθήκευση απέτυχε: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Δεν είναι δυνατή η διαγραφή του ριζικού φακέλου ρυθμίσεων"
+    },
+    "delete_success": {
+      "message": "Διαγράφηκε"
+    },
+    "delete_failed": {
+      "message": "Η διαγραφή απέτυχε: {err}"
+    }
+  },
+  "common": {
+    "title": "Διαχείριση αρχείων",
+    "file": "αρχείο",
+    "folder": "φάκελος",
+    "files": "Αρχεία",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Γονικός φάκελος",
+    "refresh": "Ανανέωση",
+    "grid_view": "Πλακάκια",
+    "list_view": "Λίστα",
+    "filter_placeholder": "Φιλτράρισμα κατά όνομα",
+    "search_placeholder": "Αναζήτηση αρχείων",
+    "clear_search": "Καθαρισμός αναζήτησης",
+    "show_hide_sidebar": "Εμφάνιση/απόκρυψη της πλευρικής γραμμής Home Assistant",
+    "hint_touch": "Ανοίξτε το μενού ενός αρχείου για επεξεργασία, προεπισκόπηση, λήψη, μετονομασία ή διαγραφή.",
+    "more_options": "Περισσότερες επιλογές",
+    "loading": "Φόρτωση…",
+    "load_failed": "Αποτυχία φόρτωσης φακέλου",
+    "retry": "Δοκιμάστε ξανά",
+    "no_results": "Δεν βρέθηκαν αντικείμενα",
+    "view_options": "Επιλογές προβολής",
+    "show_size": "Εμφάνιση μεγέθους αρχείου",
+    "show_time": "Εμφάνιση ημερομηνίας τροποποίησης",
+    "drop_hint": "Αφήστε για μεταφόρτωση σε αυτόν τον φάκελο",
+    "confirm_upload": "Επιβεβαίωση μεταφόρτωσης",
+    "queue_title": "Ουρά μεταφόρτωσης ({count})",
+    "queue_added": "Προστέθηκαν {added}, {total} στην ουρά",
+    "queue_folder_meta": "{files} αρχεία · {size}",
+    "queue_total": "{rows} αντικείμενα · {size}",
+    "queue_upload": "Μεταφόρτωση όλων",
+    "queue_clear": "Καθαρισμός",
+    "queue_progress": "Μεταφόρτωση {done}/{total}",
+    "queue_open": "Ουρά μεταφόρτωσης ({count})",
+    "folder_unreadable": "Αυτός ο περιηγητής δεν άνοιξε τον φάκελο που σύρατε. Χρησιμοποιήστε ⋯ → Μεταφόρτωση φακέλου.",
+    "folder_unreadable_some": "Παραλείφθηκαν {count} μη αναγνώσιμοι φάκελοι. Χρησιμοποιήστε ⋯ → Μεταφόρτωση φακέλου.",
+    "remove": "Αφαίρεση",
+    "upload_target": "Προορισμός",
+    "upload": "Μεταφόρτωση",
+    "upload_total": "{total} αρχεία · {size}",
+    "empty_hint": "Δεν υπάρχουν αρχεία σε αυτόν τον φάκελο. Χρησιμοποιήστε τα κουμπιά παραπάνω.",
+    "empty_files": "Δεν υπάρχουν αρχεία",
+    "new_file": "Νέο αρχείο",
+    "new_folder": "Νέος φάκελος",
+    "upload_files": "Μεταφόρτωση αρχείων",
+    "upload_folder": "Μεταφόρτωση φακέλου",
+    "download_folder": "Λήψη φακέλου",
+    "rename_folder": "Μετονομασία φακέλου",
+    "delete_folder": "Διαγραφή φακέλου",
+    "open": "Άνοιγμα",
+    "save": "Αποθήκευση",
+    "format": "Μορφοποίηση",
+    "format_done": "Μορφοποιήθηκε",
+    "format_no_change": "Ήδη σωστά μορφοποιημένο",
+    "format_unsupported": "Δεν υπάρχει μορφοποιητής για αυτόν τον τύπο αρχείου",
+    "lint_ok": "Σύνταξη OK",
+    "lint_py_ok": "Κενά OK",
+    "lint_issues_one": "{count} υπόδειξη",
+    "lint_issues_other": "{count} υποδείξεις",
+    "lint_line": "Γραμμή {line}: {message}",
+    "lint_syntax": "μη έγκυρο: {message}",
+    "lint_tab_indent": "χρησιμοποιήθηκε tab για εσοχή (η μορφοποίηση το αντικαθιστά με κενά)",
+    "lint_trailing_space": "κενά στο τέλος της γραμμής",
+    "lint_quote": "μη κλειστά εισαγωγικά",
+    "lint_odd_indent": "η εσοχή {indent} δεν είναι πολλαπλάσιο του 2",
+    "lint_no_colon_space": "λείπει κενό μετά το «{key}:»",
+    "lint_duplicate_key": "το κλειδί «{key}» επαναλαμβάνεται (πρώτα στη γραμμή {line})",
+    "lint_final_newline": "δεν υπάρχει νέα γραμμή στο τέλος του αρχείου",
+    "lint_mixed_indent": "tab και κενά αναμειγμένα στην εσοχή (η μορφοποίηση δεν τα αλλάζει)",
+    "cancel": "Ακύρωση",
+    "confirm": "Επιβεβαίωση",
+    "close": "Κλείσιμο",
+    "rename": "Μετονομασία",
+    "delete": "Διαγραφή",
+    "edit": "Επεξεργασία",
+    "download": "Λήψη",
+    "preview": "Προεπισκόπηση",
+    "preview_fit": "Προσαρμογή στο παράθυρο",
+    "preview_actual": "Πραγματικό μέγεθος",
+    "preview_open": "Άνοιγμα σε νέα καρτέλα",
+    "preview_prev": "Προηγούμενη εικόνα",
+    "preview_next": "Επόμενη εικόνα",
+    "preview_loading": "Φόρτωση εικόνας…",
+    "preview_failed": "Δεν ήταν δυνατό το άνοιγμα αυτού του αρχείου",
+    "preview_play": "Αναπαραγωγή",
+    "current_name": "Τρέχον όνομα",
+    "info": "Πληροφορίες",
+    "info_title": "Πληροφορίες αντικειμένου",
+    "info_type": "Τύπος",
+    "info_size": "Χρησιμοποιούμενος χώρος",
+    "info_contents": "Περιεχόμενα",
+    "info_files": "αρχεία",
+    "info_folders": "φάκελοι",
+    "info_created": "Δημιουργήθηκε",
+    "info_modified": "Τροποποιήθηκε",
+    "info_accessed": "Ανοίχτηκε",
+    "info_permission": "Δικαιώματα",
+    "info_path": "Τοποθεσία",
+    "info_unknown": "Άγνωστο",
+    "info_loading": "Ανάγνωση λεπτομερειών…",
+    "read_only": "μόνο για ανάγνωση",
+    "read_write": "ανάγνωση/εγγραφή",
+    "overwrite_hint": "Σημείωση: τα αρχεία με το ίδιο όνομα θα αντικατασταθούν.",
+    "unsupported_edit": "Αυτή η μορφή αρχείου δεν μπορεί να επεξεργαστεί ως κείμενο.",
+    "saved": "Αποθηκεύτηκε",
+    "saved_error": "Η αποθήκευση απέτυχε",
+    "request_failed": "Το αίτημα απέτυχε",
+    "no_files": "Επιλέξτε πρώτα αρχεία",
+    "version": "Έκδοση",
+    "author": "Συγγραφέας",
+    "link": "Σύνδεσμος έργου",
+    "unsaved": "Έχετε μη αποθηκευμένες αλλαγές. Να απορριφθούν;",
+    "new_name": "Νέο όνομα για {type}",
+    "upload_success": "Μεταφορτώθηκαν {success} από {total} αρχεία",
+    "download_confirm": "Λήψη του «{name}»;",
+    "download_confirm_folder": "Λήψη του «{name}»; Θα συμπιεστεί πρώτα σε zip.",
+    "delete_confirm": "Διαγραφή του «{name}»; Αυτή η ενέργεια δεν μπορεί να αναιρεθεί.",
+    "items": "{count} αρχεία"
+  }
+}

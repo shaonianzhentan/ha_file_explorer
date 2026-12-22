@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Видљиво само администраторима"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Дозвољена је само једна инстанца."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Потребна су администраторска овлашћења"
+    },
+    "path_outside_config": {
+      "message": "Путања је изван конфигурационог директоријума Home Assistant-а"
+    },
+    "file_not_found": {
+      "message": "Датотека није пронађена"
+    },
+    "dir_not_found": {
+      "message": "Фасцикла није пронађена"
+    },
+    "format_not_supported": {
+      "message": "Овај формат датотеке се не може прегледати на мрежи"
+    },
+    "video_too_large": {
+      "message": "Видео прелази 100 MB, преузмите га за репродукцију"
+    },
+    "image_too_large": {
+      "message": "Слика прелази 32 MB, преузмите је за приказ"
+    },
+    "invalid_domain": {
+      "message": "Неважећи домен интеграције"
+    },
+    "no_local_brand": {
+      "message": "Локална слика бренда није пронађена"
+    },
+    "unknown_action": {
+      "message": "Непозната радња"
+    },
+    "read_failed": {
+      "message": "Читање није успело: {err}"
+    },
+    "invalid_params": {
+      "message": "Неважећи параметри"
+    },
+    "name_exists": {
+      "message": "Ставка са овим називом већ постоји"
+    },
+    "create_success": {
+      "message": "Успешно креирано"
+    },
+    "cannot_overwrite_root": {
+      "message": "Не може се преписати корени директоријум конфигурације"
+    },
+    "operation_success": {
+      "message": "Операција успешна"
+    },
+    "operation_failed": {
+      "message": "Операција није успела: {err}"
+    },
+    "no_file_received": {
+      "message": "Није примљена датотека"
+    },
+    "upload_success": {
+      "message": "Успешно отпремљено"
+    },
+    "upload_failed": {
+      "message": "Отпремање није успело: {err}"
+    },
+    "save_success": {
+      "message": "Успешно сачувано"
+    },
+    "save_failed": {
+      "message": "Чување није успело: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Не може се обрисати корени директоријум конфигурације"
+    },
+    "delete_success": {
+      "message": "Успешно обрисано"
+    },
+    "delete_failed": {
+      "message": "Брисање није успело: {err}"
+    }
+  },
+  "common": {
+    "title": "Управљач датотекама",
+    "file": "датотека",
+    "folder": "фасцикла",
+    "files": "Датотеке",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Нагоре",
+    "refresh": "Освежи",
+    "grid_view": "Плочице",
+    "list_view": "Листа",
+    "filter_placeholder": "Филтрирај по називу",
+    "search_placeholder": "Претражи датотеке",
+    "clear_search": "Очисти претрагу",
+    "show_hide_sidebar": "Прикажи/сакриј бочну траку Home Assistant-а",
+    "hint_touch": "Отворите мени датотеке да бисте је уредили, прегледали, преузели, преименовали или обрисали.",
+    "more_options": "Више опција",
+    "loading": "Учитавање…",
+    "load_failed": "Није могуће учитати фасциклу",
+    "retry": "Покушај поново",
+    "no_results": "Нема подударајућих ставки",
+    "view_options": "Опције приказа",
+    "show_size": "Прикажи величину датотеке",
+    "show_time": "Прикажи датум измене",
+    "drop_hint": "Отпустите да бисте отпремили у ову фасциклу",
+    "confirm_upload": "Потврди отпремање",
+    "queue_title": "Ред отпремања ({count})",
+    "queue_added": "Додато {added}, у реду {total}",
+    "queue_folder_meta": "{files} датотека · {size}",
+    "queue_total": "{rows} ставки · {size}",
+    "queue_upload": "Отпреми све",
+    "queue_clear": "Очисти",
+    "queue_progress": "Отпремање {done}/{total}",
+    "queue_open": "Ред отпремања ({count})",
+    "folder_unreadable": "Овај прегледач није отворио превучену фасциклу. Користите ⋯ → Отпреми фасциклу.",
+    "folder_unreadable_some": "Прескочено {count} нечитајућих фасцикли. Користите ⋯ → Отпреми фасциклу.",
+    "remove": "Уклони",
+    "upload_target": "Одредиште",
+    "upload": "Отпреми",
+    "upload_total": "{total} датотека · {size}",
+    "empty_hint": "Нема датотека у овој фасцикли. Користите дугмад изнад за стварање или отпремање.",
+    "empty_files": "Нема датотека",
+    "new_file": "Нова датотека",
+    "new_folder": "Нова фасцикла",
+    "upload_files": "Отпреми датотеке",
+    "upload_folder": "Отпреми фасциклу",
+    "download_folder": "Преузми фасциклу",
+    "rename_folder": "Преименуј фасциклу",
+    "delete_folder": "Обриши фасциклу",
+    "open": "Отвори",
+    "save": "Сачувај",
+    "format": "Форматирај",
+    "format_done": "Форматирано",
+    "format_no_change": "Већ исправно форматирано",
+    "format_unsupported": "Нема форматера за ову врсту датотеке",
+    "lint_ok": "Синтакса исправна",
+    "lint_py_ok": "Размаци исправни",
+    "lint_issues_one": "{count} савет",
+    "lint_issues_other": "{count} савета",
+    "lint_line": "Ред {line}: {message}",
+    "lint_syntax": "није важеће: {message}",
+    "lint_tab_indent": "tab коришћен за увлачење (форматирање га замењује размацима)",
+    "lint_trailing_space": "размаци на крају реда",
+    "lint_quote": "незатворени наводници",
+    "lint_odd_indent": "увлачење {indent} није дељиво са 2",
+    "lint_no_colon_space": "недостаје размак после „{key}:“",
+    "lint_duplicate_key": "кључ „{key}“ се понавља (први пут у реду {line})",
+    "lint_final_newline": "нема новог реда на крају датотеке",
+    "lint_mixed_indent": "tab и размаци помешани у увлачењу (форматирање их не мења)",
+    "cancel": "Откажи",
+    "confirm": "Потврди",
+    "close": "Затвори",
+    "rename": "Преименуј",
+    "delete": "Обриши",
+    "edit": "Уреди",
+    "download": "Преузми",
+    "preview": "Преглед",
+    "preview_fit": "Прилагоди прозору",
+    "preview_actual": "Стварна величина",
+    "preview_open": "Отвори у новом окну",
+    "preview_prev": "Претходна слика",
+    "preview_next": "Следећа слика",
+    "preview_loading": "Учитавање слике…",
+    "preview_failed": "Датотека се не може отворити",
+    "preview_play": "Пусти",
+    "current_name": "Тренутни назив",
+    "info": "Информације",
+    "info_title": "Информације о ставки",
+    "info_type": "Тип",
+    "info_size": "Заузето",
+    "info_contents": "Садржај",
+    "info_files": "датотека",
+    "info_folders": "фасцикли",
+    "info_created": "Направљено",
+    "info_modified": "Измењено",
+    "info_accessed": "Отворено",
+    "info_permission": "Дозволе",
+    "info_path": "Локација",
+    "info_unknown": "Непознато",
+    "info_loading": "Читање детаља…",
+    "read_only": "само за читање",
+    "read_write": "читање/писање",
+    "overwrite_hint": "Напомена: датотеке истог назива ће бити преписане.",
+    "unsupported_edit": "Овај формат датотеке се не може уредити као текст.",
+    "saved": "Сачувано",
+    "saved_error": "Чување није успело",
+    "request_failed": "Захтев није успео",
+    "no_files": "Прво изаберите датотеке",
+    "version": "Верзија",
+    "author": "Аутор",
+    "link": "Линк пројекта",
+    "unsaved": "Имате несачуване измене. Да их одбаците?",
+    "new_name": "Ново име за {type}",
+    "upload_success": "Отпремљено {success} од {total} датотека",
+    "download_confirm": "Преузети „{name}”?",
+    "download_confirm_folder": "Преузети „{name}”? Прво ће бити упаковано у zip.",
+    "delete_confirm": "Обрисати „{name}”? Ова радња се не може поништити.",
+    "items": "{count} датотека"
+  }
+}

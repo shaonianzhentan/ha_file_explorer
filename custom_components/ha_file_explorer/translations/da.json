@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Kun synlig for administratorer"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Kun én instans tilladt."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Administratorrettigheder påkrævet"
+    },
+    "path_outside_config": {
+      "message": "Stien er uden for Home Assistant-konfigurationsmappen"
+    },
+    "file_not_found": {
+      "message": "Filen blev ikke fundet"
+    },
+    "dir_not_found": {
+      "message": "Mappen blev ikke fundet"
+    },
+    "format_not_supported": {
+      "message": "Dette filformat kan ikke vises online"
+    },
+    "video_too_large": {
+      "message": "Videoen overstiger 100 MB, download den for at afspille"
+    },
+    "image_too_large": {
+      "message": "Billedet overstiger 32 MB, download det for at se det"
+    },
+    "invalid_domain": {
+      "message": "Ugyldigt integrationsdomæne"
+    },
+    "no_local_brand": {
+      "message": "Intet lokalt brandbillede fundet"
+    },
+    "unknown_action": {
+      "message": "Ukendt handling"
+    },
+    "read_failed": {
+      "message": "Læsning mislykkedes: {err}"
+    },
+    "invalid_params": {
+      "message": "Ugyldige parametre"
+    },
+    "name_exists": {
+      "message": "Et element med dette navn findes allerede"
+    },
+    "create_success": {
+      "message": "Oprettet"
+    },
+    "cannot_overwrite_root": {
+      "message": "Kan ikke overskrive konfigurationsrodmappen"
+    },
+    "operation_success": {
+      "message": "Handling udført"
+    },
+    "operation_failed": {
+      "message": "Handling mislykkedes: {err}"
+    },
+    "no_file_received": {
+      "message": "Ingen fil modtaget"
+    },
+    "upload_success": {
+      "message": "Upload udført"
+    },
+    "upload_failed": {
+      "message": "Upload mislykkedes: {err}"
+    },
+    "save_success": {
+      "message": "Gemt"
+    },
+    "save_failed": {
+      "message": "Gemning mislykkedes: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Kan ikke slette konfigurationsrodmappen"
+    },
+    "delete_success": {
+      "message": "Slettet"
+    },
+    "delete_failed": {
+      "message": "Sletning mislykkedes: {err}"
+    }
+  },
+  "common": {
+    "title": "Filmhåndterer",
+    "file": "fil",
+    "folder": "mappe",
+    "files": "Filer",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Overmappe",
+    "refresh": "Opdater",
+    "grid_view": "Fliser",
+    "list_view": "Liste",
+    "filter_placeholder": "Filtrér efter navn",
+    "search_placeholder": "Søg i filer",
+    "clear_search": "Ryd søgning",
+    "show_hide_sidebar": "Vis/skjul Home Assistant-sidebjælken",
+    "hint_touch": "Åbn en files menu for at redigere, vise, downloade, omdøbe eller slette den.",
+    "more_options": "Flere muligheder",
+    "loading": "Indlæser…",
+    "load_failed": "Kunne ikke indlæse mappen",
+    "retry": "Prøv igen",
+    "no_results": "Ingen matchende elementer",
+    "view_options": "Visningsmuligheder",
+    "show_size": "Vis filstørrelse",
+    "show_time": "Vis ændringsdato",
+    "drop_hint": "Slip for at uploade til denne mappe",
+    "confirm_upload": "Bekræft upload",
+    "queue_title": "Upload-kø ({count})",
+    "queue_added": "{added} tilføjet, {total} i køen",
+    "queue_folder_meta": "{files} filer · {size}",
+    "queue_total": "{rows} elementer · {size}",
+    "queue_upload": "Upload alle",
+    "queue_clear": "Ryd",
+    "queue_progress": "Uploader {done}/{total}",
+    "queue_open": "Upload-kø ({count})",
+    "folder_unreadable": "Denne browser udfoldede ikke den trukne mappe. Brug ⋯ → Upload mappe for at vælge den.",
+    "folder_unreadable_some": "{count} ulæselige mapper sprunget over. Brug ⋯ → Upload mappe.",
+    "remove": "Fjern",
+    "upload_target": "Mål",
+    "upload": "Upload",
+    "upload_total": "{total} filer · {size}",
+    "empty_hint": "Ingen filer i denne mappe. Brug knapperne ovenfor til at oprette eller uploade.",
+    "empty_files": "Ingen filer",
+    "new_file": "Ny fil",
+    "new_folder": "Ny mappe",
+    "upload_files": "Upload filer",
+    "upload_folder": "Upload mappe",
+    "download_folder": "Download mappe",
+    "rename_folder": "Omdøb mappe",
+    "delete_folder": "Slet mappe",
+    "open": "Åbn",
+    "save": "Gem",
+    "format": "Formater",
+    "format_done": "Formateret",
+    "format_no_change": "Allerede korrekt formateret",
+    "format_unsupported": "Ingen formatter til denne filtype",
+    "lint_ok": "Syntaks OK",
+    "lint_py_ok": "Mellemrum OK",
+    "lint_issues_one": "{count} hint",
+    "lint_issues_other": "{count} hints",
+    "lint_line": "Linje {line}: {message}",
+    "lint_syntax": "ugyldig: {message}",
+    "lint_tab_indent": "tab brugt til indrykning (formatering erstatter det med mellemrum)",
+    "lint_trailing_space": "mellemrum til sidst på linjen",
+    "lint_quote": "uklukkede anførselstegn",
+    "lint_odd_indent": "indrykning {indent} er ikke et multiplum af 2",
+    "lint_no_colon_space": "manglende mellemrum efter „{key}:“",
+    "lint_duplicate_key": "nøgle „{key}“ findes to gange (først på linje {line})",
+    "lint_final_newline": "ingen linjeskift ved slutningen af filen",
+    "lint_mixed_indent": "tab og mellemrum blandet i indrykning (formatering ændrer det ikke)",
+    "cancel": "Annuller",
+    "confirm": "Bekræft",
+    "close": "Luk",
+    "rename": "Omdøb",
+    "delete": "Slet",
+    "edit": "Rediger",
+    "download": "Download",
+    "preview": "Forhåndsvisning",
+    "preview_fit": "Tilpas til vinduet",
+    "preview_actual": "Faktisk størrelse",
+    "preview_open": "Åbn i ny fane",
+    "preview_prev": "Forrige billede",
+    "preview_next": "Næste billede",
+    "preview_loading": "Indlæser billede…",
+    "preview_failed": "Kunne ikke åbne denne fil",
+    "preview_play": "Afspil",
+    "current_name": "Nuværende navn",
+    "info": "Info",
+    "info_title": "Elementoplysninger",
+    "info_type": "Type",
+    "info_size": "Anvendt plads",
+    "info_contents": "Indhold",
+    "info_files": "filer",
+    "info_folders": "mapper",
+    "info_created": "Oprettet",
+    "info_modified": "Ændret",
+    "info_accessed": "Åbnet",
+    "info_permission": "Rettigheder",
+    "info_path": "Placering",
+    "info_unknown": "Ukendt",
+    "info_loading": "Læser detaljer…",
+    "read_only": "kun læsning",
+    "read_write": "læs/skriv",
+    "overwrite_hint": "Bemærk: filer med samme navn overskrives.",
+    "unsupported_edit": "Dette filformat kan ikke redigeres som tekst.",
+    "saved": "Gemt",
+    "saved_error": "Gemning mislykkedes",
+    "request_failed": "Anmodning mislykkedes",
+    "no_files": "Vælg filer først",
+    "version": "Version",
+    "author": "Forfatter",
+    "link": "Projektlink",
+    "unsaved": "Du har ikke-gemte ændringer. Vil du kaste dem væk?",
+    "new_name": "Nyt navn til {type}",
+    "upload_success": "{success} af {total} filer uploadet",
+    "download_confirm": "Download „{name}“?",
+    "download_confirm_folder": "Download „{name}“? Den pakkes først som zip.",
+    "delete_confirm": "Slet „{name}“? Dette kan ikke fortrydes.",
+    "items": "{count} filer"
+  }
+}

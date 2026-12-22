@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Nur für Admins sichtbar"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Nur eini Instanz erlaubt."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Admin-Berechtigung nötig"
+    },
+    "path_outside_config": {
+      "message": "Dä Pfad isch usserhalb vom Home Assistant-Konfigurationsordner"
+    },
+    "file_not_found": {
+      "message": "Datei nid gfunde"
+    },
+    "dir_not_found": {
+      "message": "Ordner nid gfunde"
+    },
+    "format_not_supported": {
+      "message": "Dä Dateityp chönne nid online aagluegt wärde"
+    },
+    "video_too_large": {
+      "message": "S Video isch über 100 MB, lad es ab zum Abspile"
+    },
+    "image_too_large": {
+      "message": "S Bild isch über 32 MB, lad es ab zum Aaluege"
+    },
+    "invalid_domain": {
+      "message": "Ungültigi Integrations-Domain"
+    },
+    "no_local_brand": {
+      "message": "Kei lokals Mark Bild gfunde"
+    },
+    "unknown_action": {
+      "message": "Unbekannti Aktion"
+    },
+    "read_failed": {
+      "message": "Läse fehlgschlage: {err}"
+    },
+    "invalid_params": {
+      "message": "Ungültigi Parameter"
+    },
+    "name_exists": {
+      "message": "En Element mit däm Name git's scho"
+    },
+    "create_success": {
+      "message": "Erfolgriich erstellt"
+    },
+    "cannot_overwrite_root": {
+      "message": "Dä Konfigurations-Wurzelordner chönne nid überschriibe wärde"
+    },
+    "operation_success": {
+      "message": "Aktion erfolgriich"
+    },
+    "operation_failed": {
+      "message": "Aktion fehlgschlage: {err}"
+    },
+    "no_file_received": {
+      "message": "Kei Datei übercho"
+    },
+    "upload_success": {
+      "message": "Erfolgriich ufgelade"
+    },
+    "upload_failed": {
+      "message": "Ufelade fehlgschlage: {err}"
+    },
+    "save_success": {
+      "message": "Erfolgriich gspichert"
+    },
+    "save_failed": {
+      "message": "Spichere fehlgschlage: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Dä Konfigurations-Wurzelordner chönne nid g'löscht wärde"
+    },
+    "delete_success": {
+      "message": "Erfolgriich g'löscht"
+    },
+    "delete_failed": {
+      "message": "Lösche fehlgschlage: {err}"
+    }
+  },
+  "common": {
+    "title": "Datei-Explorer",
+    "file": "Datei",
+    "folder": "Ordner",
+    "files": "Dateie",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Übergeordnete Ordner",
+    "refresh": "Aktualisiere",
+    "grid_view": "Chachele",
+    "list_view": "Lischte",
+    "filter_placeholder": "Noch Name filtere",
+    "search_placeholder": "Dateie sueche",
+    "clear_search": "Suech lösche",
+    "show_hide_sidebar": "Home Assistant-Syteleiste zeige/verstecke",
+    "hint_touch": "Öffne s Menü von ere Datei zum Bearbeite, Vorschau, Abgelade, Umbenenne oder Lösche.",
+    "more_options": "Mehd Optione",
+    "loading": "Lade…",
+    "load_failed": "Dä Ordner chönne nid lade",
+    "retry": "Noch emmol probiere",
+    "no_results": "Kei passende Element",
+    "view_options": "Aasichtsoption",
+    "show_size": "Dateigrössi zeige",
+    "show_time": "Datum vo de Änderig zeige",
+    "drop_hint": "Losloh zum i dä Ordner ufelade",
+    "confirm_upload": "Ufelade bestätige",
+    "queue_title": "Ufelade-Warteschlange ({count})",
+    "queue_added": "{added} zuegfüegt, {total} i der Warteschlange",
+    "queue_folder_meta": "{files} Dateie · {size}",
+    "queue_total": "{rows} Element · {size}",
+    "queue_upload": "Alles ufelade",
+    "queue_clear": "Lösche",
+    "queue_progress": "Ufelade {done}/{total}",
+    "queue_open": "Ufelade-Warteschlange ({count})",
+    "folder_unreadable": "Dä Browser het dä zoge Ordner nid göffnet. Bruch ⋯ → Ordner ufelade zum en uszwähle.",
+    "folder_unreadable_some": "{count} nit läsbari Ordner übersprunge. Bruch ⋯ → Ordner ufelade.",
+    "remove": "Entferne",
+    "upload_target": "Ziel",
+    "upload": "Ufelade",
+    "upload_total": "{total} Dateie · {size}",
+    "empty_hint": "Kei Dateie i dä Ordner. Bruch d Chnöpf obe zum Erstelle oder Ufelade.",
+    "empty_files": "Kei Dateie",
+    "new_file": "Neui Datei",
+    "new_folder": "Neue Ordner",
+    "upload_files": "Dateie ufelade",
+    "upload_folder": "Ordner ufelade",
+    "download_folder": "Ordner abgelade",
+    "rename_folder": "Ordner umbenenne",
+    "delete_folder": "Ordner lösche",
+    "open": "Öffne",
+    "save": "Spichere",
+    "format": "Formatiere",
+    "format_done": "Formatiert",
+    "format_no_change": "Scho richtg formatiert",
+    "format_unsupported": "Kei Formatter für dä Dateityp",
+    "lint_ok": "Syntax OK",
+    "lint_py_ok": "Abständ OK",
+    "lint_issues_one": "{count} Hiwis",
+    "lint_issues_other": "{count} Hiwis",
+    "lint_line": "Zeile {line}: {message}",
+    "lint_syntax": "nit gültig: {message}",
+    "lint_tab_indent": "Tab für d Iirückig brucht (Formatierig ersetzt en mit Leerzeiche)",
+    "lint_trailing_space": "Leerzeiche am Änd vo de Zeile",
+    "lint_quote": "nit gschlosseni Aafüehrigszeiche",
+    "lint_odd_indent": "Iirückig {indent} isch kei Vielfachs vo 2",
+    "lint_no_colon_space": "Leerzeiche fehlt nach \"{key}:\"",
+    "lint_duplicate_key": "dopplete Schlüssel \"{key}\" (erscht i de Zeile {line})",
+    "lint_final_newline": "kei neue Zeile am Änd vo de Datei",
+    "lint_mixed_indent": "Tab und Leerzeiche gmischt i de Iirückig (Formatierig änderet das nid)",
+    "cancel": "Abbräche",
+    "confirm": "Bestätige",
+    "close": "Zue",
+    "rename": "Umbenenne",
+    "delete": "Lösche",
+    "edit": "Bearbeite",
+    "download": "Abgelade",
+    "preview": "Vorschau",
+    "preview_fit": "Aas Fenster apasse",
+    "preview_actual": "Effektivi Grösse",
+    "preview_open": "I nöiem Tab öffne",
+    "preview_prev": "Vorhers Bild",
+    "preview_next": "Nächst Bild",
+    "preview_loading": "Bild lade…",
+    "preview_failed": "Die Datei chönne nid göffnet wärde",
+    "preview_play": "Abspile",
+    "current_name": "Aktuelle Name",
+    "info": "Info",
+    "info_title": "Informatione zum Element",
+    "info_type": "Typ",
+    "info_size": "Bruchte Platz",
+    "info_contents": "Inhalt",
+    "info_files": "Dateie",
+    "info_folders": "Ordner",
+    "info_created": "Erstellt",
+    "info_modified": "Gänderet",
+    "info_accessed": "Göffnet",
+    "info_permission": "Berechtigunge",
+    "info_path": "Ort",
+    "info_unknown": "Unbekannt",
+    "info_loading": "Details läse…",
+    "read_only": "nur läse",
+    "read_write": "läse/schriibe",
+    "overwrite_hint": "Hinweis: Dateie mit glchem Name wärde überschriibe.",
+    "unsupported_edit": "Dä Dateityp chönne nid als Text bearbeitet wärde.",
+    "saved": "Gspichert",
+    "saved_error": "Spichere fehlgschlage",
+    "request_failed": "Aafrag fehlgschlage",
+    "no_files": "Bitte zerscht Dateie uswähle",
+    "version": "Version",
+    "author": "Autor",
+    "link": "Projekt-Link",
+    "unsaved": "Du hesch ungspeicherti Änderige. Wotsch si verwerfe?",
+    "new_name": "Neue Name für {type}",
+    "upload_success": "{success} vo {total} Dateie ufgelade",
+    "download_confirm": "\"{name}\" abgelade?",
+    "download_confirm_folder": "\"{name}\" abgelade? Wird zerscht i en Zip gpackt.",
+    "delete_confirm": "\"{name}\" lösche? Das chönne nid rückgängig gmacht wärde.",
+    "items": "{count} Dateie"
+  }
+}

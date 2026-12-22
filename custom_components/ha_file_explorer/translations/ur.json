@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "صرف منتظمین کے لیے مرئی"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "صرف ایک مثال کی اجازت ہے۔"
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "ایڈمنسٹریٹر کی اجازت درکار ہے"
+    },
+    "path_outside_config": {
+      "message": "راستہ Home Assistant کنفیگریشن ڈائریکٹری سے باہر ہے"
+    },
+    "file_not_found": {
+      "message": "فائل نہیں ملی"
+    },
+    "dir_not_found": {
+      "message": "فولڈر نہیں ملا"
+    },
+    "format_not_supported": {
+      "message": "اس فائل فارمیٹ کو آن لائن نہیں دیکھا جا سکتا"
+    },
+    "video_too_large": {
+      "message": "ویڈیو 100 MB سے زیادہ ہے، چلانے کے لیے ڈاؤن لوڈ کریں"
+    },
+    "image_too_large": {
+      "message": "تصویر 32 MB سے زیادہ ہے، دیکھنے کے لیے ڈاؤن لوڈ کریں"
+    },
+    "invalid_domain": {
+      "message": "غلط انٹیگریشن ڈومین"
+    },
+    "no_local_brand": {
+      "message": "کوئی مقامی برانڈ تصویر نہیں ملی"
+    },
+    "unknown_action": {
+      "message": "نامعلوم عمل"
+    },
+    "read_failed": {
+      "message": "پڑھنے میں ناکامی: {err}"
+    },
+    "invalid_params": {
+      "message": "غلط پیرامیٹرز"
+    },
+    "name_exists": {
+      "message": "اس نام کی چیز پہلے ہی موجود ہے"
+    },
+    "create_success": {
+      "message": "کامیابی سے بنایا گیا"
+    },
+    "cannot_overwrite_root": {
+      "message": "کنفیگریشن روٹ ڈائریکٹری کو اوور رائٹ نہیں کیا جا سکتا"
+    },
+    "operation_success": {
+      "message": "عمل کامیاب"
+    },
+    "operation_failed": {
+      "message": "عمل ناکام: {err}"
+    },
+    "no_file_received": {
+      "message": "کوئی فائل موصول نہیں ہوئی"
+    },
+    "upload_success": {
+      "message": "کامیابی سے اپ لوڈ کیا گیا"
+    },
+    "upload_failed": {
+      "message": "اپ لوڈ ناکام: {err}"
+    },
+    "save_success": {
+      "message": "کامیابی سے محفوظ کیا گیا"
+    },
+    "save_failed": {
+      "message": "محفوظ کرنا ناکام: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "کنفیگریشن روٹ ڈائریکٹری کو حذف نہیں کیا جا سکتا"
+    },
+    "delete_success": {
+      "message": "کامیابی سے حذف کیا گیا"
+    },
+    "delete_failed": {
+      "message": "حذف کرنا ناکام: {err}"
+    }
+  },
+  "common": {
+    "title": "فائل ایکسپلورر",
+    "file": "فائل",
+    "folder": "فولڈر",
+    "files": "فائلیں",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "اوپری فولڈر",
+    "refresh": "تازہ کاری",
+    "grid_view": "ٹائلز",
+    "list_view": "فہرست",
+    "filter_placeholder": "نام کے لحاظ سے فلٹر کریں",
+    "search_placeholder": "فائلیں تلاش کریں",
+    "clear_search": "تلاش صاف کریں",
+    "show_hide_sidebar": "Home Assistant سائیڈ بار دکھائیں/چھپائیں",
+    "hint_touch": "ترمیم، پیش نظارہ، ڈاؤن لوڈ، نام تبدیل کرنے یا حذف کرنے کے لیے فائل کا مینو کھولیں۔",
+    "more_options": "مزید اختیارات",
+    "loading": "لوڈ ہو رہا ہے…",
+    "load_failed": "یہ فولڈر لوڈ نہیں ہو سکا",
+    "retry": "دوبارہ کوشش کریں",
+    "no_results": "کوئی مماثل چیز نہیں ملی",
+    "view_options": "منظر کے اختیارات",
+    "show_size": "فائل کا سائز دکھائیں",
+    "show_time": "تبدیلی کی تاریخ دکھائیں",
+    "drop_hint": "اس فولڈر میں اپ لوڈ کرنے کے لیے چھوڑیں",
+    "confirm_upload": "اپ لوڈ کی تصدیق کریں",
+    "queue_title": "اپ لوڈ قطار ({count})",
+    "queue_added": "{added} شامل کیے گئے، قطار میں {total}",
+    "queue_folder_meta": "{files} فائلیں · {size}",
+    "queue_total": "{rows} چیزیں · {size}",
+    "queue_upload": "سب اپ لوڈ کریں",
+    "queue_clear": "صاف کریں",
+    "queue_progress": "اپ لوڈ ہو رہا ہے {done}/{total}",
+    "queue_open": "اپ لوڈ قطار ({count})",
+    "folder_unreadable": "اس براؤزر نے کھینچے گئے فولڈر کو نہیں کھولا۔ ⋯ → فولڈر اپ لوڈ استعمال کریں۔",
+    "folder_unreadable_some": "{count} ناقابلِ پڑھ فولڈرز چھوڑ دیے گئے۔ ⋯ → فولڈر اپ لوڈ استعمال کریں۔",
+    "remove": "ہٹائیں",
+    "upload_target": "منزل",
+    "upload": "اپ لوڈ",
+    "upload_total": "{total} فائلیں · {size}",
+    "empty_hint": "اس فولڈر میں کوئی فائل نہیں۔ بنانے یا اپ لوڈ کرنے کے لیے اوپر کے بٹن استعمال کریں۔",
+    "empty_files": "کوئی فائل نہیں",
+    "new_file": "نئی فائل",
+    "new_folder": "نیا فولڈر",
+    "upload_files": "فائلیں اپ لوڈ کریں",
+    "upload_folder": "فولڈر اپ لوڈ کریں",
+    "download_folder": "فولڈر ڈاؤن لوڈ کریں",
+    "rename_folder": "فولڈر کا نام تبدیل کریں",
+    "delete_folder": "فولڈر حذف کریں",
+    "open": "کھولیں",
+    "save": "محفوظ کریں",
+    "format": "فارمیٹ",
+    "format_done": "فارمیٹ کیا گیا",
+    "format_no_change": "پہلے ہی درست شکل میں ہے",
+    "format_unsupported": "اس فائل کی قسم کے لیے کوئی فارمیٹر نہیں",
+    "lint_ok": "گریمر درست ہے",
+    "lint_py_ok": "خالی جگہیں درست ہیں",
+    "lint_issues_one": "{count} اشارہ",
+    "lint_issues_other": "{count} اشارے",
+    "lint_line": "سطر {line}: {message}",
+    "lint_syntax": "ناقابلِ استعمال: {message}",
+    "lint_tab_indent": "انڈینٹیشن کے لیے ٹیب استعمال ہوا (فارمیٹنگ اسے خالی جگہوں میں بدل دے گی)",
+    "lint_trailing_space": "سطر کے آخر میں خالی جگہیں",
+    "lint_quote": "غیر متوازن اقتباسات",
+    "lint_odd_indent": "{indent} انڈینٹیشن 2 کا ضرب نہیں",
+    "lint_no_colon_space": "\"{key}:\" کے بعد خالی جگہ نہیں",
+    "lint_duplicate_key": "ڈپلیکیٹ کلید \"{key}\" (پہلی بار سطر {line} پر)",
+    "lint_final_newline": "فائل کے آخر میں نئی سطر نہیں",
+    "lint_mixed_indent": "انڈینٹیشن میں ٹیب اور خالی جگہیں ملی ہوئی ہیں (فارمیٹنگ نہیں بدلتی)",
+    "cancel": "منسوخ کریں",
+    "confirm": "تصدیق کریں",
+    "close": "بند کریں",
+    "rename": "نام تبدیل کریں",
+    "delete": "حذف کریں",
+    "edit": "ترمیم کریں",
+    "download": "ڈاؤن لوڈ کریں",
+    "preview": "پیش نظارہ",
+    "preview_fit": "ونڈو کے مطابق کریں",
+    "preview_actual": "اصل سائز",
+    "preview_open": "نئے ٹیب میں کھولیں",
+    "preview_prev": "پچھلی تصویر",
+    "preview_next": "اگلی تصویر",
+    "preview_loading": "تصویر لوڈ ہو رہی ہے…",
+    "preview_failed": "یہ فائل نہیں کھل سکی",
+    "preview_play": "چلائیں",
+    "current_name": "موجودہ نام",
+    "info": "معلومات",
+    "info_title": "چیز کی معلومات",
+    "info_type": "قسم",
+    "info_size": "استعمال شدہ جگہ",
+    "info_contents": "مواد",
+    "info_files": "فائلیں",
+    "info_folders": "فولڈرز",
+    "info_created": "بنایا گیا",
+    "info_modified": "تبدیل کیا گیا",
+    "info_accessed": "کھولا گیا",
+    "info_permission": "اجازتیں",
+    "info_path": "مقام",
+    "info_unknown": "نامعلوم",
+    "info_loading": "تفصیلات پڑھی جا رہی ہیں…",
+    "read_only": "صرف پڑھنے کے لیے",
+    "read_write": "پڑھیں/لکھیں",
+    "overwrite_hint": "نوٹ: ایک ہی نام والی فائلیں اوور رائٹ کی جائیں گی۔",
+    "unsupported_edit": "اس فائل فارمیٹ کو متن کے طور پر ترمیم نہیں کیا جا سکتا۔",
+    "saved": "محفوظ کیا گیا",
+    "saved_error": "محفوظ کرنا ناکام ہوا",
+    "request_failed": "درخواست ناکام ہوئی",
+    "no_files": "پہلے فائلیں منتخب کریں",
+    "version": "ورژن",
+    "author": "مصنف",
+    "link": "پروجیکٹ لنک",
+    "unsaved": "آپ کے پاس غیر محفوظ تبدیلیاں ہیں۔ انہیں ضائع کریں؟",
+    "new_name": "نیا {type} نام",
+    "upload_success": "{total} فائلوں میں سے {success} اپ لوڈ کی گئیں",
+    "download_confirm": "\"{name}\" ڈاؤن لوڈ کریں؟",
+    "download_confirm_folder": "\"{name}\" ڈاؤن لوڈ کریں؟ پہلے zip میں پیک کیا جائے گا۔",
+    "delete_confirm": "\"{name}\" حذف کریں؟ اسے واپس نہیں کیا جا سکتا۔",
+    "items": "{count} فائلیں"
+  }
+}

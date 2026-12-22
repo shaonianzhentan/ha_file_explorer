@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "শুধুমাত্র প্রশাসকদের জন্য দৃশ্যমান"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "শুধুমাত্র একটি ইনস্ট্যান্স অনুমোদিত।"
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "প্রশাসকের অনুমতি প্রয়োজন"
+    },
+    "path_outside_config": {
+      "message": "পথটি Home Assistant কনফিগারেশন ডাইরেক্টরির বাইরে"
+    },
+    "file_not_found": {
+      "message": "ফাইল পাওয়া যায়নি"
+    },
+    "dir_not_found": {
+      "message": "ডাইরেক্টরি পাওয়া যায়নি"
+    },
+    "format_not_supported": {
+      "message": "এই ফাইল ফরম্যাটটি অনলাইনে প্রিভিউ করা যাবে না"
+    },
+    "video_too_large": {
+      "message": "ভিডিও 100 MB অতিক্রম করেছে, চালাতে ডাউনলোড করুন"
+    },
+    "image_too_large": {
+      "message": "ছবি 32 MB অতিক্রম করেছে, দেখতে ডাউনলোড করুন"
+    },
+    "invalid_domain": {
+      "message": "অবৈধ ইন্টিগ্রেশন ডোমেইন"
+    },
+    "no_local_brand": {
+      "message": "কোনো স্থানীয় ব্র্যান্ড ছবি পাওয়া যায়নি"
+    },
+    "unknown_action": {
+      "message": "অজানা ক্রিয়া"
+    },
+    "read_failed": {
+      "message": "পড়া ব্যর্থ হয়েছে: {err}"
+    },
+    "invalid_params": {
+      "message": "অবৈধ প্যারামিটার"
+    },
+    "name_exists": {
+      "message": "একই নামের একটি আইটেম ইতিমধ্যে আছে"
+    },
+    "create_success": {
+      "message": "সফলভাবে তৈরি করা হয়েছে"
+    },
+    "cannot_overwrite_root": {
+      "message": "কনফিগারেশন রুট ডাইরেক্টরি ওভাররাইট করা যাবে না"
+    },
+    "operation_success": {
+      "message": "ক্রিয়া সফল"
+    },
+    "operation_failed": {
+      "message": "ক্রিয়া ব্যর্থ হয়েছে: {err}"
+    },
+    "no_file_received": {
+      "message": "কোনো ফাইল পাওয়া যায়নি"
+    },
+    "upload_success": {
+      "message": "সফলভাবে আপলোড হয়েছে"
+    },
+    "upload_failed": {
+      "message": "আপলোড ব্যর্থ হয়েছে: {err}"
+    },
+    "save_success": {
+      "message": "সফলভাবে সংরক্ষিত"
+    },
+    "save_failed": {
+      "message": "সংরক্ষণ ব্যর্থ হয়েছে: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "কনফিগারেশন রুট ডাইরেক্টরি মুছে ফেলা যাবে না"
+    },
+    "delete_success": {
+      "message": "সফলভাবে মুছে ফেলা হয়েছে"
+    },
+    "delete_failed": {
+      "message": "মুছে ফেলা ব্যর্থ হয়েছে: {err}"
+    }
+  },
+  "common": {
+    "title": "ফাইল এক্সপ্লোরার",
+    "file": "ফাইল",
+    "folder": "ফোল্ডার",
+    "files": "ফাইলসমূহ",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "প্যারেন্ট ফোল্ডার",
+    "refresh": "রিফ্রেশ",
+    "grid_view": "টাইলস",
+    "list_view": "তালিকা",
+    "filter_placeholder": "নাম দিয়ে ফিল্টার করুন",
+    "search_placeholder": "ফাইল খুঁজুন",
+    "clear_search": "খোঁজা সাফ করুন",
+    "show_hide_sidebar": "Home Assistant সাইডবার দেখান/লুকান",
+    "hint_touch": "সম্পাদনা, প্রিভিউ, ডাউনলোড, নামকরণ বা মুছে ফেলার জন্য ফাইলের মেনু খুলুন।",
+    "more_options": "আরও বিকল্প",
+    "loading": "লোড হচ্ছে…",
+    "load_failed": "এই ফোল্ডারটি লোড করা যায়নি",
+    "retry": "আবার চেষ্টা করুন",
+    "no_results": "কোনো মিল পাওয়া যায়নি",
+    "view_options": "ভিউয়ের বিকল্প",
+    "show_size": "ফাইলের আকার দেখান",
+    "show_time": "পরিবর্তনের তারিখ দেখান",
+    "drop_hint": "এই ফোল্ডারে আপলোড করতে ছেড়ে দিন",
+    "confirm_upload": "আপলোড নিশ্চিত করুন",
+    "queue_title": "আপলোড সারি ({count})",
+    "queue_added": "{added} যোগ করা হয়েছে, সারিতে {total}",
+    "queue_folder_meta": "{files} ফাইল · {size}",
+    "queue_total": "{rows} আইটেম · {size}",
+    "queue_upload": "সব আপলোড করুন",
+    "queue_clear": "সাফ করুন",
+    "queue_progress": "আপলোড হচ্ছে {done}/{total}",
+    "queue_open": "আপলোড সারি ({count})",
+    "folder_unreadable": "এই ব্রাউজার ড্রাগ করা ফোল্ডারটি খুলতে পারেনি। বিকল্পে ⋯ → ফোল্ডার আপলোড ব্যবহার করুন।",
+    "folder_unreadable_some": "{count}টি পড়া যায়নি এমন ফোল্ডার এড়িয়ে যাওয়া হয়েছে। ⋯ → ফোল্ডার আপলোড ব্যবহার করুন।",
+    "remove": "সরান",
+    "upload_target": "গন্তব্য",
+    "upload": "আপলোড",
+    "upload_total": "{total} ফাইল · {size}",
+    "empty_hint": "এই ফোল্ডারে কোনো ফাইল নেই। তৈরি বা আপলোড করতে উপরের বোতামগুলি ব্যবহার করুন।",
+    "empty_files": "কোনো ফাইল নেই",
+    "new_file": "নতুন ফাইল",
+    "new_folder": "নতুন ফোল্ডার",
+    "upload_files": "ফাইল আপলোড করুন",
+    "upload_folder": "ফোল্ডার আপলোড করুন",
+    "download_folder": "ফোল্ডার ডাউনলোড করুন",
+    "rename_folder": "ফোল্ডারের নাম বদলান",
+    "delete_folder": "ফোল্ডার মুছে ফেলুন",
+    "open": "খোলা",
+    "save": "সংরক্ষণ",
+    "format": "ফরম্যাট",
+    "format_done": "ফরম্যাট করা হয়েছে",
+    "format_no_change": "ইতিমধ্যে সঠিক আকারে আছে",
+    "format_unsupported": "এই ফাইলের ধরণের জন্য কোনো ফরম্যাটার নেই",
+    "lint_ok": "সিনট্যাক্স ঠিক আছে",
+    "lint_py_ok": "ফাঁকা জায়গা ঠিক আছে",
+    "lint_issues_one": "{count}টি ইঙ্গিত",
+    "lint_issues_other": "{count}টি ইঙ্গিত",
+    "lint_line": "লাইন {line}: {message}",
+    "lint_syntax": "বৈধ নয়: {message}",
+    "lint_tab_indent": "ইন্ডেন্টেশনের জন্য ট্যাব ব্যবহার করা হয়েছে (ফরম্যাটিং এটিকে ফাঁকা জায়গায় রূপান্তর করবে)",
+    "lint_trailing_space": "লাইনের শেষে ফাঁকা জায়গা",
+    "lint_quote": "অসন্তুলিত উদ্ধৃতি চিহ্ন",
+    "lint_odd_indent": "{indent} ইন্ডেন্টেশন 2-এর গুণিতক নয়",
+    "lint_no_colon_space": "\"{key}:\"-এর পরে ফাঁকা জায়গা নেই",
+    "lint_duplicate_key": "ডুপ্লিকেট কী \"{key}\" (প্রথমে লাইন {line}-এ)",
+    "lint_final_newline": "ফাইলের শেষে নতুন লাইন নেই",
+    "lint_mixed_indent": "ইন্ডেন্টেশনে ট্যাব ও ফাঁকা জায়গা মেশানো (ফরম্যাটিং কিছু বদলায় না)",
+    "cancel": "বাতিল",
+    "confirm": "নিশ্চিত",
+    "close": "বন্ধ",
+    "rename": "নাম বদলান",
+    "delete": "মুছে ফেলুন",
+    "edit": "সম্পাদনা",
+    "download": "ডাউনলোড",
+    "preview": "প্রিভিউ",
+    "preview_fit": "উইন্ডোতে ফিট করুন",
+    "preview_actual": "প্রকৃত আকার",
+    "preview_open": "নতুন ট্যাবে খুলুন",
+    "preview_prev": "আগের ছবি",
+    "preview_next": "পরের ছবি",
+    "preview_loading": "ছবি লোড হচ্ছে…",
+    "preview_failed": "এই ফাইলটি খোলা যায়নি",
+    "preview_play": "চালান",
+    "current_name": "বর্তমান নাম",
+    "info": "তথ্য",
+    "info_title": "আইটেমের তথ্য",
+    "info_type": "ধরণ",
+    "info_size": "ব্যবহৃত জায়গা",
+    "info_contents": "বিষয়বস্তু",
+    "info_files": "ফাইল",
+    "info_folders": "ফোল্ডার",
+    "info_created": "তৈরি করা হয়েছে",
+    "info_modified": "পরিবর্তিত",
+    "info_accessed": "খোলা হয়েছে",
+    "info_permission": "অনুমতি",
+    "info_path": "অবস্থান",
+    "info_unknown": "অজানা",
+    "info_loading": "বিবরণ পড়া হচ্ছে…",
+    "read_only": "শুধু পড়ার জন্য",
+    "read_write": "পড়া/লেখা",
+    "overwrite_hint": "দ্রষ্টব্য: একই নামের ফাইলগুলি ওভাররাইট হবে।",
+    "unsupported_edit": "এই ফাইল ফরম্যাটটি টেকস্ট হিসেবে সম্পাদনা করা যাবে না।",
+    "saved": "সংরক্ষিত",
+    "saved_error": "সংরক্ষণ ব্যর্থ হয়েছে",
+    "request_failed": "অনুরোধ ব্যর্থ হয়েছে",
+    "no_files": "প্রথমে ফাইল নির্বাচন করুন",
+    "version": "সংস্করণ",
+    "author": "লেখক",
+    "link": "প্রকল্পের লিংক",
+    "unsaved": "আপনার অসংরক্ষিত পরিবর্তন আছে। সেগুলি বাতিল করবেন?",
+    "new_name": "নতুন {type} নাম",
+    "upload_success": "{total}টি ফাইলের মধ্যে {success}টি আপলোড হয়েছে",
+    "download_confirm": "\"{name}\" ডাউনলোড করবেন?",
+    "download_confirm_folder": "\"{name}\" ডাউনলোড করবেন? প্রথমে এটি zip-এ প্যাক করা হবে।",
+    "delete_confirm": "\"{name}\" মুছে ফেলবেন? এটি পূর্বাবস্থায় ফেরানো যাবে না।",
+    "items": "{count}টি ফাইল"
+  }
+}

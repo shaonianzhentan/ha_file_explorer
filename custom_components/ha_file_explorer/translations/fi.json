@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Näkyy vain järjestelmänvalvojille"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Vain yksi instanssi sallitaan."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Järjestelmänvalvojan oikeudet vaaditaan"
+    },
+    "path_outside_config": {
+      "message": "Polku on Home Assistantin asetuskansion ulkopuolella"
+    },
+    "file_not_found": {
+      "message": "Tiedostoa ei löytynyt"
+    },
+    "dir_not_found": {
+      "message": "Kansiota ei löytynyt"
+    },
+    "format_not_supported": {
+      "message": "Tätä tiedostomuotoa ei voi esikatsella verkossa"
+    },
+    "video_too_large": {
+      "message": "Video ylittää 100 MB, lataa se toistaaksesi"
+    },
+    "image_too_large": {
+      "message": "Kuva ylittää 32 MB, lataa se nähdäksesi"
+    },
+    "invalid_domain": {
+      "message": "Virheellinen integraatiotunniste"
+    },
+    "no_local_brand": {
+      "message": "Paikallista tuotekuvaa ei löytynyt"
+    },
+    "unknown_action": {
+      "message": "Tuntematon toiminto"
+    },
+    "read_failed": {
+      "message": "Lukeminen epäonnistui: {err}"
+    },
+    "invalid_params": {
+      "message": "Virheelliset parametrit"
+    },
+    "name_exists": {
+      "message": "Samanniminen kohde on jo olemassa"
+    },
+    "create_success": {
+      "message": "Luotu onnistuneesti"
+    },
+    "cannot_overwrite_root": {
+      "message": "Asetusten juurikansiota ei voi korvata"
+    },
+    "operation_success": {
+      "message": "Toiminto onnistui"
+    },
+    "operation_failed": {
+      "message": "Toiminto epäonnistui: {err}"
+    },
+    "no_file_received": {
+      "message": "Tiedostoa ei vastaanotettu"
+    },
+    "upload_success": {
+      "message": "Lataus onnistui"
+    },
+    "upload_failed": {
+      "message": "Lataus epäonnistui: {err}"
+    },
+    "save_success": {
+      "message": "Tallennettu"
+    },
+    "save_failed": {
+      "message": "Tallennus epäonnistui: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Asetusten juurikansiota ei voi poistaa"
+    },
+    "delete_success": {
+      "message": "Poistettu"
+    },
+    "delete_failed": {
+      "message": "Poistaminen epäonnistui: {err}"
+    }
+  },
+  "common": {
+    "title": "Tiedostohallinta",
+    "file": "tiedosto",
+    "folder": "kansio",
+    "files": "Tiedostot",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Yläkansio",
+    "refresh": "Päivitä",
+    "grid_view": "Ruudukko",
+    "list_view": "Luettelo",
+    "filter_placeholder": "Suodata nimen mukaan",
+    "search_placeholder": "Etsi tiedostoja",
+    "clear_search": "Tyhjennä haku",
+    "show_hide_sidebar": "Näytä/piilota Home Assistantin sivupalkki",
+    "hint_touch": "Avaa tiedoston valikko muokataksesi, esikatsellaksesi, ladataksesi, nimetäksesi uudelleen tai poistaaksesi sen.",
+    "more_options": "Lisäasetukset",
+    "loading": "Ladataan…",
+    "load_failed": "Kansion lataaminen epäonnistui",
+    "retry": "Yritä uudelleen",
+    "no_results": "Ei vastaavia kohteita",
+    "view_options": "Näkymäasetukset",
+    "show_size": "Näytä tiedostokoko",
+    "show_time": "Näytä muokkauspäivämäärä",
+    "drop_hint": "Pudota ladataksesi tähän kansioon",
+    "confirm_upload": "Vahvista lataus",
+    "queue_title": "Latausjono ({count})",
+    "queue_added": "Lisätty {added}, jonossa {total}",
+    "queue_folder_meta": "{files} tiedostoa · {size}",
+    "queue_total": "{rows} kohdetta · {size}",
+    "queue_upload": "Lataa kaikki",
+    "queue_clear": "Tyhjennä",
+    "queue_progress": "Ladataan {done}/{total}",
+    "queue_open": "Latausjono ({count})",
+    "folder_unreadable": "Tämä selain ei laajentanut pudotettua kansiota. Käytä ⋯ → Lataa kansio valitaksesi sen.",
+    "folder_unreadable_some": "Ohitettiin {count} luetonta kansiota. Käytä ⋯ → Lataa kansio.",
+    "remove": "Poista",
+    "upload_target": "Kohde",
+    "upload": "Lataa",
+    "upload_total": "{total} tiedostoa · {size}",
+    "empty_hint": "Tässä kansiossa ei ole tiedostoja. Käytä yllä olevia painikkeita luodaksesi tai ladataksesi.",
+    "empty_files": "Ei tiedostoja",
+    "new_file": "Uusi tiedosto",
+    "new_folder": "Uusi kansio",
+    "upload_files": "Lataa tiedostoja",
+    "upload_folder": "Lataa kansio",
+    "download_folder": "Lataa kansio",
+    "rename_folder": "Nimeä kansio uudelleen",
+    "delete_folder": "Poista kansio",
+    "open": "Avaa",
+    "save": "Tallenna",
+    "format": "Muotoile",
+    "format_done": "Muotoiltu",
+    "format_no_change": "Jo oikein muotoiltu",
+    "format_unsupported": "Tälle tiedostotyypille ei ole muotoilijaa",
+    "lint_ok": "Syntaksi OK",
+    "lint_py_ok": "Välilyönnit OK",
+    "lint_issues_one": "{count} vihje",
+    "lint_issues_other": "{count} vihjettä",
+    "lint_line": "Rivi {line}: {message}",
+    "lint_syntax": "virheellinen: {message}",
+    "lint_tab_indent": "tab käytössä sisennyksessä (muotoilu korvaa sen välilyönneillä)",
+    "lint_trailing_space": "välilyöntejä rivin lopussa",
+    "lint_quote": "lainausmerkit eivät sulkeudu",
+    "lint_odd_indent": "sisennys {indent} ei ole 2:n monikerta",
+    "lint_no_colon_space": "välilyönti puuttuu merkin „{key}:“ jälkeen",
+    "lint_duplicate_key": "avain „{key}“ on kahteen kertaan (ensimmäinen rivillä {line})",
+    "lint_final_newline": "tiedoston lopussa ei ole rivinvaihtoa",
+    "lint_mixed_indent": "sisennyksessä on sekoitettu tab ja välilyönnit (muotoilu ei muuta niitä)",
+    "cancel": "Peruuta",
+    "confirm": "Vahvista",
+    "close": "Sulje",
+    "rename": "Nimeä uudelleen",
+    "delete": "Poista",
+    "edit": "Muokkaa",
+    "download": "Lataa",
+    "preview": "Esikatselu",
+    "preview_fit": "Sovita ikkunaan",
+    "preview_actual": "Todellinen koko",
+    "preview_open": "Avaa uudessa välilehdessä",
+    "preview_prev": "Edellinen kuva",
+    "preview_next": "Seuraava kuva",
+    "preview_loading": "Ladataan kuvaa…",
+    "preview_failed": "Tiedoston avaaminen epäonnistui",
+    "preview_play": "Toista",
+    "current_name": "Nykyinen nimi",
+    "info": "Tiedot",
+    "info_title": "Kohteen tiedot",
+    "info_type": "Tyyppi",
+    "info_size": "Käytetty tila",
+    "info_contents": "Sisältö",
+    "info_files": "tiedostoa",
+    "info_folders": "kansiota",
+    "info_created": "Luotu",
+    "info_modified": "Muokattu",
+    "info_accessed": "Avattu",
+    "info_permission": "Oikeudet",
+    "info_path": "Sijainti",
+    "info_unknown": "Tuntematon",
+    "info_loading": "Luetaan tietoja…",
+    "read_only": "vain luku",
+    "read_write": "luku/kirjoitus",
+    "overwrite_hint": "Huomio: samannimiset tiedostot korvataan.",
+    "unsupported_edit": "Tätä tiedostomuotoa ei voi muokata tekstinä.",
+    "saved": "Tallennettu",
+    "saved_error": "Tallennus epäonnistui",
+    "request_failed": "Pyyntö epäonnistui",
+    "no_files": "Valitse ensin tiedostoja",
+    "version": "Versio",
+    "author": "Tekijä",
+    "link": "Projektin linkki",
+    "unsaved": "Sinulla on tallentamattomia muutoksia. Hylätäänkö ne?",
+    "new_name": "Uusi nimi kohteelle {type}",
+    "upload_success": "Ladattu {success} / {total} tiedostoa",
+    "download_confirm": "Ladataanko „{name}“?",
+    "download_confirm_folder": "Ladataanko „{name}“? Se pakataan ensin zipiksi.",
+    "delete_confirm": "Poistetaanko „{name}“? Tätä ei voi perua.",
+    "items": "{count} tiedostoa"
+  }
+}

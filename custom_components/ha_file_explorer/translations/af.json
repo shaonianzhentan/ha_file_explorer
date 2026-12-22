@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Slegs sigbaar vir administrateurs"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Slegs een instansie toegelaat."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Administrateurtoestemming vereis"
+    },
+    "path_outside_config": {
+      "message": "Pad is buite die Home Assistant-konfigurasiegids"
+    },
+    "file_not_found": {
+      "message": "Lêer nie gevind nie"
+    },
+    "dir_not_found": {
+      "message": "Vouer nie gevind nie"
+    },
+    "format_not_supported": {
+      "message": "Hierdie lêerformaat kan nie aanlyn voorbeskou word nie"
+    },
+    "video_too_large": {
+      "message": "Video oorskry 100 MB, laai dit af om te speel"
+    },
+    "image_too_large": {
+      "message": "Beeld oorskry 32 MB, laai dit af om te besigtig"
+    },
+    "invalid_domain": {
+      "message": "Ongeldige integrasiedomein"
+    },
+    "no_local_brand": {
+      "message": "Geen plaaslike handelsmerkbeeld gevind nie"
+    },
+    "unknown_action": {
+      "message": "Onbekende aksie"
+    },
+    "read_failed": {
+      "message": "Lees het misluk: {err}"
+    },
+    "invalid_params": {
+      "message": "Ongeldige parameters"
+    },
+    "name_exists": {
+      "message": "'n Item met dieselfde naam bestaan reeds"
+    },
+    "create_success": {
+      "message": "Suksesvol geskep"
+    },
+    "cannot_overwrite_root": {
+      "message": "Kan nie die konfigurasie-wortelgids oorskryf nie"
+    },
+    "operation_success": {
+      "message": "Aksie suksesvol"
+    },
+    "operation_failed": {
+      "message": "Aksie het misluk: {err}"
+    },
+    "no_file_received": {
+      "message": "Geen lêer ontvang nie"
+    },
+    "upload_success": {
+      "message": "Suksesvol opgelaai"
+    },
+    "upload_failed": {
+      "message": "Oplaai het misluk: {err}"
+    },
+    "save_success": {
+      "message": "Suksesvol gestoor"
+    },
+    "save_failed": {
+      "message": "Stoor het misluk: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Kan nie die konfigurasie-wortelgids skrap nie"
+    },
+    "delete_success": {
+      "message": "Suksesvol geskrap"
+    },
+    "delete_failed": {
+      "message": "Skrap het misluk: {err}"
+    }
+  },
+  "common": {
+    "title": "Lêerblaaier",
+    "file": "lêer",
+    "folder": "vouer",
+    "files": "Lêers",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Boonste vouer",
+    "refresh": "Verfris",
+    "grid_view": "Tegels",
+    "list_view": "Lys",
+    "filter_placeholder": "Filter volgens naam",
+    "search_placeholder": "Soek lêers",
+    "clear_search": "Maak soek skoon",
+    "show_hide_sidebar": "Wys/verberg Home Assistant-sybalk",
+    "hint_touch": "Maak 'n lêer se kieslys oop om dit te redigeer, voor te bekyk, af te laai, te hernoem of te skrap.",
+    "more_options": "Meer opsies",
+    "loading": "Laai…",
+    "load_failed": "Kon nie hierdie vouer laai nie",
+    "retry": "Probeer weer",
+    "no_results": "Geen ooreenstemmende items",
+    "view_options": "Besigtigingsopsies",
+    "show_size": "Wys lêergrootte",
+    "show_time": "Wys wysigingsdatum",
+    "drop_hint": "Laat val om na hierdie vouer op te laai",
+    "confirm_upload": "Bevestig oplaai",
+    "queue_title": "Oplaai-ry ({count})",
+    "queue_added": "{added} bygevoeg, {total} in die ry",
+    "queue_folder_meta": "{files} lêers · {size}",
+    "queue_total": "{rows} items · {size}",
+    "queue_upload": "Laai alles op",
+    "queue_clear": "Maak skoon",
+    "queue_progress": "Laai op {done}/{total}",
+    "queue_open": "Oplaai-ry ({count})",
+    "folder_unreadable": "Hierdie blaaier het nie die gesleepte vouer oopgemaak nie. Gebruik ⋯ → Laai vouer op om dit te kies.",
+    "folder_unreadable_some": "{count} onleesbare vouer(s) oorgeslaan. Gebruik ⋯ → Laai vouer op.",
+    "remove": "Verwyder",
+    "upload_target": "Bestemming",
+    "upload": "Laai op",
+    "upload_total": "{total} lêers · {size}",
+    "empty_hint": "Geen lêers in hierdie vouer nie. Gebruik die knoppies hierbo om te skep of op te laai.",
+    "empty_files": "Geen lêers",
+    "new_file": "Nuwe lêer",
+    "new_folder": "Nuwe vouer",
+    "upload_files": "Laai lêers op",
+    "upload_folder": "Laai vouer op",
+    "download_folder": "Laai vouer af",
+    "rename_folder": "Hernoem vouer",
+    "delete_folder": "Skrap vouer",
+    "open": "Maak oop",
+    "save": "Stoor",
+    "format": "Formateer",
+    "format_done": "Geformateer",
+    "format_no_change": "Reeds korrek",
+    "format_unsupported": "Geen formateerder vir hierdie lêertipe nie",
+    "lint_ok": "Sintaks OK",
+    "lint_py_ok": "Spasies OK",
+    "lint_issues_one": "{count} wenk",
+    "lint_issues_other": "{count} wenke",
+    "lint_line": "Reël {line}: {message}",
+    "lint_syntax": "ongeldig: {message}",
+    "lint_tab_indent": "tab gebruik vir inspringing (formatering vervang dit met spasies)",
+    "lint_trailing_space": "spasies aan die einde van die reël",
+    "lint_quote": "ongebalanseerde aanhalingstekens",
+    "lint_odd_indent": "inspringing van {indent} is nie 'n veelvoud van 2 nie",
+    "lint_no_colon_space": "ontbrekende spasie na \"{key}:\"",
+    "lint_duplicate_key": "duplikaatsleutel \"{key}\" (eerste op reël {line})",
+    "lint_final_newline": "geen nuwe reël aan die einde van die lêer nie",
+    "lint_mixed_indent": "tabs en spasies gemeng in inspringing (formatering laat dit onveranderd)",
+    "cancel": "Kanselleer",
+    "confirm": "Bevestig",
+    "close": "Maak toe",
+    "rename": "Hernoem",
+    "delete": "Skrap",
+    "edit": "Redigeer",
+    "download": "Laai af",
+    "preview": "Voorbeskou",
+    "preview_fit": "Pas by venster",
+    "preview_actual": "Werklike grootte",
+    "preview_open": "Maak in nuwe oortjie oop",
+    "preview_prev": "Vorige beeld",
+    "preview_next": "Volgende beeld",
+    "preview_loading": "Laai beeld…",
+    "preview_failed": "Kon nie hierdie lêer oopmaak nie",
+    "preview_play": "Speel",
+    "current_name": "Huidige naam",
+    "info": "Inligting",
+    "info_title": "Iteminligting",
+    "info_type": "Tipe",
+    "info_size": "Gebruikte spasie",
+    "info_contents": "Inhoud",
+    "info_files": "lêers",
+    "info_folders": "vouers",
+    "info_created": "Geskep",
+    "info_modified": "Gewysig",
+    "info_accessed": "Oopgemaak",
+    "info_permission": "Toestemmings",
+    "info_path": "Ligging",
+    "info_unknown": "Onbekend",
+    "info_loading": "Lees besonderhede…",
+    "read_only": "Slegs lees",
+    "read_write": "lees/skryf",
+    "overwrite_hint": "Let wel: lêers met dieselfde naam sal oorskryf word.",
+    "unsupported_edit": "Hierdie lêerformaat kan nie as teks geredigeer word nie.",
+    "saved": "Gestoor",
+    "saved_error": "Stoor het misluk",
+    "request_failed": "Versoek het misluk",
+    "no_files": "Kies eers lêers",
+    "version": "Weergawe",
+    "author": "Skrywer",
+    "link": "Projekskakel",
+    "unsaved": "Jy het ongestoorde veranderings. Gooi dit weg?",
+    "new_name": "Nuwe {type}-naam",
+    "upload_success": "{success} van {total} lêers opgelaai",
+    "download_confirm": "Laai \"{name}\" af?",
+    "download_confirm_folder": "Laai \"{name}\" af? Dit word eers in 'n zip verpak.",
+    "delete_confirm": "Skrap \"{name}\"? Dit kan nie ongedaan gemaak word nie.",
+    "items": "{count} lêers"
+  }
+}

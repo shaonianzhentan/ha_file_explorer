@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Visível apenas para administradores"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Apenas uma instância permitida."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "É necessária permissão de administrador"
+    },
+    "path_outside_config": {
+      "message": "O caminho está fora do diretório de configuração do Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Ficheiro não encontrado"
+    },
+    "dir_not_found": {
+      "message": "Pasta não encontrada"
+    },
+    "format_not_supported": {
+      "message": "Este formato de ficheiro não pode ser pré-visualizado online"
+    },
+    "video_too_large": {
+      "message": "O vídeo excede 100 MB, descarregue-o para reproduzir"
+    },
+    "image_too_large": {
+      "message": "A imagem excede 32 MB, descarregue-a para ver"
+    },
+    "invalid_domain": {
+      "message": "Domínio de integração inválido"
+    },
+    "no_local_brand": {
+      "message": "Nenhuma imagem de marca local encontrada"
+    },
+    "unknown_action": {
+      "message": "Ação desconhecida"
+    },
+    "read_failed": {
+      "message": "Falha na leitura: {err}"
+    },
+    "invalid_params": {
+      "message": "Parâmetros inválidos"
+    },
+    "name_exists": {
+      "message": "Já existe um item com este nome"
+    },
+    "create_success": {
+      "message": "Criado com sucesso"
+    },
+    "cannot_overwrite_root": {
+      "message": "Não é possível substituir o diretório raiz de configuração"
+    },
+    "operation_success": {
+      "message": "Operação concluída"
+    },
+    "operation_failed": {
+      "message": "Operação falhada: {err}"
+    },
+    "no_file_received": {
+      "message": "Nenhum ficheiro recebido"
+    },
+    "upload_success": {
+      "message": "Carregado com sucesso"
+    },
+    "upload_failed": {
+      "message": "Falha no carregamento: {err}"
+    },
+    "save_success": {
+      "message": "Guardado com sucesso"
+    },
+    "save_failed": {
+      "message": "Falha ao guardar: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Não é possível eliminar o diretório raiz de configuração"
+    },
+    "delete_success": {
+      "message": "Eliminado com sucesso"
+    },
+    "delete_failed": {
+      "message": "Falha ao eliminar: {err}"
+    }
+  },
+  "common": {
+    "title": "Explorador de ficheiros",
+    "file": "ficheiro",
+    "folder": "pasta",
+    "files": "Ficheiros",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Pasta superior",
+    "refresh": "Atualizar",
+    "grid_view": "Mosaicos",
+    "list_view": "Lista",
+    "filter_placeholder": "Filtrar por nome",
+    "search_placeholder": "Pesquisar ficheiros",
+    "clear_search": "Limpar pesquisa",
+    "show_hide_sidebar": "Mostrar/ocultar a barra lateral do Home Assistant",
+    "hint_touch": "Abra o menu de um ficheiro para editar, pré-visualizar, descarregar, renomear ou eliminar.",
+    "more_options": "Mais opções",
+    "loading": "A carregar…",
+    "load_failed": "Falha ao carregar a pasta",
+    "retry": "Tentar novamente",
+    "no_results": "Sem resultados",
+    "view_options": "Opções de visualização",
+    "show_size": "Mostrar tamanho do ficheiro",
+    "show_time": "Mostrar data de modificação",
+    "drop_hint": "Solte para carregar nesta pasta",
+    "confirm_upload": "Confirmar carregamento",
+    "queue_title": "Fila de carregamento ({count})",
+    "queue_added": "{added} adicionado(s), {total} na fila",
+    "queue_folder_meta": "{files} ficheiros · {size}",
+    "queue_total": "{rows} itens · {size}",
+    "queue_upload": "Carregar tudo",
+    "queue_clear": "Limpar",
+    "queue_progress": "A carregar {done}/{total}",
+    "queue_open": "Fila de carregamento ({count})",
+    "folder_unreadable": "Este navegador não expandiu a pasta largada. Use ⋯ → Carregar pasta para a escolher.",
+    "folder_unreadable_some": "{count} pasta(s) ilegível(is) ignorada(s). Use ⋯ → Carregar pasta.",
+    "remove": "Remover",
+    "upload_target": "Destino",
+    "upload": "Carregar",
+    "upload_total": "{total} ficheiros · {size}",
+    "empty_hint": "Não há ficheiros nesta pasta. Use os botões acima para criar ou carregar.",
+    "empty_files": "Sem ficheiros",
+    "new_file": "Novo ficheiro",
+    "new_folder": "Nova pasta",
+    "upload_files": "Carregar ficheiros",
+    "upload_folder": "Carregar pasta",
+    "download_folder": "Descarregar pasta",
+    "rename_folder": "Renomear pasta",
+    "delete_folder": "Eliminar pasta",
+    "open": "Abrir",
+    "save": "Guardar",
+    "format": "Formatar",
+    "format_done": "Formatado",
+    "format_no_change": "Já está formatado corretamente",
+    "format_unsupported": "Não existe formatador para este tipo de ficheiro",
+    "lint_ok": "Sintaxe correta",
+    "lint_py_ok": "Espaços corretos",
+    "lint_issues_one": "{count} aviso",
+    "lint_issues_other": "{count} avisos",
+    "lint_line": "Linha {line}: {message}",
+    "lint_syntax": "inválido: {message}",
+    "lint_tab_indent": "tab usado na indentação (a formatação substitui-o por espaços)",
+    "lint_trailing_space": "espaços no fim da linha",
+    "lint_quote": "aspas não fechadas",
+    "lint_odd_indent": "a indentação de {indent} não é múltipla de 2",
+    "lint_no_colon_space": "falta espaço depois de «{key}:»",
+    "lint_duplicate_key": "chave «{key}» duplicada (primeira na linha {line})",
+    "lint_final_newline": "sem nova linha no fim do ficheiro",
+    "lint_mixed_indent": "tabs e espaços misturados na indentação (a formatação não os altera)",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "close": "Fechar",
+    "rename": "Renomear",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "download": "Descarregar",
+    "preview": "Pré-visualização",
+    "preview_fit": "Ajustar à janela",
+    "preview_actual": "Tamanho real",
+    "preview_open": "Abrir em novo separador",
+    "preview_prev": "Imagem anterior",
+    "preview_next": "Imagem seguinte",
+    "preview_loading": "A carregar imagem…",
+    "preview_failed": "Não foi possível abrir este ficheiro",
+    "preview_play": "Reproduzir",
+    "current_name": "Nome atual",
+    "info": "Info",
+    "info_title": "Informações do item",
+    "info_type": "Tipo",
+    "info_size": "Espaço usado",
+    "info_contents": "Conteúdo",
+    "info_files": "ficheiros",
+    "info_folders": "pastas",
+    "info_created": "Criado",
+    "info_modified": "Modificado",
+    "info_accessed": "Acedido",
+    "info_permission": "Permissões",
+    "info_path": "Localização",
+    "info_unknown": "Desconhecido",
+    "info_loading": "A ler detalhes…",
+    "read_only": "só leitura",
+    "read_write": "leitura/escrita",
+    "overwrite_hint": "Nota: os ficheiros com o mesmo nome serão substituídos.",
+    "unsupported_edit": "Este formato de ficheiro não pode ser editado como texto.",
+    "saved": "Guardado",
+    "saved_error": "Falha ao guardar",
+    "request_failed": "Pedido falhado",
+    "no_files": "Selecione primeiro os ficheiros",
+    "version": "Versão",
+    "author": "Autor",
+    "link": "Ligação do projeto",
+    "unsaved": "Tem alterações por guardar. Descartá-las?",
+    "new_name": "Novo nome para {type}",
+    "upload_success": "Carregados {success} de {total} ficheiros",
+    "download_confirm": "Descarregar «{name}»?",
+    "download_confirm_folder": "Descarregar «{name}»? Será primeiro comprimido em zip.",
+    "delete_confirm": "Eliminar «{name}»? Esta ação não pode ser anulada.",
+    "items": "{count} ficheiros"
+  }
+}

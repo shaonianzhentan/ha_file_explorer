@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Vidljivo samo administratorima"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Dopuštena je samo jedna instanca."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Potrebna su administratorska dopuštenja"
+    },
+    "path_outside_config": {
+      "message": "Put je izvan direktorija konfiguracije Home Assistanta"
+    },
+    "file_not_found": {
+      "message": "Datoteka nije pronađena"
+    },
+    "dir_not_found": {
+      "message": "Mapa nije pronađena"
+    },
+    "format_not_supported": {
+      "message": "Ovaj format datoteke ne može se pregledati online"
+    },
+    "video_too_large": {
+      "message": "Video je veći od 100 MB, preuzmite ga za reprodukciju"
+    },
+    "image_too_large": {
+      "message": "Slika je veća od 32 MB, preuzmite je za prikaz"
+    },
+    "invalid_domain": {
+      "message": "Nevažeća domena integracije"
+    },
+    "no_local_brand": {
+      "message": "Lokalna slika marke nije pronađena"
+    },
+    "unknown_action": {
+      "message": "Nepoznata radnja"
+    },
+    "read_failed": {
+      "message": "Čitanje nije uspjelo: {err}"
+    },
+    "invalid_params": {
+      "message": "Nevažeći parametri"
+    },
+    "name_exists": {
+      "message": "Stavka s ovim nazivom već postoji"
+    },
+    "create_success": {
+      "message": "Uspješno stvoreno"
+    },
+    "cannot_overwrite_root": {
+      "message": "Nije moguće prepisati korijenski direktorij konfiguracije"
+    },
+    "operation_success": {
+      "message": "Radnja uspješna"
+    },
+    "operation_failed": {
+      "message": "Radnja nije uspjela: {err}"
+    },
+    "no_file_received": {
+      "message": "Nije primljena datoteka"
+    },
+    "upload_success": {
+      "message": "Uspješno preneseno"
+    },
+    "upload_failed": {
+      "message": "Prijenos nije uspio: {err}"
+    },
+    "save_success": {
+      "message": "Uspješno spremljeno"
+    },
+    "save_failed": {
+      "message": "Spremanje nije uspjelo: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Nije moguće izbrisati korijenski direktorij konfiguracije"
+    },
+    "delete_success": {
+      "message": "Uspješno izbrisano"
+    },
+    "delete_failed": {
+      "message": "Brisanje nije uspjelo: {err}"
+    }
+  },
+  "common": {
+    "title": "Upravitelj datoteka",
+    "file": "datoteka",
+    "folder": "mapa",
+    "files": "Datoteke",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Nadređena mapa",
+    "refresh": "Osvježi",
+    "grid_view": "Pločice",
+    "list_view": "Popis",
+    "filter_placeholder": "Filtriraj po nazivu",
+    "search_placeholder": "Traži datoteke",
+    "clear_search": "Obriši pretragu",
+    "show_hide_sidebar": "Prikaži/sakrij bočnu traku Home Assistanta",
+    "hint_touch": "Otvorite izbornik datoteke za uređivanje, pretpregled, preuzimanje, preimenovanje ili brisanje.",
+    "more_options": "Više opcija",
+    "loading": "Učitavanje…",
+    "load_failed": "Nije moguće učitati mapu",
+    "retry": "Pokušaj ponovno",
+    "no_results": "Nema podudarnih stavki",
+    "view_options": "Opcije prikaza",
+    "show_size": "Prikaži veličinu datoteke",
+    "show_time": "Prikaži datum izmjene",
+    "drop_hint": "Ispustite za prijenos u ovu mapu",
+    "confirm_upload": "Potvrdi prijenos",
+    "queue_title": "Red čekanja za prijenos ({count})",
+    "queue_added": "Dodano {added}, u redu {total}",
+    "queue_folder_meta": "{files} datoteka · {size}",
+    "queue_total": "{rows} stavki · {size}",
+    "queue_upload": "Prijenos svih",
+    "queue_clear": "Obriši",
+    "queue_progress": "Prijenos {done}/{total}",
+    "queue_open": "Red čekanja za prijenos ({count})",
+    "folder_unreadable": "Ovaj preglednik nije otvorio povučenu mapu. Koristite ⋯ → Prijenos mape za odabir.",
+    "folder_unreadable_some": "Preskočeno {count} nečitljivih mapa. Koristite ⋯ → Prijenos mape.",
+    "remove": "Ukloni",
+    "upload_target": "Odredište",
+    "upload": "Prijenos",
+    "upload_total": "{total} datoteka · {size}",
+    "empty_hint": "Nema datoteka u ovoj mapi. Koristite gumbe iznad za stvaranje ili prijenos.",
+    "empty_files": "Nema datoteka",
+    "new_file": "Nova datoteka",
+    "new_folder": "Nova mapa",
+    "upload_files": "Prijenos datoteka",
+    "upload_folder": "Prijenos mape",
+    "download_folder": "Preuzmi mapu",
+    "rename_folder": "Preimenuj mapu",
+    "delete_folder": "Izbriši mapu",
+    "open": "Otvori",
+    "save": "Spremi",
+    "format": "Formatiraj",
+    "format_done": "Formatirano",
+    "format_no_change": "Već pravilno formatirano",
+    "format_unsupported": "Nema formatera za ovu vrstu datoteke",
+    "lint_ok": "Sintaksa u redu",
+    "lint_py_ok": "Razmaci u redu",
+    "lint_issues_one": "{count} savjet",
+    "lint_issues_other": "{count} savjeta",
+    "lint_line": "Redak {line}: {message}",
+    "lint_syntax": "nije važeće: {message}",
+    "lint_tab_indent": "tab korišten za uvlačenje (formatiranje ga zamjenjuje razmacima)",
+    "lint_trailing_space": "razmaci na kraju retka",
+    "lint_quote": "nezatvoreni navodnici",
+    "lint_odd_indent": "uvlačenje {indent} nije višekratnik broja 2",
+    "lint_no_colon_space": "nedostaje razmak nakon „{key}:”",
+    "lint_duplicate_key": "ključ „{key}” se ponavlja (prvi put u retku {line})",
+    "lint_final_newline": "nema novog retka na kraju datoteke",
+    "lint_mixed_indent": "tabovi i razmaci izmiješani u uvlačenju (formatiranje ih ne mijenja)",
+    "cancel": "Odustani",
+    "confirm": "Potvrdi",
+    "close": "Zatvori",
+    "rename": "Preimenuj",
+    "delete": "Izbriši",
+    "edit": "Uredi",
+    "download": "Preuzmi",
+    "preview": "Pretpregled",
+    "preview_fit": "Prilagodi prozoru",
+    "preview_actual": "Stvarna veličina",
+    "preview_open": "Otvori u novoj kartici",
+    "preview_prev": "Prethodna slika",
+    "preview_next": "Sljedeća slika",
+    "preview_loading": "Učitavanje slike…",
+    "preview_failed": "Nije moguće otvoriti datoteku",
+    "preview_play": "Reproduciraj",
+    "current_name": "Trenutni naziv",
+    "info": "Info",
+    "info_title": "Informacije o stavci",
+    "info_type": "Vrsta",
+    "info_size": "Zauzeto",
+    "info_contents": "Sadržaj",
+    "info_files": "datoteka",
+    "info_folders": "mapa",
+    "info_created": "Stvoreno",
+    "info_modified": "Izmijenjeno",
+    "info_accessed": "Otvoreno",
+    "info_permission": "Dozvole",
+    "info_path": "Lokacija",
+    "info_unknown": "Nepoznato",
+    "info_loading": "Čitanje detalja…",
+    "read_only": "samo za čitanje",
+    "read_write": "čitanje/pisanje",
+    "overwrite_hint": "Napomena: datoteke istog naziva bit će prepisane.",
+    "unsupported_edit": "Ovaj format datoteke ne može se urediti kao tekst.",
+    "saved": "Spremljeno",
+    "saved_error": "Spremanje nije uspjelo",
+    "request_failed": "Zahtjev nije uspio",
+    "no_files": "Prvo odaberite datoteke",
+    "version": "Verzija",
+    "author": "Autor",
+    "link": "Poveznica projekta",
+    "unsaved": "Imate nespremljene promjene. Odbaciti ih?",
+    "new_name": "Novi naziv za {type}",
+    "upload_success": "Preneseno {success} od {total} datoteka",
+    "download_confirm": "Preuzeti „{name}”?",
+    "download_confirm_folder": "Preuzeti „{name}”? Prvo će biti zapakirano u zip.",
+    "delete_confirm": "Izbrisati „{name}”? Ova radnja se ne može poništiti.",
+    "items": "{count} datoteka"
+  }
+}

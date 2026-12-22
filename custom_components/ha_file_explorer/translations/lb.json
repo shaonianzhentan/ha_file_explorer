@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Nëmme fir Administrateuren ze gesinn"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Nëmmen eng Instanz erlaabt."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Admin-Rechter néideg"
+    },
+    "path_outside_config": {
+      "message": "De Wee ass ausserhalb vum Home Assistant-Konfiguratiounsverzeechnes"
+    },
+    "file_not_found": {
+      "message": "Fichier net fonnt"
+    },
+    "dir_not_found": {
+      "message": "Dossier net fonnt"
+    },
+    "format_not_supported": {
+      "message": "Dëse Fichierformat kann net online gekuckt ginn"
+    },
+    "video_too_large": {
+      "message": "D'Video iwwerschreit 100 MB, luet et erof fir et ofzespillen"
+    },
+    "image_too_large": {
+      "message": "D'Bild iwwerschreit 32 MB, luet et erof fir et ze kucken"
+    },
+    "invalid_domain": {
+      "message": "Ongülteg Integratiouns-Domain"
+    },
+    "no_local_brand": {
+      "message": "Kee lokalt Markenbild fonnt"
+    },
+    "unknown_action": {
+      "message": "Onbekannt Aktioun"
+    },
+    "read_failed": {
+      "message": "Liesen fehlgeschloen: {err}"
+    },
+    "invalid_params": {
+      "message": "Ongülteg Parameteren"
+    },
+    "name_exists": {
+      "message": "En Element mat deem Numm existéiert schonn"
+    },
+    "create_success": {
+      "message": "Erfollegräich erstallt"
+    },
+    "cannot_overwrite_root": {
+      "message": "De Konfiguratiouns-Rootverzeechnes kann net iwwerschriwwe ginn"
+    },
+    "operation_success": {
+      "message": "Aktioun erfollegräich"
+    },
+    "operation_failed": {
+      "message": "Aktioun fehlgeschloen: {err}"
+    },
+    "no_file_received": {
+      "message": "Kee Fichier kritt"
+    },
+    "upload_success": {
+      "message": "Erfollegräich eropgelueden"
+    },
+    "upload_failed": {
+      "message": "Eroplueden fehlgeschloen: {err}"
+    },
+    "save_success": {
+      "message": "Erfollegräich gespäichert"
+    },
+    "save_failed": {
+      "message": "Späicheren fehlgeschloen: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "De Konfiguratiouns-Rootverzeechnes kann net geläscht ginn"
+    },
+    "delete_success": {
+      "message": "Erfollegräich geläscht"
+    },
+    "delete_failed": {
+      "message": "Läschen fehlgeschloen: {err}"
+    }
+  },
+  "common": {
+    "title": "Datei-Explorateur",
+    "file": "Fichier",
+    "folder": "Dossier",
+    "files": "Fichieren",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Iwwerdossier",
+    "refresh": "Aktualiséieren",
+    "grid_view": "Fliesen",
+    "list_view": "Lëscht",
+    "filter_placeholder": "No Numm filteren",
+    "search_placeholder": "Fichieren sichen",
+    "clear_search": "Sich läschen",
+    "show_hide_sidebar": "Home Assistant-Säitleist weisen/verstoppen",
+    "hint_touch": "Öffnet de Menü vun engem Fichier fir en z'änneren, ze kucken, erofzelueden, ëmzebenenen oder ze läschen.",
+    "more_options": "Méi Optiounen",
+    "loading": "Lueden…",
+    "load_failed": "Dësen Dossier konnt net gelueden ginn",
+    "retry": "Nach eng Kéier probéieren",
+    "no_results": "Keng passend Elementer",
+    "view_options": "Vue-Optiounen",
+    "show_size": "Fichiergréisst weisen",
+    "show_time": "Ännerungsdatum weisen",
+    "drop_hint": "Lassloossen fir an dësen Dossier eropzelueden",
+    "confirm_upload": "Eroplueden bestätegen",
+    "queue_title": "Eropluedungs-Schlaang ({count})",
+    "queue_added": "{added} derbäigesat, {total} an der Schlaang",
+    "queue_folder_meta": "{files} Fichieren · {size}",
+    "queue_total": "{rows} Elementer · {size}",
+    "queue_upload": "Alles eroplueden",
+    "queue_clear": "Läschen",
+    "queue_progress": "Eroplueden {done}/{total}",
+    "queue_open": "Eropluedungs-Schlaang ({count})",
+    "folder_unreadable": "De Browser huet den gezunnen Dossier net opgemaach. Benotzt ⋯ → Dossier eroplueden.",
+    "folder_unreadable_some": "{count} net liesbar Dossieren iwwersprongen. Benotzt ⋯ → Dossier eroplueden.",
+    "remove": "Ewechhuelen",
+    "upload_target": "Zil",
+    "upload": "Eroplueden",
+    "upload_total": "{total} Fichieren · {size}",
+    "empty_hint": "Keng Fichieren an dësem Dossier. Benotzt d'Knäppercher uewen fir ze kreéieren oder eropzelueden.",
+    "empty_files": "Keng Fichieren",
+    "new_file": "Neie Fichier",
+    "new_folder": "Neien Dossier",
+    "upload_files": "Fichieren eroplueden",
+    "upload_folder": "Dossier eroplueden",
+    "download_folder": "Dossier eroflueden",
+    "rename_folder": "Dossier ëmbenennen",
+    "delete_folder": "Dossier läschen",
+    "open": "Oppmaachen",
+    "save": "Späicheren",
+    "format": "Formatéieren",
+    "format_done": "Formatéiert",
+    "format_no_change": "Scho richteg formatéiert",
+    "format_unsupported": "Ke Formatérateur fir dëse Fichiertyp",
+    "lint_ok": "Syntax OK",
+    "lint_py_ok": "Spalten OK",
+    "lint_issues_one": "{count} Hiweis",
+    "lint_issues_other": "{count} Hiweiser",
+    "lint_line": "Zeil {line}: {message}",
+    "lint_syntax": "net valabel: {message}",
+    "lint_tab_indent": "Tab fir d'Indentatioun benotzt (Formatéierung ersetzt en duerch Spalten)",
+    "lint_trailing_space": "Spalten um Enn vun der Zeil",
+    "lint_quote": "net zoue Zitatzeechen",
+    "lint_odd_indent": "Indentatioun {indent} ass kee Vielfach vun 2",
+    "lint_no_colon_space": "Spalt fehlt no \"{key}:\"",
+    "lint_duplicate_key": "duplizéierte Schlëssel \"{key}\" (éischt an der Zeil {line})",
+    "lint_final_newline": "keng nei Zeil um Enn vum Fichier",
+    "lint_mixed_indent": "Taben a Spalten gemëscht an der Indentatioun (Formatéierung ännert dat net)",
+    "cancel": "Ofbriechen",
+    "confirm": "Bestätegen",
+    "close": "Zoumaachen",
+    "rename": "Ëmbenennen",
+    "delete": "Läschen",
+    "edit": "Änneren",
+    "download": "Eroflueden",
+    "preview": "Virschau",
+    "preview_fit": "Un d'Fenster upassen",
+    "preview_actual": "Tatsächlech Gréisst",
+    "preview_open": "An engem neien Tab opmaachen",
+    "preview_prev": "Virdrun Bild",
+    "preview_next": "Nächst Bild",
+    "preview_loading": "Bild gëtt gelueden…",
+    "preview_failed": "Dëse Fichier konnt net opgemaach ginn",
+    "preview_play": "Ofspillen",
+    "current_name": "Aktuellen Numm",
+    "info": "Info",
+    "info_title": "Informatiounen iwwert den Element",
+    "info_type": "Typ",
+    "info_size": "Benotzte Plaz",
+    "info_contents": "Inhalt",
+    "info_files": "Fichieren",
+    "info_folders": "Dossieren",
+    "info_created": "Erstallt",
+    "info_modified": "Geännert",
+    "info_accessed": "Oppgemaach",
+    "info_permission": "Rechter",
+    "info_path": "Standuert",
+    "info_unknown": "Onbekannt",
+    "info_loading": "Detailer ginn gelies…",
+    "read_only": "nëmme liesen",
+    "read_write": "liesen/schreiwen",
+    "overwrite_hint": "Notiz: Fichieren mam selwechten Numm ginn iwwerschriwwen.",
+    "unsupported_edit": "Dëse Fichierformat kann net als Text geännert ginn.",
+    "saved": "Späichert",
+    "saved_error": "Späicheren fehlgeschloen",
+    "request_failed": "Ufro fehlgeschloen",
+    "no_files": "Wielt éischt Fichieren",
+    "version": "Versioun",
+    "author": "Auteur",
+    "link": "Projet-Link",
+    "unsaved": "Dir hutt ongespäichert Ännerungen. Wëllt Dir se verwerfen?",
+    "new_name": "Neien Numm fir {type}",
+    "upload_success": "{success} vun {total} Fichieren eropgelueden",
+    "download_confirm": "\"{name}\" eroflueden?",
+    "download_confirm_folder": "\"{name}\" eroflueden? Et gëtt éischt an eng Zip gepackt.",
+    "delete_confirm": "\"{name}\" läschen? Dat kann net réckgängeg gemaach ginn.",
+    "items": "{count} Fichieren"
+  }
+}

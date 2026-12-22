@@ -1,0 +1,213 @@
+{
+  "title": "檔案管理",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "僅管理員可見"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "僅允許單一設定。"
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "需要管理員權限"
+    },
+    "path_outside_config": {
+      "message": "路徑不在 Home Assistant 設定目錄內"
+    },
+    "file_not_found": {
+      "message": "檔案不存在"
+    },
+    "dir_not_found": {
+      "message": "目錄不存在"
+    },
+    "format_not_supported": {
+      "message": "該檔案格式不支援線上預覽"
+    },
+    "video_too_large": {
+      "message": "影片超過 100 MB，請下載後播放"
+    },
+    "image_too_large": {
+      "message": "圖片超過 32 MB，請下載後查看"
+    },
+    "invalid_domain": {
+      "message": "網域不合法"
+    },
+    "no_local_brand": {
+      "message": "沒有本機品牌圖"
+    },
+    "unknown_action": {
+      "message": "未知操作"
+    },
+    "read_failed": {
+      "message": "讀取失敗：{err}"
+    },
+    "invalid_params": {
+      "message": "參數錯誤"
+    },
+    "name_exists": {
+      "message": "已存在相同名稱"
+    },
+    "create_success": {
+      "message": "建立成功"
+    },
+    "cannot_overwrite_root": {
+      "message": "不能覆蓋設定根目录"
+    },
+    "operation_success": {
+      "message": "操作成功"
+    },
+    "operation_failed": {
+      "message": "操作失敗：{err}"
+    },
+    "no_file_received": {
+      "message": "沒有收到檔案"
+    },
+    "upload_success": {
+      "message": "上傳成功"
+    },
+    "upload_failed": {
+      "message": "上傳失敗：{err}"
+    },
+    "save_success": {
+      "message": "儲存成功"
+    },
+    "save_failed": {
+      "message": "儲存失敗：{err}"
+    },
+    "cannot_delete_root": {
+      "message": "不能刪除設定根目录"
+    },
+    "delete_success": {
+      "message": "刪除成功"
+    },
+    "delete_failed": {
+      "message": "刪除失敗：{err}"
+    }
+  },
+  "common": {
+    "title": "檔案管理",
+    "file": "檔案",
+    "folder": "資料夾",
+    "files": "檔案",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "上一級",
+    "refresh": "重新整理",
+    "grid_view": "磚塊",
+    "list_view": "清單",
+    "filter_placeholder": "依名稱篩選",
+    "search_placeholder": "搜尋檔案",
+    "clear_search": "清除搜尋",
+    "show_hide_sidebar": "顯示/隱藏 Home Assistant 側邊欄",
+    "hint_touch": "點擊檔案列右側選單可編輯、預覽、下載、重新命名或刪除。",
+    "more_options": "更多選項",
+    "loading": "載入中…",
+    "load_failed": "目錄載入失敗",
+    "retry": "重試",
+    "no_results": "沒有符合的項目",
+    "view_options": "檢視方式",
+    "show_size": "顯示檔案大小",
+    "show_time": "顯示修改時間",
+    "drop_hint": "放開即可上傳到目前資料夾",
+    "confirm_upload": "確認上傳",
+    "queue_title": "上傳佇列（{count}）",
+    "queue_added": "已加入 {added} 項，佇列共 {total} 項",
+    "queue_folder_meta": "{files} 個檔案 · {size}",
+    "queue_total": "共 {rows} 項 · {size}",
+    "queue_upload": "全部上傳",
+    "queue_clear": "清空佇列",
+    "queue_progress": "正在上傳 {done}/{total}",
+    "queue_open": "上傳佇列（{count}）",
+    "folder_unreadable": "這個瀏覽器沒有把拖入的資料夾展開。請改用 ⋯ → 上傳資料夾 選擇該資料夾。",
+    "folder_unreadable_some": "已略過 {count} 個無法讀取的資料夾，請用 ⋯ → 上傳資料夾。",
+    "remove": "移除",
+    "upload_target": "上傳到",
+    "upload": "上傳",
+    "upload_total": "共 {total} 個檔案 · {size}",
+    "empty_hint": "目前目錄下暫無檔案，可點擊上方按鈕新增或上傳。",
+    "empty_files": "暫無檔案",
+    "new_file": "新增檔案",
+    "new_folder": "新增資料夾",
+    "upload_files": "上傳檔案",
+    "upload_folder": "上傳資料夾",
+    "download_folder": "下載資料夾",
+    "rename_folder": "重新命名資料夾",
+    "delete_folder": "刪除資料夾",
+    "open": "開啟",
+    "save": "儲存",
+    "format": "格式化",
+    "format_done": "已格式化",
+    "format_no_change": "格式已經是規範的",
+    "format_unsupported": "這種檔案類型不支援格式化",
+    "lint_ok": "格式正常",
+    "lint_py_ok": "空白正常",
+    "lint_issues_one": "{count} 處提示",
+    "lint_issues_other": "{count} 處提示",
+    "lint_line": "第 {line} 行：{message}",
+    "lint_syntax": "格式有問題（{message}）",
+    "lint_tab_indent": "縮排裡用了 tab（格式化會換成空格）",
+    "lint_trailing_space": "行尾有多餘空格",
+    "lint_quote": "引號沒有成對閉合",
+    "lint_odd_indent": "縮排 {indent} 空格不是 2 的倍數",
+    "lint_no_colon_space": "「{key}:」後面少了空格",
+    "lint_duplicate_key": "鍵「{key}」重複（首次在第 {line} 行）",
+    "lint_final_newline": "檔案末尾缺少換行",
+    "lint_mixed_indent": "縮排裡 tab 和空格混用（格式化不會動縮排）",
+    "cancel": "取消",
+    "confirm": "確定",
+    "close": "關閉",
+    "rename": "重新命名",
+    "delete": "刪除",
+    "edit": "編輯",
+    "download": "下載",
+    "preview": "預覽",
+    "preview_fit": "適合視窗",
+    "preview_actual": "原始大小",
+    "preview_open": "新視窗開啟",
+    "preview_prev": "上一張",
+    "preview_next": "下一張",
+    "preview_loading": "圖片載入中…",
+    "preview_failed": "檔案無法預覽",
+    "preview_play": "播放",
+    "current_name": "目前名稱",
+    "info": "資訊",
+    "info_title": "檔案資訊",
+    "info_type": "類型",
+    "info_size": "佔用空間",
+    "info_contents": "內容",
+    "info_files": "個檔案",
+    "info_folders": "個資料夾",
+    "info_created": "建立時間",
+    "info_modified": "修改時間",
+    "info_accessed": "存取時間",
+    "info_permission": "權限",
+    "info_path": "位置",
+    "info_unknown": "未知",
+    "info_loading": "正在讀取資訊…",
+    "read_only": "唯讀",
+    "read_write": "可讀可寫",
+    "overwrite_hint": "注意：相同名稱的檔案會被覆蓋。",
+    "unsupported_edit": "該檔案格式不支援文字編輯。",
+    "saved": "儲存成功",
+    "saved_error": "儲存失敗",
+    "request_failed": "請求失敗",
+    "no_files": "請先選擇檔案",
+    "version": "版本",
+    "author": "作者",
+    "link": "專案連結",
+    "unsaved": "有未儲存的修改，確定放棄嗎？",
+    "new_name": "新{type}名稱",
+    "upload_success": "成功上傳 {success} 個檔案，共 {total} 個",
+    "download_confirm": "確定下載「{name}」？",
+    "download_confirm_folder": "確定下載資料夾「{name}」？會先打包成 zip。",
+    "delete_confirm": "確定刪除「{name}」？此動作無法復原。",
+    "items": "{count} 個檔案"
+  }
+}

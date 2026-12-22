@@ -256,13 +256,8 @@ class HaFileExplorerPanel extends HTMLElement {
     if (!this._loadStarted && value) this._load();
     if (previousSidebar !== this._sidebarState()) this._renderTopbar();
     if (previousLanguage === (value && value.language)) return;
-    this._i18n = createI18n(value);
-    this._renderTopbar();
-    if (this._view !== "editor") {
-      this._renderCrumbs();
-      this._renderList();
-    }
-    this._renderDialog();
+    this._setI18n(value);
+    this._onTranslationsReady();
   }
 
   get hass() {
@@ -298,11 +293,28 @@ class HaFileExplorerPanel extends HTMLElement {
   connectedCallback() {
     if (this._ready) return;
     this._ready = true;
-    this._i18n = createI18n(this._hass);
+    this._setI18n(this._hass);
     if (!this._api) this._api = createApi(this._hass);
     this._buildShell();
     this._render();
     if (this._hass) this._load();
+  }
+
+  /** Replace the translator, invalidating the previous async load. */
+  _setI18n(hass) {
+    if (this._i18n && typeof this._i18n.dispose === "function") this._i18n.dispose();
+    this._i18n = createI18n(hass, () => this._onTranslationsReady());
+  }
+
+  /** Repaint text once HA translations arrive; the editor keeps its cursor. */
+  _onTranslationsReady() {
+    if (!this._ready) return;
+    this._renderTopbar();
+    if (this._view !== "editor") {
+      this._renderCrumbs();
+      this._renderList();
+    }
+    this._renderDialog();
   }
 
   disconnectedCallback() {

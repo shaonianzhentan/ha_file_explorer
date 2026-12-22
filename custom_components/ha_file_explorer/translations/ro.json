@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Vizibil doar pentru administratori"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Este permisă o singură instanță."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Sunt necesare permisiuni de administrator"
+    },
+    "path_outside_config": {
+      "message": "Calea este în afara directorului de configurare Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Fișierul nu a fost găsit"
+    },
+    "dir_not_found": {
+      "message": "Folderul nu a fost găsit"
+    },
+    "format_not_supported": {
+      "message": "Acest format de fișier nu poate fi previzualizat online"
+    },
+    "video_too_large": {
+      "message": "Video-ul depășește 100 MB, descărcați-l pentru a-l reda"
+    },
+    "image_too_large": {
+      "message": "Imaginea depășește 32 MB, descărcați-o pentru a o vedea"
+    },
+    "invalid_domain": {
+      "message": "Domeniu de integrare nevalid"
+    },
+    "no_local_brand": {
+      "message": "Nu a fost găsită nicio imagine de marcă locală"
+    },
+    "unknown_action": {
+      "message": "Acțiune necunoscută"
+    },
+    "read_failed": {
+      "message": "Citirea a eșuat: {err}"
+    },
+    "invalid_params": {
+      "message": "Parametri nevalizi"
+    },
+    "name_exists": {
+      "message": "Există deja un element cu acest nume"
+    },
+    "create_success": {
+      "message": "Creat cu succes"
+    },
+    "cannot_overwrite_root": {
+      "message": "Nu se poate suprascrie directorul rădăcină de configurare"
+    },
+    "operation_success": {
+      "message": "Operație reușită"
+    },
+    "operation_failed": {
+      "message": "Operație eșuată: {err}"
+    },
+    "no_file_received": {
+      "message": "Nu a fost primit niciun fișier"
+    },
+    "upload_success": {
+      "message": "Încărcat cu succes"
+    },
+    "upload_failed": {
+      "message": "Încărcarea a eșuat: {err}"
+    },
+    "save_success": {
+      "message": "Salvat cu succes"
+    },
+    "save_failed": {
+      "message": "Salvarea a eșuat: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Nu se poate șterge directorul rădăcină de configurare"
+    },
+    "delete_success": {
+      "message": "Șters cu succes"
+    },
+    "delete_failed": {
+      "message": "Ștergerea a eșuat: {err}"
+    }
+  },
+  "common": {
+    "title": "Explorator de fișiere",
+    "file": "fișier",
+    "folder": "folder",
+    "files": "Fișiere",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Folder părinte",
+    "refresh": "Reîmprospătează",
+    "grid_view": "Mozaic",
+    "list_view": "Listă",
+    "filter_placeholder": "Filtrează după nume",
+    "search_placeholder": "Caută fișiere",
+    "clear_search": "Șterge căutarea",
+    "show_hide_sidebar": "Arată/ascunde bara laterală Home Assistant",
+    "hint_touch": "Deschideți meniul unui fișier pentru a-l edita, previzualiza, descărca, redenumi sau șterge.",
+    "more_options": "Mai multe opțiuni",
+    "loading": "Se încarcă…",
+    "load_failed": "Nu s-a putut încărca folderul",
+    "retry": "Reîncearcă",
+    "no_results": "Niciun rezultat",
+    "view_options": "Opțiuni de vizualizare",
+    "show_size": "Arată dimensiunea fișierului",
+    "show_time": "Arată data modificării",
+    "drop_hint": "Eliberați pentru a încărca în acest folder",
+    "confirm_upload": "Confirmă încărcarea",
+    "queue_title": "Coadă de încărcare ({count})",
+    "queue_added": "{added} adăugat(e), {total} în coadă",
+    "queue_folder_meta": "{files} fișiere · {size}",
+    "queue_total": "{rows} elemente · {size}",
+    "queue_upload": "Încarcă tot",
+    "queue_clear": "Golește",
+    "queue_progress": "Se încarcă {done}/{total}",
+    "queue_open": "Coadă de încărcare ({count})",
+    "folder_unreadable": "Acest browser nu a extins folderul tras. Folosiți ⋯ → Încarcă folder pentru a-l alege.",
+    "folder_unreadable_some": "{count} foldere nelegibile ignorate. Folosiți ⋯ → Încarcă folder.",
+    "remove": "Elimină",
+    "upload_target": "Destinație",
+    "upload": "Încarcă",
+    "upload_total": "{total} fișiere · {size}",
+    "empty_hint": "Niciun fișier în acest folder. Folosiți butoanele de mai sus pentru a crea sau încărca.",
+    "empty_files": "Niciun fișier",
+    "new_file": "Fișier nou",
+    "new_folder": "Folder nou",
+    "upload_files": "Încarcă fișiere",
+    "upload_folder": "Încarcă folder",
+    "download_folder": "Descarcă folder",
+    "rename_folder": "Redenumește folderul",
+    "delete_folder": "Șterge folderul",
+    "open": "Deschide",
+    "save": "Salvează",
+    "format": "Formatează",
+    "format_done": "Formatat",
+    "format_no_change": "Deja formatat corect",
+    "format_unsupported": "Niciun formatator pentru acest tip de fișier",
+    "lint_ok": "Sintaxă OK",
+    "lint_py_ok": "Spații OK",
+    "lint_issues_one": "{count} sugestie",
+    "lint_issues_other": "{count} sugestii",
+    "lint_line": "Linia {line}: {message}",
+    "lint_syntax": "nevalid: {message}",
+    "lint_tab_indent": "tab folosit la indentare (formatarea îl înlocuiește cu spații)",
+    "lint_trailing_space": "spații la sfârșitul liniei",
+    "lint_quote": "ghilimele neînchise",
+    "lint_odd_indent": "indentarea de {indent} nu este multiplu de 2",
+    "lint_no_colon_space": "lipsește spațiul după „{key}:”",
+    "lint_duplicate_key": "cheia „{key}” este duplicată (prima pe linia {line})",
+    "lint_final_newline": "lipsă linie nouă la sfârșitul fișierului",
+    "lint_mixed_indent": "taburi și spații amestecate în indentare (formatarea nu le schimbă)",
+    "cancel": "Anulează",
+    "confirm": "Confirmă",
+    "close": "Închide",
+    "rename": "Redenumește",
+    "delete": "Șterge",
+    "edit": "Editează",
+    "download": "Descarcă",
+    "preview": "Previzualizare",
+    "preview_fit": "Potrivește la fereastră",
+    "preview_actual": "Dimensiune reală",
+    "preview_open": "Deschide în filă nouă",
+    "preview_prev": "Imaginea anterioară",
+    "preview_next": "Imaginea următoare",
+    "preview_loading": "Se încarcă imaginea…",
+    "preview_failed": "Nu s-a putut deschide acest fișier",
+    "preview_play": "Redă",
+    "current_name": "Numele curent",
+    "info": "Info",
+    "info_title": "Informații despre element",
+    "info_type": "Tip",
+    "info_size": "Spațiu folosit",
+    "info_contents": "Conținut",
+    "info_files": "fișiere",
+    "info_folders": "foldere",
+    "info_created": "Creat",
+    "info_modified": "Modificat",
+    "info_accessed": "Accesat",
+    "info_permission": "Permisiuni",
+    "info_path": "Locație",
+    "info_unknown": "Necunoscut",
+    "info_loading": "Se citesc detaliile…",
+    "read_only": "doar citire",
+    "read_write": "citire/scriere",
+    "overwrite_hint": "Notă: fișierele cu același nume vor fi suprascrise.",
+    "unsupported_edit": "Acest format de fișier nu poate fi editat ca text.",
+    "saved": "Salvat",
+    "saved_error": "Salvarea a eșuat",
+    "request_failed": "Cererea a eșuat",
+    "no_files": "Selectați mai întâi fișierele",
+    "version": "Versiune",
+    "author": "Autor",
+    "link": "Link proiect",
+    "unsaved": "Aveți modificări nesalvate. Le aruncați?",
+    "new_name": "Nume nou pentru {type}",
+    "upload_success": "{success} din {total} fișiere încărcate",
+    "download_confirm": "Descarcă „{name}”?",
+    "download_confirm_folder": "Descarcă „{name}”? Va fi mai întâi comprimat în zip.",
+    "delete_confirm": "Șterge „{name}”? Această acțiune nu poate fi anulată.",
+    "items": "{count} fișiere"
+  }
+}

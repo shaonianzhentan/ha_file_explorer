@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Hanya kelihatan kepada pentadbir"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Hanya satu tikaan dibenarkan."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Memerlukan kebenaran pentadbir"
+    },
+    "path_outside_config": {
+      "message": "Laluan berada di luar direktori konfigurasi Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Fail tidak ditemui"
+    },
+    "dir_not_found": {
+      "message": "Folder tidak ditemui"
+    },
+    "format_not_supported": {
+      "message": "Format fail ini tidak boleh dilihat dalam talian"
+    },
+    "video_too_large": {
+      "message": "Video melebihi 100 MB, muat turun untuk memainkannya"
+    },
+    "image_too_large": {
+      "message": "Imej melebihi 32 MB, muat turun untuk melihatnya"
+    },
+    "invalid_domain": {
+      "message": "Domain integrasi tidak sah"
+    },
+    "no_local_brand": {
+      "message": "Tiada imej jenama tempatan ditemui"
+    },
+    "unknown_action": {
+      "message": "Tindakan tidak diketahui"
+    },
+    "read_failed": {
+      "message": "Gagal membaca: {err}"
+    },
+    "invalid_params": {
+      "message": "Parameter tidak sah"
+    },
+    "name_exists": {
+      "message": "Item dengan nama yang sama sudah ada"
+    },
+    "create_success": {
+      "message": "Berjaya dicipta"
+    },
+    "cannot_overwrite_root": {
+      "message": "Tidak boleh menimpa direktori akar konfigurasi"
+    },
+    "operation_success": {
+      "message": "Operasi berjaya"
+    },
+    "operation_failed": {
+      "message": "Operasi gagal: {err}"
+    },
+    "no_file_received": {
+      "message": "Tiada fail diterima"
+    },
+    "upload_success": {
+      "message": "Berjaya dimuat naik"
+    },
+    "upload_failed": {
+      "message": "Muat naik gagal: {err}"
+    },
+    "save_success": {
+      "message": "Berjaya disimpan"
+    },
+    "save_failed": {
+      "message": "Gagal menyimpan: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Tidak boleh memadam direktori akar konfigurasi"
+    },
+    "delete_success": {
+      "message": "Berjaya dipadam"
+    },
+    "delete_failed": {
+      "message": "Gagal memadam: {err}"
+    }
+  },
+  "common": {
+    "title": "Peneroka Fail",
+    "file": "fail",
+    "folder": "folder",
+    "files": "Fail",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Folder induk",
+    "refresh": "Muat semula",
+    "grid_view": "Jubin",
+    "list_view": "Senarai",
+    "filter_placeholder": "Tapis mengikut nama",
+    "search_placeholder": "Cari fail",
+    "clear_search": "Kosongkan carian",
+    "show_hide_sidebar": "Tunjuk/sembunyikan bar sisi Home Assistant",
+    "hint_touch": "Buka menu fail untuk mengedit, melihat, memuat turun, menamakan semula atau memadamnya.",
+    "more_options": "Lebih banyak pilihan",
+    "loading": "Memuat…",
+    "load_failed": "Gagal memuat folder ini",
+    "retry": "Cuba lagi",
+    "no_results": "Tiada item yang sepadan",
+    "view_options": "Pilihan paparan",
+    "show_size": "Tunjuk saiz fail",
+    "show_time": "Tunjuk tarikh diubah suai",
+    "drop_hint": "Lepaskan untuk memuat naik ke folder ini",
+    "confirm_upload": "Sahkan muat naik",
+    "queue_title": "Barisan muat naik ({count})",
+    "queue_added": "{added} ditambah, {total} dalam barisan",
+    "queue_folder_meta": "{files} fail · {size}",
+    "queue_total": "{rows} item · {size}",
+    "queue_upload": "Muat naik semua",
+    "queue_clear": "Kosongkan",
+    "queue_progress": "Memuat naik {done}/{total}",
+    "queue_open": "Barisan muat naik ({count})",
+    "folder_unreadable": "Penyemak imbas ini tidak membuka folder yang diseret. Guna ⋯ → Muat naik folder.",
+    "folder_unreadable_some": "{count} folder tidak boleh dibaca dilangkau. Guna ⋯ → Muat naik folder.",
+    "remove": "Buang",
+    "upload_target": "Destinasi",
+    "upload": "Muat naik",
+    "upload_total": "{total} fail · {size}",
+    "empty_hint": "Tiada fail dalam folder ini. Guna butang di atas untuk mencipta atau memuat naik.",
+    "empty_files": "Tiada fail",
+    "new_file": "Fail baharu",
+    "new_folder": "Folder baharu",
+    "upload_files": "Muat naik fail",
+    "upload_folder": "Muat naik folder",
+    "download_folder": "Muat turun folder",
+    "rename_folder": "Namakan semula folder",
+    "delete_folder": "Padam folder",
+    "open": "Buka",
+    "save": "Simpan",
+    "format": "Format",
+    "format_done": "Diformat",
+    "format_no_change": "Sudah teratur",
+    "format_unsupported": "Tiada pemformat untuk jenis fail ini",
+    "lint_ok": "Sintaks betul",
+    "lint_py_ok": "Ruang betul",
+    "lint_issues_one": "{count} petunjuk",
+    "lint_issues_other": "{count} petunjuk",
+    "lint_line": "Baris {line}: {message}",
+    "lint_syntax": "tidak sah: {message}",
+    "lint_tab_indent": "tab digunakan untuk inden (format menukarnya kepada ruang)",
+    "lint_trailing_space": "ruang di hujung baris",
+    "lint_quote": "tanda petik tidak seimbang",
+    "lint_odd_indent": "inden {indent} bukan gandaan 2",
+    "lint_no_colon_space": "ruang hilang selepas \"{key}:\"",
+    "lint_duplicate_key": "kunci \"{key}\" berulang (pertama di baris {line})",
+    "lint_final_newline": "tiada baris baharu di hujung fail",
+    "lint_mixed_indent": "tab dan ruang bercampur dalam inden (format tidak mengubahnya)",
+    "cancel": "Batal",
+    "confirm": "Sahkan",
+    "close": "Tutup",
+    "rename": "Namakan semula",
+    "delete": "Padam",
+    "edit": "Edit",
+    "download": "Muat turun",
+    "preview": "Pratonton",
+    "preview_fit": "Sesuaikan dengan tetingkap",
+    "preview_actual": "Saiz sebenar",
+    "preview_open": "Buka dalam tab baharu",
+    "preview_prev": "Imej sebelumnya",
+    "preview_next": "Imej seterusnya",
+    "preview_loading": "Memuat imej…",
+    "preview_failed": "Gagal membuka fail ini",
+    "preview_play": "Main",
+    "current_name": "Nama semasa",
+    "info": "Info",
+    "info_title": "Maklumat item",
+    "info_type": "Jenis",
+    "info_size": "Ruang digunakan",
+    "info_contents": "Kandungan",
+    "info_files": "fail",
+    "info_folders": "folder",
+    "info_created": "Dicipta",
+    "info_modified": "Diubah suai",
+    "info_accessed": "Dibuka",
+    "info_permission": "Kebenaran",
+    "info_path": "Lokasi",
+    "info_unknown": "Tidak diketahui",
+    "info_loading": "Membaca butiran…",
+    "read_only": "baca sahaja",
+    "read_write": "baca/tulis",
+    "overwrite_hint": "Nota: fail dengan nama yang sama akan ditimpa.",
+    "unsupported_edit": "Format fail ini tidak boleh diedit sebagai teks.",
+    "saved": "Disimpan",
+    "saved_error": "Gagal menyimpan",
+    "request_failed": "Permintaan gagal",
+    "no_files": "Sila pilih fail dahulu",
+    "version": "Versi",
+    "author": "Penulis",
+    "link": "Pautan projek",
+    "unsaved": "Anda ada perubahan yang belum disimpan. Buang?",
+    "new_name": "Nama {type} baharu",
+    "upload_success": "{success} daripada {total} fail dimuat naik",
+    "download_confirm": "Muat turun \"{name}\"?",
+    "download_confirm_folder": "Muat turun \"{name}\"? Ia akan dibungkus dalam zip dahulu.",
+    "delete_confirm": "Padam \"{name}\"? Ini tidak boleh dibatalkan.",
+    "items": "{count} fail"
+  }
+}

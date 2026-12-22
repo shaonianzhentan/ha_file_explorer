@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Տեսանելի է միայն ադմինիստրատորներին"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Թույլատրված է միայն մեկ օրինակ:"
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Պահանջվում է ադմինիստրատորի թույլտվություն"
+    },
+    "path_outside_config": {
+      "message": "Ուղին գտնվում է Home Assistant-ի կարգավորման թղթապանակից դուրս"
+    },
+    "file_not_found": {
+      "message": "Ֆայլը չի գտնվել"
+    },
+    "dir_not_found": {
+      "message": "Թղթապանակը չի գտնվել"
+    },
+    "format_not_supported": {
+      "message": "Այս ֆայլի ձևաչափը հնարավոր չէ դիտել առցանց"
+    },
+    "video_too_large": {
+      "message": "Տեսանյութը գերազանցում է 100 MB, ներբեռնեք այն դիտելու համար"
+    },
+    "image_too_large": {
+      "message": "Պատկերը գերազանցում է 32 MB, ներբեռնեք այն դիտելու համար"
+    },
+    "invalid_domain": {
+      "message": "Անվավեր ինտեգրման դոմեն"
+    },
+    "no_local_brand": {
+      "message": "Տեղային բրենդային պատկեր չի գտնվել"
+    },
+    "unknown_action": {
+      "message": "Անհայտ գործողություն"
+    },
+    "read_failed": {
+      "message": "Կարդալը ձախողվեց: {err}"
+    },
+    "invalid_params": {
+      "message": "Անվավեր պարամետրեր"
+    },
+    "name_exists": {
+      "message": "Նույն անունով տարր արդեն կա"
+    },
+    "create_success": {
+      "message": "Հաջողությամբ ստեղծված"
+    },
+    "cannot_overwrite_root": {
+      "message": "Հնարավոր չէ վերագրել կարգավորման արմատային թղթապանակը"
+    },
+    "operation_success": {
+      "message": "Գործողությունը հաջող է"
+    },
+    "operation_failed": {
+      "message": "Գործողությունը ձախողվեց: {err}"
+    },
+    "no_file_received": {
+      "message": "Ֆայլ չի ստացվել"
+    },
+    "upload_success": {
+      "message": "Հաջողությամբ բեռնված"
+    },
+    "upload_failed": {
+      "message": "Բեռնումը ձախողվեց: {err}"
+    },
+    "save_success": {
+      "message": "Հաջողությամբ պահպանված"
+    },
+    "save_failed": {
+      "message": "Պահպանումը ձախողվեց: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Հնարավոր չէ ջնջել կարգավորման արմատային թղթապանակը"
+    },
+    "delete_success": {
+      "message": "Հաջողությամբ ջնջված"
+    },
+    "delete_failed": {
+      "message": "Ջնջումը ձախողվեց: {err}"
+    }
+  },
+  "common": {
+    "title": "Ֆայլերի կառավարիչ",
+    "file": "ֆայլ",
+    "folder": "թղթապանակ",
+    "files": "Ֆայլեր",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Վերին թղթապանակ",
+    "refresh": "Թարմացնել",
+    "grid_view": "Սալիկներ",
+    "list_view": "Ցանկ",
+    "filter_placeholder": "Զտել ըստ անվան",
+    "search_placeholder": "Որոնել ֆայլեր",
+    "clear_search": "Մաքրել որոնումը",
+    "show_hide_sidebar": "Ցուցադրել/թաքցնել Home Assistant-ի կողային վահանակը",
+    "hint_touch": "Բացեք ֆայլի ընտրացանկը՝ այն խմբագրելու, նախադիտելու, ներբեռնելու, վերանվանելու կամ ջնջելու համար:",
+    "more_options": "Այլընտրանքներ",
+    "loading": "Բեռնվում է…",
+    "load_failed": "Չհաջողվեց բեռնել այս թղթապանակը",
+    "retry": "Կրկին փորձել",
+    "no_results": "Համապատասխան տարրեր չկան",
+    "view_options": "Ցուցադրման ընտրանքներ",
+    "show_size": "Ցուցադրել ֆայլի չափը",
+    "show_time": "Ցուցադրել փոփոխության ամսաթիվը",
+    "drop_hint": "Բաց թողեք՝ այս թղթապանակ բեռնելու համար",
+    "confirm_upload": "Հաստատել բեռնումը",
+    "queue_title": "Բեռնման հերթ ({count})",
+    "queue_added": "{added} ավելացված, {total} հերթում",
+    "queue_folder_meta": "{files} ֆայլ · {size}",
+    "queue_total": "{rows} տարր · {size}",
+    "queue_upload": "Բեռնել ամենը",
+    "queue_clear": "Մաքրել",
+    "queue_progress": "Բեռնվում է {done}/{total}",
+    "queue_open": "Բեռնման հերթ ({count})",
+    "folder_unreadable": "Այս զննարկիչը չբացեց քաշված թղթապանակը: Օգտագործեք ⋯ → Բեռնել թղթապանակ:",
+    "folder_unreadable_some": "Բաց է թողնվել {count} ընթեռնելի չթղթապանակ: Օգտագործեք ⋯ → Բեռնել թղթապանակ:",
+    "remove": "Հեռացնել",
+    "upload_target": "Նպատակ",
+    "upload": "Բեռնել",
+    "upload_total": "{total} ֆայլ · {size}",
+    "empty_hint": "Այս թղթապանակում ֆայլեր չկան: Ստեղծելու կամ բեռնելու համար օգտագործեք վերևի կոճակները:",
+    "empty_files": "Ֆայլեր չկան",
+    "new_file": "Նոր ֆայլ",
+    "new_folder": "Նոր թղթապանակ",
+    "upload_files": "Բեռնել ֆայլեր",
+    "upload_folder": "Բեռնել թղթապանակ",
+    "download_folder": "Ներբեռնել թղթապանակ",
+    "rename_folder": "Վերանվանել թղթապանակը",
+    "delete_folder": "Ջնջել թղթապանակը",
+    "open": "Բացել",
+    "save": "Պահպանել",
+    "format": "Ձևավորել",
+    "format_done": "Ձևավորված",
+    "format_no_change": "Արդեն ճիշտ ձևավորված",
+    "format_unsupported": "Այս ֆայլի տեսակի համար ձևավորիչ չկա",
+    "lint_ok": "Շարահյուսությունը ճիշտ է",
+    "lint_py_ok": "Բացատները ճիշտ են",
+    "lint_issues_one": "{count} նշում",
+    "lint_issues_other": "{count} նշում",
+    "lint_line": "Տող {line}: {message}",
+    "lint_syntax": "անվավեր է: {message}",
+    "lint_tab_indent": "ներդիրի համար օգտագործվել է tab (ձևավորման ժամանակ այն փոխարկվում է բացատների)",
+    "lint_trailing_space": "բացատներ տողի վերջում",
+    "lint_quote": "չփակված չակերտներ",
+    "lint_odd_indent": "{indent} ներդիրը 2-ի բազմապատիկ չէ",
+    "lint_no_colon_space": "բացատ կարոտ է «{key}:»-ից հետո",
+    "lint_duplicate_key": "կրկնվող բանալի «{key}» (առաջինը {line} տողում)",
+    "lint_final_newline": "ֆայլի վերջում նոր տող չկա",
+    "lint_mixed_indent": "ներդիրում խառնված են tab-եր և բացատներ (ձևավորումը չի փոխում դրանք)",
+    "cancel": "Չեղարկել",
+    "confirm": "Հաստատել",
+    "close": "Փակել",
+    "rename": "Վերանվանել",
+    "delete": "Ջնջել",
+    "edit": "Խմբագրել",
+    "download": "Ներբեռնել",
+    "preview": "Նախադիտում",
+    "preview_fit": "Հարմարեցնել պատուհանին",
+    "preview_actual": "Իրական չափ",
+    "preview_open": "Բացել նոր ներդիրում",
+    "preview_prev": "Նախորդ պատկեր",
+    "preview_next": "Հաջորդ պատկեր",
+    "preview_loading": "Պատկերը բեռնվում է…",
+    "preview_failed": "Չհաջողվեց բացել այս ֆայլը",
+    "preview_play": "Նվագարկել",
+    "current_name": "Ընթացիկ անուն",
+    "info": "Տեղեկություն",
+    "info_title": "Տարրի տեղեկություն",
+    "info_type": "Տեսակ",
+    "info_size": "Զբաղեցրած տեղ",
+    "info_contents": "Բովանդակություն",
+    "info_files": "ֆայլ",
+    "info_folders": "թղթապանակ",
+    "info_created": "Ստեղծված",
+    "info_modified": "Փոփոխված",
+    "info_accessed": "Բացված",
+    "info_permission": "Թույլտվություններ",
+    "info_path": "Վայր",
+    "info_unknown": "Անհայտ",
+    "info_loading": "Մանրամասների ընթերցում…",
+    "read_only": "միայն կարդալ",
+    "read_write": "կարդալ/գրել",
+    "overwrite_hint": "Նշում. նույն անունով ֆայլերը կվերագրվեն:",
+    "unsupported_edit": "Այս ֆայլի ձևաչափը հնարավոր չէ խմբագրել որպես տեքստ:",
+    "saved": "Պահպանված",
+    "saved_error": "Պահպանումը ձախողվեց",
+    "request_failed": "Հարցումը ձախողվեց",
+    "no_files": "Նախ ընտրեք ֆայլեր",
+    "version": "Տարբերակ",
+    "author": "Հեղինակ",
+    "link": "Նախագծի հղում",
+    "unsaved": "Դուք ունեք չպահպանված փոփոխություններ: Ջնջել դրանք?",
+    "new_name": "Նոր {type} անուն",
+    "upload_success": "Բեռնված է {success} է {total} ֆայլից",
+    "download_confirm": "Ներբեռնել «{name}»?",
+    "download_confirm_folder": "Ներբեռնել «{name}»? Նախ կփաթեթավորվի zip-ի մեջ:",
+    "delete_confirm": "Ջնջել «{name}»? Այս գործողությունը չի կարող չեղարկվել:",
+    "items": "{count} ֆայլ"
+  }
+}

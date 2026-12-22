@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "நிர்வாகர்களுக்கு மட்டுமே தெரியும்"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "ஒரு நிகழ்வு மட்டுமே அனுமதிக்கப்படுகிறது."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "நிர்வாக அனுமதி தேவை"
+    },
+    "path_outside_config": {
+      "message": "பாதை Home Assistant உள்ளமைவு கோப்புறைக்கு வெளியே உள்ளது"
+    },
+    "file_not_found": {
+      "message": "கோப்பு காணப்படவில்லை"
+    },
+    "dir_not_found": {
+      "message": "கோப்புறை காணப்படவில்லை"
+    },
+    "format_not_supported": {
+      "message": "இந்தக் கோப்பு வடிவத்தை ஆன்லைனில் காண முடியாது"
+    },
+    "video_too_large": {
+      "message": "வீடியோ 100 MB ஐ தாண்டியுள்ளது, இயக்க பதிவிறக்கவும்"
+    },
+    "image_too_large": {
+      "message": "படம் 32 MB ஐ தாண்டியுள்ளது, காண பதிவிறக்கவும்"
+    },
+    "invalid_domain": {
+      "message": "செல்லாத ஒருங்கிணைப்பு டொமைன்"
+    },
+    "no_local_brand": {
+      "message": "உள்ளூர் பிராண்ட் படம் காணப்படவில்லை"
+    },
+    "unknown_action": {
+      "message": "தெரியாத செயல்"
+    },
+    "read_failed": {
+      "message": "படிக்க முடியவில்லை: {err}"
+    },
+    "invalid_params": {
+      "message": "செல்லாத அளவுருக்கள்"
+    },
+    "name_exists": {
+      "message": "ஒரே பெயருள்ள உருப்படி ஏற்கனவே உள்ளது"
+    },
+    "create_success": {
+      "message": "வெற்றிகரமாக உருவாக்கப்பட்டது"
+    },
+    "cannot_overwrite_root": {
+      "message": "உள்ளமைவு மூலக் கோப்புறையை மேலெழுத முடியாது"
+    },
+    "operation_success": {
+      "message": "செயல் வெற்றிகரமானது"
+    },
+    "operation_failed": {
+      "message": "செயல் தோல்வியடைந்தது: {err}"
+    },
+    "no_file_received": {
+      "message": "கோப்பு எதுவும் பெறப்படவில்லை"
+    },
+    "upload_success": {
+      "message": "வெற்றிகரமாக பதிவேற்றப்பட்டது"
+    },
+    "upload_failed": {
+      "message": "பதிவேற்றம் தோல்வியடைந்தது: {err}"
+    },
+    "save_success": {
+      "message": "வெற்றிகரமாக சேமிக்கப்பட்டது"
+    },
+    "save_failed": {
+      "message": "சேமிப்பு தோல்வியடைந்தது: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "உள்ளமைவு மூலக் கோப்புறையை நீக்க முடியாது"
+    },
+    "delete_success": {
+      "message": "வெற்றிகரமாக நீக்கப்பட்டது"
+    },
+    "delete_failed": {
+      "message": "நீக்கம் தோல்வியடைந்தது: {err}"
+    }
+  },
+  "common": {
+    "title": "கோப்பு உலாவி",
+    "file": "கோப்பு",
+    "folder": "கோப்புறை",
+    "files": "கோப்புகள்",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "மூலக் கோப்புறை",
+    "refresh": "புதுப்பிக்க",
+    "grid_view": "ஓடுகள்",
+    "list_view": "பட்டியல்",
+    "filter_placeholder": "பெயரால் வடிக்கவும்",
+    "search_placeholder": "கோப்புகளைத் தேடுங்கள்",
+    "clear_search": "தேடலை அழிக்கவும்",
+    "show_hide_sidebar": "Home Assistant பக்கப்பட்டையைக் காட்டு/மறை",
+    "hint_touch": "திருத்த, முன்னோக்க, பதிவிறக்க, மறுபெயரிட, நீக்க ஆகியவற்றிற்கு கோப்பின் மெனுவைத் திறக்கவும்.",
+    "more_options": "மேலும் விருப்பங்கள்",
+    "loading": "ஏற்றுகிறது…",
+    "load_failed": "இந்தக் கோப்புறையை ஏற்ற முடியவில்லை",
+    "retry": "மீண்டும் முயற்சிக்கவும்",
+    "no_results": "பொருத்தமான உருப்படிகள் இல்லை",
+    "view_options": "காட்சி விருப்பங்கள்",
+    "show_size": "கோப்பு அளவைக் காட்டு",
+    "show_time": "மாற்றிய தேதியைக் காட்டு",
+    "drop_hint": "இந்தக் கோப்புறையில் பதிவேற்ற விடுங்கள்",
+    "confirm_upload": "பதிவேற்றத்தை உறுதிப்படுத்தவும்",
+    "queue_title": "பதிவேற்ற வரிசை ({count})",
+    "queue_added": "{added} சேர்க்கப்பட்டது, வரிசையில் {total}",
+    "queue_folder_meta": "{files} கோப்புகள் · {size}",
+    "queue_total": "{rows} உருப்படிகள் · {size}",
+    "queue_upload": "அனைத்தையும் பதிவேற்று",
+    "queue_clear": "அழி",
+    "queue_progress": "பதிவேற்றுகிறது {done}/{total}",
+    "queue_open": "பதிவேற்ற வரிசை ({count})",
+    "folder_unreadable": "இந்த உலாவி இழுத்த கோப்புறையைத் திறக்கவில்லை. ⋯ → கோப்புறையைப் பதிவேற்று என்பதைப் பயன்படுத்தவும்.",
+    "folder_unreadable_some": "{count} படிக்க முடியாத கோப்புறைகள் தவிர்க்கப்பட்டன. ⋯ → கோப்புறையைப் பதிவேற்று.",
+    "remove": "அகற்று",
+    "upload_target": "இலக்கு",
+    "upload": "பதிவேற்று",
+    "upload_total": "{total} கோப்புகள் · {size}",
+    "empty_hint": "இந்தக் கோப்புறையில் கோப்புகள் இல்லை. உருவாக்க அல்லது பதிவேற்ற மேலே உள்ள பொத்தான்களைப் பயன்படுத்தவும்.",
+    "empty_files": "கோப்புகள் இல்லை",
+    "new_file": "புதிய கோப்பு",
+    "new_folder": "புதிய கோப்புறை",
+    "upload_files": "கோப்புகளைப் பதிவேற்று",
+    "upload_folder": "கோப்புறையைப் பதிவேற்று",
+    "download_folder": "கோப்புறையைப் பதிவிறக்கு",
+    "rename_folder": "கோப்புறையின் பெயரை மாற்று",
+    "delete_folder": "கோப்புறையை நீக்கு",
+    "open": "திற",
+    "save": "சேமி",
+    "format": "வடிவமை",
+    "format_done": "வடிவமைக்கப்பட்டது",
+    "format_no_change": "ஏற்கனவே சரியான வடிவத்தில் உள்ளது",
+    "format_unsupported": "இந்தக் கோப்பு வகைக்கு வடிவமைப்பாளர் இல்லை",
+    "lint_ok": "தொடரியல் சரி",
+    "lint_py_ok": "இடைவெளிகள் சரி",
+    "lint_issues_one": "{count} குறிப்பு",
+    "lint_issues_other": "{count} குறிப்புகள்",
+    "lint_line": "வரி {line}: {message}",
+    "lint_syntax": "செல்லாதது: {message}",
+    "lint_tab_indent": "உள்தள்ளலுக்கு tab பயன்படுத்தப்பட்டது (வடிவமைப்பு அதை இடைவெளிகளாக மாற்றும்)",
+    "lint_trailing_space": "வரியின் முடிவில் இடைவெளிகள்",
+    "lint_quote": "மூடப்படாத மேற்கோள்கள்",
+    "lint_odd_indent": "{indent} உள்தள்ளல் 2 இன் பெருக்கல் அல்ல",
+    "lint_no_colon_space": "\"{key}:\" க்குப் பின் இடைவெளி இல்லை",
+    "lint_duplicate_key": "நகலான சாவி \"{key}\" (முதலில் வரி {line} இல்)",
+    "lint_final_newline": "கோப்பின் முடிவில் புதிய வரி இல்லை",
+    "lint_mixed_indent": "உள்தள்ளலில் tab-களும் இடைவெளிகளும் கலந்துள்ளன (வடிவமைப்பு அதை மாற்றாது)",
+    "cancel": "ரத்து",
+    "confirm": "உறுதிப்படுத்து",
+    "close": "மூடு",
+    "rename": "மறுபெயரிடு",
+    "delete": "நீக்கு",
+    "edit": "திருத்து",
+    "download": "பதிவிறக்கு",
+    "preview": "முன்னோக்கம்",
+    "preview_fit": "சாளரத்திற்கு ஏற்று",
+    "preview_actual": "உண்மையான அளவு",
+    "preview_open": "புதிய தாவலில் திற",
+    "preview_prev": "முந்தைய படம்",
+    "preview_next": "அடுத்த படம்",
+    "preview_loading": "படம் ஏற்றுகிறது…",
+    "preview_failed": "இந்தக் கோப்பைத் திறக்க முடியவில்லை",
+    "preview_play": "இயக்கு",
+    "current_name": "தற்போதைய பெயர்",
+    "info": "தகவல்",
+    "info_title": "உருப்படியின் தகவல்",
+    "info_type": "வகை",
+    "info_size": "பயன்படுத்தப்பட்ட இடம்",
+    "info_contents": "உள்ளடக்கம்",
+    "info_files": "கோப்புகள்",
+    "info_folders": "கோப்புறைகள்",
+    "info_created": "உருவாக்கப்பட்டது",
+    "info_modified": "மாற்றியமைக்கப்பட்டது",
+    "info_accessed": "திறக்கப்பட்டது",
+    "info_permission": "அனுமதிகள்",
+    "info_path": "இருப்பிடம்",
+    "info_unknown": "தெரியாதது",
+    "info_loading": "விவரங்களைப் படிக்கிறது…",
+    "read_only": "படிக்க மட்டும்",
+    "read_write": "படிக்க/எழுத",
+    "overwrite_hint": "குறிப்பு: ஒரே பெயருள்ள கோப்புகள் மேலெழுதப்படும்.",
+    "unsupported_edit": "இந்தக் கோப்பு வடிவத்தை உரையாகத் திருத்த முடியாது.",
+    "saved": "சேமிக்கப்பட்டது",
+    "saved_error": "சேமிப்பு தோல்வியடைந்தது",
+    "request_failed": "கோரிக்கை தோல்வியடைந்தது",
+    "no_files": "முதலில் கோப்புகளைத் தேர்ந்தெடுக்கவும்",
+    "version": "பதிப்பு",
+    "author": "ஆசிரியர்",
+    "link": "திட்ட இணைப்பு",
+    "unsaved": "சேமிக்கப்படாத மாற்றங்கள் உள்ளன. அவற்றை நீக்கவா?",
+    "new_name": "புதிய {type} பெயர்",
+    "upload_success": "{total} கோப்புகளில் {success} பதிவேற்றப்பட்டன",
+    "download_confirm": "\"{name}\" பதிவிறக்கவா?",
+    "download_confirm_folder": "\"{name}\" பதிவிறக்கவா? முதலில் zip இல் பொதிப்படும்.",
+    "delete_confirm": "\"{name}\" நீக்கவா? இதை மீண்டும் செய்ய முடியாது.",
+    "items": "{count} கோப்புகள்"
+  }
+}

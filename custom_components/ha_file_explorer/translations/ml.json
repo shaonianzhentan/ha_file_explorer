@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "അഡ്മിനിസ്ട്രേറ്റർമാർക്ക് മാത്രം ദൃശ്യം"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "ഒരു ഇൻസ്റ്റൻസ് മാത്രമേ അനുവദിക്കൂ."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "അഡ്മിനിസ്ട്രേറ്റർ അനുമതി ആവശ്യമാണ്"
+    },
+    "path_outside_config": {
+      "message": "പാത Home Assistant ക്രമീകരണ ഫോൾഡറിന് പുറത്താണ്"
+    },
+    "file_not_found": {
+      "message": "ഫയൽ കണ്ടെത്തിയില്ല"
+    },
+    "dir_not_found": {
+      "message": "ഫോൾഡർ കണ്ടെത്തിയില്ല"
+    },
+    "format_not_supported": {
+      "message": "ഈ ഫയൽ ഫോർമാറ്റ് ഓൺലൈനായി കാണാൻ കഴിയില്ല"
+    },
+    "video_too_large": {
+      "message": "വീഡിയോ 100 MB കവിയുന്നു, പ്ലേ ചെയ്യാൻ ഡൗൺലോഡ് ചെയ്യുക"
+    },
+    "image_too_large": {
+      "message": "ചിത്രം 32 MB കവിയുന്നു, കാണാൻ ഡൗൺലോഡ് ചെയ്യുക"
+    },
+    "invalid_domain": {
+      "message": "അസാധുവായ ഇന്റഗ്രേഷൻ ഡൊമെയ്ൻ"
+    },
+    "no_local_brand": {
+      "message": "പ്രാദേശിക ബ്രാൻഡ് ചിത്രം കണ്ടെത്തിയില്ല"
+    },
+    "unknown_action": {
+      "message": "അജ്ഞാതമായ പ്രവർത്തനം"
+    },
+    "read_failed": {
+      "message": "വായിക്കാൻ പരാജയപ്പെട്ടു: {err}"
+    },
+    "invalid_params": {
+      "message": "അസാധുവായ പാരാമീറ്ററുകൾ"
+    },
+    "name_exists": {
+      "message": "ഒരേ പേരുള്ള ഇനം ഇതിനകം ഉണ്ട്"
+    },
+    "create_success": {
+      "message": "വിജയകരമായി സൃഷ്ടിച്ചു"
+    },
+    "cannot_overwrite_root": {
+      "message": "ക്രമീകരണ റൂട്ട് ഫോൾഡർ തിരികെഎഴുതാൻ കഴിയില്ല"
+    },
+    "operation_success": {
+      "message": "പ്രവർത്തനം വിജയകരമാണ്"
+    },
+    "operation_failed": {
+      "message": "പ്രവർത്തനം പരാജയപ്പെട്ടു: {err}"
+    },
+    "no_file_received": {
+      "message": "ഫയൽ ലഭിച്ചില്ല"
+    },
+    "upload_success": {
+      "message": "വിജയകരമായി അപ്‍ലോഡ് ചെയ്തു"
+    },
+    "upload_failed": {
+      "message": "അപ്‍ലോഡ് പരാജയപ്പെട്ടു: {err}"
+    },
+    "save_success": {
+      "message": "വിജയകരമായി സൂക്ഷിച്ചു"
+    },
+    "save_failed": {
+      "message": "സൂക്ഷിക്കാൻ പരാജയപ്പെട്ടു: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "ക്രമീകരണ റൂട്ട് ഫോൾഡർ ഇല്ലാതാക്കാൻ കഴിയില്ല"
+    },
+    "delete_success": {
+      "message": "വിജയകരമായി ഇല്ലാതാക്കി"
+    },
+    "delete_failed": {
+      "message": "ഇല്ലാതാക്കാൻ പരാജയപ്പെട്ടു: {err}"
+    }
+  },
+  "common": {
+    "title": "ഫയൽ എക്സ്പ്ലോറർ",
+    "file": "ഫയൽ",
+    "folder": "ഫോൾഡർ",
+    "files": "ഫയലുകൾ",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "പാരന്റ് ഫോൾഡർ",
+    "refresh": "പുതുക്കുക",
+    "grid_view": "ടൈലുകൾ",
+    "list_view": "ലിസ്റ്റ്",
+    "filter_placeholder": "പേര് പ്രകാരം ഫിൽട്ടർ ചെയ്യുക",
+    "search_placeholder": "ഫയലുകൾ തേടുക",
+    "clear_search": "തിരയൽ മായ്ക്കുക",
+    "show_hide_sidebar": "Home Assistant സൈഡ്ബാർ കാണിക്കുക/മറയ്ക്കുക",
+    "hint_touch": "എഡിറ്റ് ചെയ്യുന്നതിനോ, പ്രിവ്യൂ കാണുന്നതിനോ, ഡൗൺലോഡ് ചെയ്യുന്നതിനോ, പേരുമാറ്റുന്നതിനോ, ഇല്ലാതാക്കുന്നതിനോ ഫയലിന്റെ മെനു തുറക്കുക.",
+    "more_options": "കൂടുതൽ ഓപ്ഷനുകൾ",
+    "loading": "ലോഡുചെയ്യുന്നു…",
+    "load_failed": "ഈ ഫോൾഡർ ലോഡ് ചെയ്യാൻ കഴിഞ്ഞില്ല",
+    "retry": "വീണ്ടും ശ്രമിക്കുക",
+    "no_results": "പൊരുത്തമുള്ള ഇനങ്ങളില്ല",
+    "view_options": "കാഴ്ച ഓപ്ഷനുകൾ",
+    "show_size": "ഫയൽ വലുപ്പം കാണിക്കുക",
+    "show_time": "പരിഷ്കരിച്ച തീയതി കാണിക്കുക",
+    "drop_hint": "ഈ ഫോൾഡറിലേക്ക് അപ്‍ലോഡ് ചെയ്യാൻ വിടുക",
+    "confirm_upload": "അപ്‍ലോഡ് സ്ഥിരീകരിക്കുക",
+    "queue_title": "അപ്‍ലോഡ് ക്യൂ ({count})",
+    "queue_added": "{added} ചേർത്തു, ക്യൂവിൽ {total}",
+    "queue_folder_meta": "{files} ഫയലുകൾ · {size}",
+    "queue_total": "{rows} ഇനങ്ങൾ · {size}",
+    "queue_upload": "എല്ലാം അപ്‍ലോഡ് ചെയ്യുക",
+    "queue_clear": "മായ്ക്കുക",
+    "queue_progress": "അപ്‍ലോഡ് ചെയ്യുന്നു {done}/{total}",
+    "queue_open": "അപ്‍ലോഡ് ക്യൂ ({count})",
+    "folder_unreadable": "ഈ ബ്രൗസർ വലിച്ചിഴച്ച ഫോൾഡർ തുറന്നില്ല. ⋯ → ഫോൾഡർ അപ്‍ലോഡ് ഉപയോഗിക്കുക.",
+    "folder_unreadable_some": "{count} വായിക്കാനാകാത്ത ഫോൾഡറുകൾ ഒഴിവാക്കി. ⋯ → ഫോൾഡർ അപ്‍ലോഡ് ഉപയോഗിക്കുക.",
+    "remove": "നീക്കംചെയ്യുക",
+    "upload_target": "ലക്ഷ്യസ്ഥാനം",
+    "upload": "അപ്‍ലോഡ്",
+    "upload_total": "{total} ഫയലുകൾ · {size}",
+    "empty_hint": "ഈ ഫോൾഡറിൽ ഫയലുകളില്ല. സൃഷ്ടിക്കാനോ അപ്‍ലോഡ് ചെയ്യാനോ മുകളിലെ ബട്ടണുകൾ ഉപയോഗിക്കുക.",
+    "empty_files": "ഫയലുകളില്ല",
+    "new_file": "പുതിയ ഫയൽ",
+    "new_folder": "പുതിയ ഫോൾഡർ",
+    "upload_files": "ഫയലുകൾ അപ്‍ലോഡ് ചെയ്യുക",
+    "upload_folder": "ഫോൾഡർ അപ്‍ലോഡ് ചെയ്യുക",
+    "download_folder": "ഫോൾഡർ ഡൗൺലോഡ് ചെയ്യുക",
+    "rename_folder": "ഫോൾഡറിന്റെ പേരുമാറ്റുക",
+    "delete_folder": "ഫോൾഡർ ഇല്ലാതാക്കുക",
+    "open": "തുറക്കുക",
+    "save": "സൂക്ഷിക്കുക",
+    "format": "ഫോർമാറ്റ് ചെയ്യുക",
+    "format_done": "ഫോർമാറ്റ് ചെയ്തു",
+    "format_no_change": "ഇതിനകം ശരിയായ രൂപത്തിലാണ്",
+    "format_unsupported": "ഈ ഫയൽ തരത്തിന് ഫോർമാറ്റർ ഇല്ല",
+    "lint_ok": "സിന്റാക്സ് ശരിയാണ്",
+    "lint_py_ok": "ഇടങ്ങൾ ശരിയാണ്",
+    "lint_issues_one": "{count} സൂചന",
+    "lint_issues_other": "{count} സൂചനകൾ",
+    "lint_line": "വരി {line}: {message}",
+    "lint_syntax": "അസാധുവാണ്: {message}",
+    "lint_tab_indent": "ഇൻഡന്റേഷനായി ടാബ് ഉപയോഗിച്ചു (ഫോർമാറ്റിംഗ് അതിനെ ഇടങ്ങളാക്കി മാറ്റും)",
+    "lint_trailing_space": "വരിയുടെ അവസാനത്തെ ഇടങ്ങൾ",
+    "lint_quote": "അടയാത്ത ഉദ്ധരണികൾ",
+    "lint_odd_indent": "{indent} ഇൻഡന്റേഷൻ 2 ന്റെ ഗുണിതമല്ല",
+    "lint_no_colon_space": "\"{key}:\" ന് ശേഷം ഇടമില്ല",
+    "lint_duplicate_key": "ഡൂപ്ലിക്കേറ്റ് കീ \"{key}\" (ആദ്യം വരി {line} ൽ)",
+    "lint_final_newline": "ഫയലിന്റെ അവസാനം പുതിയ വരി ഇല്ല",
+    "lint_mixed_indent": "ഇൻഡന്റേഷനിൽ ടാബുകളും ഇടങ്ങളും കലർന്നിരിക്കുന്നു (ഫോർമാറ്റിംഗ് അത് മാറ്റില്ല)",
+    "cancel": "റദ്ദാക്കുക",
+    "confirm": "സ്ഥിരീകരിക്കുക",
+    "close": "അടയ്ക്കുക",
+    "rename": "പേരുമാറ്റുക",
+    "delete": "ഇല്ലാതാക്കുക",
+    "edit": "എഡിറ്റ് ചെയ്യുക",
+    "download": "ഡൗൺലോഡ് ചെയ്യുക",
+    "preview": "പ്രിവ്യൂ",
+    "preview_fit": "വിൻഡോയിൽ യോജിപ്പിക്കുക",
+    "preview_actual": "യഥാർത്ഥ വലുപ്പം",
+    "preview_open": "പുതിയ ടാബിൽ തുറക്കുക",
+    "preview_prev": "മുൻ ചിത്രം",
+    "preview_next": "അടുത്ത ചിത്രം",
+    "preview_loading": "ചിത്രം ലോഡുചെയ്യുന്നു…",
+    "preview_failed": "ഈ ഫയൽ തുറക്കാൻ കഴിഞ്ഞില്ല",
+    "preview_play": "പ്ലേ ചെയ്യുക",
+    "current_name": "നിലവിലെ പേര്",
+    "info": "വിവരം",
+    "info_title": "ഇനത്തിന്റെ വിവരങ്ങൾ",
+    "info_type": "തരം",
+    "info_size": "ഉപയോഗിച്ച ഇടം",
+    "info_contents": "ഉള്ളടക്കം",
+    "info_files": "ഫയലുകൾ",
+    "info_folders": "ഫോൾഡറുകൾ",
+    "info_created": "സൃഷ്ടിച്ചത്",
+    "info_modified": "പരിഷ്കരിച്ചത്",
+    "info_accessed": "തുറന്നത്",
+    "info_permission": "അനുമതികൾ",
+    "info_path": "സ്ഥാനം",
+    "info_unknown": "അജ്ഞാതം",
+    "info_loading": "വിശദാംശങ്ങൾ വായിക്കുന്നു…",
+    "read_only": "വായിക്കാൻ മാത്രം",
+    "read_write": "വായിക്കുക/എഴുതുക",
+    "overwrite_hint": "ശ്രദ്ധിക്കുക: ഒരേ പേരുള്ള ഫയലുകൾ തിരികെഎഴുതപ്പെടും.",
+    "unsupported_edit": "ഈ ഫയൽ ഫോർമാറ്റ് ടെക്സ്റ്റായി എഡിറ്റ് ചെയ്യാൻ കഴിയില്ല.",
+    "saved": "സൂക്ഷിച്ചു",
+    "saved_error": "സൂക്ഷിക്കാൻ പരാജയപ്പെട്ടു",
+    "request_failed": "അഭ്യർത്ഥന പരാജയപ്പെട്ടു",
+    "no_files": "ആദ്യം ഫയലുകൾ തിരഞ്ഞെടുക്കുക",
+    "version": "പതിപ്പ്",
+    "author": "രചയിതാവ്",
+    "link": "പ്രോജക്റ്റ് ലിങ്ക്",
+    "unsaved": "സൂക്ഷിക്കാത്ത മാറ്റങ്ങൾ ഉണ്ട്. അവ ഒഴിവാക്കണോ?",
+    "new_name": "പുതിയ {type} പേര്",
+    "upload_success": "{total} ഫയലുകളിൽ {success} എണ്ണം അപ്‍ലോഡ് ചെയ്തു",
+    "download_confirm": "\"{name}\" ഡൗൺലോഡ് ചെയ്യണോ?",
+    "download_confirm_folder": "\"{name}\" ഡൗൺലോഡ് ചെയ്യണോ? ആദ്യം zip ആക്കും.",
+    "delete_confirm": "\"{name}\" ഇല്ലാതാക്കണോ? ഇത് പഴയപടിയാക്കാൻ കഴിയില്ല.",
+    "items": "{count} ഫയലുകൾ"
+  }
+}

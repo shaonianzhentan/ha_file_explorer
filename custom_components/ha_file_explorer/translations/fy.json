@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Allinne sichtber foar behearders"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Allinne ien eksimplear tastien."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Beheardersrjochten fereaske"
+    },
+    "path_outside_config": {
+      "message": "Paad leit bûten de Home Assistant-konfiguraasjemap"
+    },
+    "file_not_found": {
+      "message": "Triem net fûn"
+    },
+    "dir_not_found": {
+      "message": "Map net fûn"
+    },
+    "format_not_supported": {
+      "message": "Dit triemformaat kin net online besjoen wurde"
+    },
+    "video_too_large": {
+      "message": "Fideo grutter as 100 MB, download it om ôf te spyljen"
+    },
+    "image_too_large": {
+      "message": "Ofbylding grutter as 32 MB, download it om te besjen"
+    },
+    "invalid_domain": {
+      "message": "Ungeldich yntegraasjedomein"
+    },
+    "no_local_brand": {
+      "message": "Gjin lokaal merkbyld fûn"
+    },
+    "unknown_action": {
+      "message": "Unbekende aksje"
+    },
+    "read_failed": {
+      "message": "Lêzen mislearre: {err}"
+    },
+    "invalid_params": {
+      "message": "Ungeldige parameters"
+    },
+    "name_exists": {
+      "message": "In item mei deselde namme bestiet al"
+    },
+    "create_success": {
+      "message": "Suksesfol oanmakke"
+    },
+    "cannot_overwrite_root": {
+      "message": "Kin de konfiguraasje-rootmap net oerskriuwe"
+    },
+    "operation_success": {
+      "message": "Aksje suksesfol"
+    },
+    "operation_failed": {
+      "message": "Aksje mislearre: {err}"
+    },
+    "no_file_received": {
+      "message": "Gjin triem ûntfongen"
+    },
+    "upload_success": {
+      "message": "Suksesfol uploade"
+    },
+    "upload_failed": {
+      "message": "Uploaden mislearre: {err}"
+    },
+    "save_success": {
+      "message": "Suksesfol bewarre"
+    },
+    "save_failed": {
+      "message": "Bewarjen mislearre: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Kin de konfiguraasje-rootmap net wiskje"
+    },
+    "delete_success": {
+      "message": "Suksesfol wiske"
+    },
+    "delete_failed": {
+      "message": "Wiskjen mislearre: {err}"
+    }
+  },
+  "common": {
+    "title": "Triemferkenner",
+    "file": "triem",
+    "folder": "map",
+    "files": "Triemmen",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Boppemap",
+    "refresh": "Ferfarskje",
+    "grid_view": "Tegels",
+    "list_view": "List",
+    "filter_placeholder": "Filterje op namme",
+    "search_placeholder": "Sykje triemen",
+    "clear_search": "Sykjen wiskje",
+    "show_hide_sidebar": "Home Assistant-sydbalke sjen/ferbergje",
+    "hint_touch": "Iepenje it menu fan in triem om dy te bewurkjen, te besjen, te downloaden, te ferneamen of te wiskjen.",
+    "more_options": "Mear opsjes",
+    "loading": "Laden…",
+    "load_failed": "Kin dizze map net lade",
+    "retry": "Op 'e nij probearje",
+    "no_results": "Gjin oerienkommende items",
+    "view_options": "Werjefte-opsjes",
+    "show_size": "Triemgrutte sjen",
+    "show_time": "Wizigingsdatum sjen",
+    "drop_hint": "Loslitte om nei dizze map te uploaden",
+    "confirm_upload": "Upload befêstigje",
+    "queue_title": "Uploadwachtrige ({count})",
+    "queue_added": "{added} tafoege, {total} yn 'e wachtrige",
+    "queue_folder_meta": "{files} triemen · {size}",
+    "queue_total": "{rows} items · {size}",
+    "queue_upload": "Alles uploade",
+    "queue_clear": "Wiskje",
+    "queue_progress": "Uploaden {done}/{total}",
+    "queue_open": "Uploadwachtrige ({count})",
+    "folder_unreadable": "Dizze browser hat de sleept map net iepene. Brûk ⋯ → Map uploade om dy te kiezen.",
+    "folder_unreadable_some": "{count} net lêsbere mappen oerslein. Brûk ⋯ → Map uploade.",
+    "remove": "Fuortsmite",
+    "upload_target": "Bestimming",
+    "upload": "Uploaden",
+    "upload_total": "{total} triemen · {size}",
+    "empty_hint": "Gjin triemen yn dizze map. Brûk de knoppen hjirboppe om te meitsjen of te uploaden.",
+    "empty_files": "Gjin triemen",
+    "new_file": "Nije triem",
+    "new_folder": "Nije map",
+    "upload_files": "Triemmen uploade",
+    "upload_folder": "Map uploade",
+    "download_folder": "Map downloade",
+    "rename_folder": "Map ferneame",
+    "delete_folder": "Map wiskje",
+    "open": "Iepenje",
+    "save": "Bewarje",
+    "format": "Formatearje",
+    "format_done": "Formatearre",
+    "format_no_change": "Al goed",
+    "format_unsupported": "Gjin formatter foar dit triemtype",
+    "lint_ok": "Syntaksis goed",
+    "lint_py_ok": "Spaasjes goed",
+    "lint_issues_one": "{count} hint",
+    "lint_issues_other": "{count} hints",
+    "lint_line": "Rigel {line}: {message}",
+    "lint_syntax": "net jildich: {message}",
+    "lint_tab_indent": "tab brûkt foar ynspringing (formattering ferfangt it troch spaasjes)",
+    "lint_trailing_space": "spaasjes oan 'e ein fan 'e rigel",
+    "lint_quote": "ûnbalânsearre oanhellingstekens",
+    "lint_odd_indent": "ynspringing {indent} is gjin mearfâld fan 2",
+    "lint_no_colon_space": "spaasje mist nei \"{key}:\"",
+    "lint_duplicate_key": "dûbele kaai \"{key}\" (earst op rigel {line})",
+    "lint_final_newline": "gjin nije rigel oan 'e ein fan 'e triem",
+    "lint_mixed_indent": "tabs en spaasjes mingd yn ynspringing (formattering feroaret dat net)",
+    "cancel": "Annulearje",
+    "confirm": "Befêstigje",
+    "close": "Slute",
+    "rename": "Ferneame",
+    "delete": "Wiskje",
+    "edit": "Bewurkje",
+    "download": "Downloade",
+    "preview": "Foarbyld",
+    "preview_fit": "Oan finster oanpasse",
+    "preview_actual": "Werklike grutte",
+    "preview_open": "Iepenje yn nije ljepper",
+    "preview_prev": "Foarige ôfbylding",
+    "preview_next": "Folgjende ôfbylding",
+    "preview_loading": "Ofbylding laden…",
+    "preview_failed": "Kin dizze triem net iepenje",
+    "preview_play": "Ofspylje",
+    "current_name": "Hjoeddeiske namme",
+    "info": "Ynformaasje",
+    "info_title": "Itemynformaasje",
+    "info_type": "Type",
+    "info_size": "Brûkte romte",
+    "info_contents": "Ynhâld",
+    "info_files": "triemen",
+    "info_folders": "mappen",
+    "info_created": "Oanmakke",
+    "info_modified": "Wizige",
+    "info_accessed": "Iepene",
+    "info_permission": "Rjochten",
+    "info_path": "Lokaasje",
+    "info_unknown": "Unbekend",
+    "info_loading": "Details lêze…",
+    "read_only": "allinne lêze",
+    "read_write": "lêze/skriuwe",
+    "overwrite_hint": "Let op: triemen mei deselde namme wurde oerskreaun.",
+    "unsupported_edit": "Dit triemformaat kin net as tekst bewurke wurde.",
+    "saved": "Bewarre",
+    "saved_error": "Bewarjen mislearre",
+    "request_failed": "Fersyk mislearre",
+    "no_files": "Selektearje earst triemen",
+    "version": "Ferzje",
+    "author": "Auteur",
+    "link": "Projektlink",
+    "unsaved": "Jo hawwe net bewarre wizigingen. Dy fuortsmite?",
+    "new_name": "Nije {type}-namme",
+    "upload_success": "{success} fan {total} triemen uploade",
+    "download_confirm": "\"{name}\" downloade?",
+    "download_confirm_folder": "\"{name}\" downloade? It wurdt earst yn in zip pakt.",
+    "delete_confirm": "\"{name}\" wiskje? Dat kin net ûngedien makke wurde.",
+    "items": "{count} triemen"
+  }
+}

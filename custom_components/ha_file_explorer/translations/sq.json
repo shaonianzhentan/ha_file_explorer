@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Dukshëm vetëm për administratorët"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Lejohet vetëm një rast."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Kërkohen leje administratori"
+    },
+    "path_outside_config": {
+      "message": "Shtegu është jashtë dosjes së konfigurimit të Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Skedari nuk u gjet"
+    },
+    "dir_not_found": {
+      "message": "Dosja nuk u gjet"
+    },
+    "format_not_supported": {
+      "message": "Ky format skedari nuk mund të shikohet online"
+    },
+    "video_too_large": {
+      "message": "Videoja kalon 100 MB, shkarkojeni për ta luajtur"
+    },
+    "image_too_large": {
+      "message": "Imazhi kalon 32 MB, shkarkojeni për ta parë"
+    },
+    "invalid_domain": {
+      "message": "Domain i pavlefshëm i integrimit"
+    },
+    "no_local_brand": {
+      "message": "Nuk u gjet imazh lokal i markës"
+    },
+    "unknown_action": {
+      "message": "Veprim i panjohur"
+    },
+    "read_failed": {
+      "message": "Leximi dështoi: {err}"
+    },
+    "invalid_params": {
+      "message": "Parametra të pavlefshëm"
+    },
+    "name_exists": {
+      "message": "Një artikull me këtë emër ekziston tashmë"
+    },
+    "create_success": {
+      "message": "Krijuar me sukses"
+    },
+    "cannot_overwrite_root": {
+      "message": "Nuk mund të mbishkruhet dosja rrënjë e konfigurimit"
+    },
+    "operation_success": {
+      "message": "Veprimi ishte i suksesshëm"
+    },
+    "operation_failed": {
+      "message": "Veprimi dështoi: {err}"
+    },
+    "no_file_received": {
+      "message": "Nuk u mor asnjë skedar"
+    },
+    "upload_success": {
+      "message": "Ngarkuar me sukses"
+    },
+    "upload_failed": {
+      "message": "Ngarkimi dështoi: {err}"
+    },
+    "save_success": {
+      "message": "Ruajtur me sukses"
+    },
+    "save_failed": {
+      "message": "Ruajtja dështoi: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Nuk mund të fshihet dosja rrënjë e konfigurimit"
+    },
+    "delete_success": {
+      "message": "Fshirë me sukses"
+    },
+    "delete_failed": {
+      "message": "Fshirja dështoi: {err}"
+    }
+  },
+  "common": {
+    "title": "Menaxhuesi i skedarëve",
+    "file": "skedar",
+    "folder": "dosje",
+    "files": "Skedarë",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Dosja prind",
+    "refresh": "Rifresko",
+    "grid_view": "Pllakëza",
+    "list_view": "Listë",
+    "filter_placeholder": "Filtro sipas emrit",
+    "search_placeholder": "Kërko skedarë",
+    "clear_search": "Pastro kërkimin",
+    "show_hide_sidebar": "Shfaq/fshih shiritin anësor të Home Assistant",
+    "hint_touch": "Hapni menunë e një skedari për ta redaktuar, paraparë, shkarkuar, riemërtuar ose fshirë.",
+    "more_options": "Më shumë opsione",
+    "loading": "Duke u ngarkuar…",
+    "load_failed": "Dosja nuk u ngarkua",
+    "retry": "Provo përsëri",
+    "no_results": "Asnjë rezultat",
+    "view_options": "Opsione shfaqjeje",
+    "show_size": "Shfaq madhësinë e skedarit",
+    "show_time": "Shfaq datën e ndryshimit",
+    "drop_hint": "Lësho për të ngarkuar në këtë dosje",
+    "confirm_upload": "Konfirmo ngarkimin",
+    "queue_title": "Radha e ngarkimit ({count})",
+    "queue_added": "{added} shtuar, {total} në radhë",
+    "queue_folder_meta": "{files} skedarë · {size}",
+    "queue_total": "{rows} artikuj · {size}",
+    "queue_upload": "Ngarko të gjitha",
+    "queue_clear": "Pastro",
+    "queue_progress": "Duke ngarkuar {done}/{total}",
+    "queue_open": "Radha e ngarkimit ({count})",
+    "folder_unreadable": "Ky shfletues nuk e hapi dosjen e zvarritur. Përdorni ⋯ → Ngarko dosje për ta zgjedhur.",
+    "folder_unreadable_some": "{count} dosje të palexueshme u anashkaluan. Përdorni ⋯ → Ngarko dosje.",
+    "remove": "Hiq",
+    "upload_target": "Destinacioni",
+    "upload": "Ngarko",
+    "upload_total": "{total} skedarë · {size}",
+    "empty_hint": "Nuk ka skedarë në këtë dosje. Përdorni butonat sipër për të krijuar ose ngarkuar.",
+    "empty_files": "Nuk ka skedarë",
+    "new_file": "Skedar i ri",
+    "new_folder": "Dosje e re",
+    "upload_files": "Ngarko skedarë",
+    "upload_folder": "Ngarko dosje",
+    "download_folder": "Shkarko dosjen",
+    "rename_folder": "Riemërto dosjen",
+    "delete_folder": "Fshij dosjen",
+    "open": "Hap",
+    "save": "Ruaj",
+    "format": "Formato",
+    "format_done": "Formatuar",
+    "format_no_change": "Tashmë e formatuar saktë",
+    "format_unsupported": "Nuk ka formatues për këtë lloj skedari",
+    "lint_ok": "Sintaksa në rregull",
+    "lint_py_ok": "Hapësirat në rregull",
+    "lint_issues_one": "{count} këshillë",
+    "lint_issues_other": "{count} këshilla",
+    "lint_line": "Rreshti {line}: {message}",
+    "lint_syntax": "i pavlefshëm: {message}",
+    "lint_tab_indent": "tab u përdor për girë (formatimi e zëvendëson me hapësira)",
+    "lint_trailing_space": "hapësira në fund të rreshtit",
+    "lint_quote": "thonjëza të pambyllura",
+    "lint_odd_indent": "giri {indent} nuk është shumëfish i 2",
+    "lint_no_colon_space": "mungon hapësira pas „{key}:“",
+    "lint_duplicate_key": "çelësi „{key}“ është dyfish (i pari në rreshtin {line})",
+    "lint_final_newline": "nuk ka rresht të ri në fund të skedarit",
+    "lint_mixed_indent": "tab dhe hapësira të përziera në girë (formatimi nuk i ndryshon)",
+    "cancel": "Anulo",
+    "confirm": "Konfirmo",
+    "close": "Mbyll",
+    "rename": "Riemërto",
+    "delete": "Fshij",
+    "edit": "Redakto",
+    "download": "Shkarko",
+    "preview": "Parapamje",
+    "preview_fit": "Përshtat në dritare",
+    "preview_actual": "Madhësia reale",
+    "preview_open": "Hap në skedë të re",
+    "preview_prev": "Imazhi i mëparshëm",
+    "preview_next": "Imazhi tjetër",
+    "preview_loading": "Duke u ngarkuar imazhi…",
+    "preview_failed": "Skedari nuk u hap",
+    "preview_play": "Luaj",
+    "current_name": "Emri aktual",
+    "info": "Info",
+    "info_title": "Informacione për artikullin",
+    "info_type": "Lloji",
+    "info_size": "Hapësira e përdorur",
+    "info_contents": "Përmbajtja",
+    "info_files": "skedarë",
+    "info_folders": "dosje",
+    "info_created": "Krijuar",
+    "info_modified": "Ndryshuar",
+    "info_accessed": "Hapur",
+    "info_permission": "Lejet",
+    "info_path": "Vendndodhja",
+    "info_unknown": "E panjohur",
+    "info_loading": "Duke lexuar detajet…",
+    "read_only": "vetëm lexim",
+    "read_write": "lexim/shkrim",
+    "overwrite_hint": "Shënim: skedarët me të njëjtin emër do të mbishkruhen.",
+    "unsupported_edit": "Ky format skedari nuk mund të redaktohet si tekst.",
+    "saved": "U ruajt",
+    "saved_error": "Ruajtja dështoi",
+    "request_failed": "Kërkesa dështoi",
+    "no_files": "Zgjidhni fillimisht skedarët",
+    "version": "Versioni",
+    "author": "Autori",
+    "link": "Lidhja e projektit",
+    "unsaved": "Keni ndryshime të paruajtura. T'i hidhni ato?",
+    "new_name": "Emër i ri për {type}",
+    "upload_success": "U ngarkuan {success} nga {total} skedarë",
+    "download_confirm": "Të shkarkohet „{name}”?",
+    "download_confirm_folder": "Të shkarkohet „{name}”? Së pari do të paketohet në zip.",
+    "delete_confirm": "Të fshihet „{name}”? Ky veprim nuk mund të zhbëhet.",
+    "items": "{count} skedarë"
+  }
+}

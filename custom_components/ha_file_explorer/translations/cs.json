@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "Viditelné pouze pro správce"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "Povolena je pouze jedna instance."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "Vyžadována oprávnění správce"
+    },
+    "path_outside_config": {
+      "message": "Cesta je mimo konfigurační adresář Home Assistant"
+    },
+    "file_not_found": {
+      "message": "Soubor nenalezen"
+    },
+    "dir_not_found": {
+      "message": "Složka nenalezena"
+    },
+    "format_not_supported": {
+      "message": "Tento formát souboru nelze zobrazit online"
+    },
+    "video_too_large": {
+      "message": "Video přesahuje 100 MB, stáhněte jej pro přehrání"
+    },
+    "image_too_large": {
+      "message": "Obrázek přesahuje 32 MB, stáhněte jej pro zobrazení"
+    },
+    "invalid_domain": {
+      "message": "Neplatná doména integrace"
+    },
+    "no_local_brand": {
+      "message": "Nenalezen místní obrázek značky"
+    },
+    "unknown_action": {
+      "message": "Neznámá akce"
+    },
+    "read_failed": {
+      "message": "Čtení selhalo: {err}"
+    },
+    "invalid_params": {
+      "message": "Neplatné parametry"
+    },
+    "name_exists": {
+      "message": "Položka s tímto názvem již existuje"
+    },
+    "create_success": {
+      "message": "Úspěšně vytvořeno"
+    },
+    "cannot_overwrite_root": {
+      "message": "Nelze přepsat kořenový konfigurační adresář"
+    },
+    "operation_success": {
+      "message": "Operace úspěšná"
+    },
+    "operation_failed": {
+      "message": "Operace selhala: {err}"
+    },
+    "no_file_received": {
+      "message": "Nebyl přijat žádný soubor"
+    },
+    "upload_success": {
+      "message": "Úspěšně nahráno"
+    },
+    "upload_failed": {
+      "message": "Nahrávání selhalo: {err}"
+    },
+    "save_success": {
+      "message": "Úspěšně uloženo"
+    },
+    "save_failed": {
+      "message": "Ukládání selhalo: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "Nelze odstranit kořenový konfigurační adresář"
+    },
+    "delete_success": {
+      "message": "Úspěšně odstraněno"
+    },
+    "delete_failed": {
+      "message": "Odstraňování selhalo: {err}"
+    }
+  },
+  "common": {
+    "title": "Správce souborů",
+    "file": "soubor",
+    "folder": "složka",
+    "files": "Soubory",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "Nadřazená složka",
+    "refresh": "Obnovit",
+    "grid_view": "Dlaždice",
+    "list_view": "Seznam",
+    "filter_placeholder": "Filtrovat podle názvu",
+    "search_placeholder": "Hledat soubory",
+    "clear_search": "Vymazat hledání",
+    "show_hide_sidebar": "Zobrazit/skrýt boční panel Home Assistant",
+    "hint_touch": "Otevřete nabídku souboru a můžete jej upravit, zobrazit náhled, stáhnout, přejmenovat nebo smazat.",
+    "more_options": "Více možností",
+    "loading": "Načítání…",
+    "load_failed": "Složku se nepodařilo načíst",
+    "retry": "Zkusit znovu",
+    "no_results": "Žádné odpovídající položky",
+    "view_options": "Možnosti zobrazení",
+    "show_size": "Zobrazit velikost souboru",
+    "show_time": "Zobrazit datum úpravy",
+    "drop_hint": "Uvolněte pro nahrání do této složky",
+    "confirm_upload": "Potvrdit nahrání",
+    "queue_title": "Fronta nahrávání ({count})",
+    "queue_added": "Přidáno {added}, ve frontě {total}",
+    "queue_folder_meta": "{files} souborů · {size}",
+    "queue_total": "{rows} položek · {size}",
+    "queue_upload": "Nahrát vše",
+    "queue_clear": "Vymazat",
+    "queue_progress": "Nahrávání {done}/{total}",
+    "queue_open": "Fronta nahrávání ({count})",
+    "folder_unreadable": "Tento prohlížeč nerozbalil přetaženou složku. Použijte ⋯ → Nahrát složku.",
+    "folder_unreadable_some": "Přeskočeno {count} nečitelných složek. Použijte ⋯ → Nahrát složku.",
+    "remove": "Odebrat",
+    "upload_target": "Cíl",
+    "upload": "Nahrát",
+    "upload_total": "{total} souborů · {size}",
+    "empty_hint": "V této složce nejsou soubory. Použijte tlačítka výše pro vytvoření nebo nahrání.",
+    "empty_files": "Žádné soubory",
+    "new_file": "Nový soubor",
+    "new_folder": "Nová složka",
+    "upload_files": "Nahrát soubory",
+    "upload_folder": "Nahrát složku",
+    "download_folder": "Stáhnout složku",
+    "rename_folder": "Přejmenovat složku",
+    "delete_folder": "Smazat složku",
+    "open": "Otevřít",
+    "save": "Uložit",
+    "format": "Formátovat",
+    "format_done": "Formátováno",
+    "format_no_change": "Již správně formátováno",
+    "format_unsupported": "Pro tento typ souboru není formátovač",
+    "lint_ok": "Syntaxe v pořádku",
+    "lint_py_ok": "Mezery v pořádku",
+    "lint_issues_one": "{count} upozornění",
+    "lint_issues_other": "{count} upozornění",
+    "lint_line": "Řádek {line}: {message}",
+    "lint_syntax": "neplatné: {message}",
+    "lint_tab_indent": "tab použit pro odsazení (formátování jej nahradí mezerami)",
+    "lint_trailing_space": "mezery na konci řádku",
+    "lint_quote": "neuzavřené uvozovky",
+    "lint_odd_indent": "odsazení {indent} není násobkem 2",
+    "lint_no_colon_space": "chybí mezera za „{key}:“",
+    "lint_duplicate_key": "klíč „{key}“ je duplicitní (poprvé na řádku {line})",
+    "lint_final_newline": "na konci souboru není nový řádek",
+    "lint_mixed_indent": "v odsazení jsou smíšeny taby a mezery (formátování je nemění)",
+    "cancel": "Zrušit",
+    "confirm": "Potvrdit",
+    "close": "Zavřít",
+    "rename": "Přejmenovat",
+    "delete": "Smazat",
+    "edit": "Upravit",
+    "download": "Stáhnout",
+    "preview": "Náhled",
+    "preview_fit": "Přizpůsobit oknu",
+    "preview_actual": "Skutečná velikost",
+    "preview_open": "Otevřít v nové kartě",
+    "preview_prev": "Předchozí obrázek",
+    "preview_next": "Další obrázek",
+    "preview_loading": "Načítání obrázku…",
+    "preview_failed": "Soubor se nepodařilo otevřít",
+    "preview_play": "Přehrát",
+    "current_name": "Aktuální název",
+    "info": "Info",
+    "info_title": "Informace o položce",
+    "info_type": "Typ",
+    "info_size": "Využitý prostor",
+    "info_contents": "Obsah",
+    "info_files": "souborů",
+    "info_folders": "složek",
+    "info_created": "Vytvořeno",
+    "info_modified": "Upraveno",
+    "info_accessed": "Otevřeno",
+    "info_permission": "Oprávnění",
+    "info_path": "Umístění",
+    "info_unknown": "Neznámé",
+    "info_loading": "Čtení podrobností…",
+    "read_only": "jen pro čtení",
+    "read_write": "čtení/zápis",
+    "overwrite_hint": "Poznámka: soubory se stejným názvem budou přepsány.",
+    "unsupported_edit": "Tento formát souboru nelze upravit jako text.",
+    "saved": "Uloženo",
+    "saved_error": "Ukládání selhalo",
+    "request_failed": "Požadavek selhal",
+    "no_files": "Nejprve vyberte soubory",
+    "version": "Verze",
+    "author": "Autor",
+    "link": "Odkaz na projekt",
+    "unsaved": "Máte neuložené změny. Zahodit je?",
+    "new_name": "Nový název pro {type}",
+    "upload_success": "Nahráno {success} z {total} souborů",
+    "download_confirm": "Stáhnout „{name}“?",
+    "download_confirm_folder": "Stáhnout „{name}“? Nejprve bude zabalen do zip.",
+    "delete_confirm": "Smazat „{name}“? Tuto akci nelze vrátit zpět.",
+    "items": "{count} souborů"
+  }
+}

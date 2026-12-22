@@ -1,0 +1,213 @@
+{
+  "title": "File Explorer",
+  "config": {
+    "step": {
+      "user": {
+        "description": "",
+        "data": {
+          "require_admin": "కేవలం నిర్వాహకులకు మాత్రమే కనిపిస్తుంది"
+        }
+      }
+    },
+    "error": {},
+    "abort": {
+      "single_instance_allowed": "కేవలం ఒక ఇన్‍స్టెన్స్ మాత్రమే అనుమతించబడుతుంది."
+    }
+  },
+  "exceptions": {
+    "admin_required": {
+      "message": "నిర్వాహక అనుమతి అవసరం"
+    },
+    "path_outside_config": {
+      "message": "మార్గం Home Assistant కాన్ఫిగరేషన్ డైరెక్టరీ వెలుపల ఉంది"
+    },
+    "file_not_found": {
+      "message": "ఫైల్ కనుగొనబడలేదు"
+    },
+    "dir_not_found": {
+      "message": "ఫోల్డర్ కనుగొనబడలేదు"
+    },
+    "format_not_supported": {
+      "message": "ఈ ఫైల్ ఫార్మాట్‍ను ఆన్‍లైన్‍లో చూడలేకపోతాం"
+    },
+    "video_too_large": {
+      "message": "వీడియో 100 MB కంటే ఎక్కువగా ఉంది, ప్లే చేయడానికి డౌన్‍లోడ్ చేయండి"
+    },
+    "image_too_large": {
+      "message": "చిత్రం 32 MB కంటే ఎక్కువగా ఉంది, చూడటానికి డౌన్‍లోడ్ చేయండి"
+    },
+    "invalid_domain": {
+      "message": "చెల్లని ఇంటిగ్రేషన్ డొమైన్"
+    },
+    "no_local_brand": {
+      "message": "స్థానిక బ్రాండ్ చిత్రం కనుగొనబడలేదు"
+    },
+    "unknown_action": {
+      "message": "తెలియని చర్య"
+    },
+    "read_failed": {
+      "message": "చదవడం విఫలమైంది: {err}"
+    },
+    "invalid_params": {
+      "message": "చెల్లని పారామితులు"
+    },
+    "name_exists": {
+      "message": "అదే పేరుతో ఒక అంశం ఇప్పటికే ఉంది"
+    },
+    "create_success": {
+      "message": "విజయవంతంగా సృష్టించబడింది"
+    },
+    "cannot_overwrite_root": {
+      "message": "కాన్ఫిగరేషన్ రూట్ డైరెక్టరీని ఓవర్‍రైట్ చేయలేకపోతాం"
+    },
+    "operation_success": {
+      "message": "చర్య విజయవంతమైంది"
+    },
+    "operation_failed": {
+      "message": "చర్య విఫలమైంది: {err}"
+    },
+    "no_file_received": {
+      "message": "ఫైల్ అందలేదు"
+    },
+    "upload_success": {
+      "message": "విజయవంతంగా అప్‍లోడ్ అయింది"
+    },
+    "upload_failed": {
+      "message": "అప్‍లోడ్ విఫలమైంది: {err}"
+    },
+    "save_success": {
+      "message": "విజయవంతంగా భద్రపరచబడింది"
+    },
+    "save_failed": {
+      "message": "భద్రపరచడం విఫలమైంది: {err}"
+    },
+    "cannot_delete_root": {
+      "message": "కాన్ఫిగరేషన్ రూట్ డైరెక్టరీని తొలగించలేకపోతాం"
+    },
+    "delete_success": {
+      "message": "విజయవంతంగా తొలగించబడింది"
+    },
+    "delete_failed": {
+      "message": "తొలగించడం విఫలమైంది: {err}"
+    }
+  },
+  "common": {
+    "title": "ఫైల్ ఎక్స్‍ప్లోరర్",
+    "file": "ఫైల్",
+    "folder": "ఫోల్డర్",
+    "files": "ఫైల్స్",
+    "ha_root": "HA",
+    "home": "HA",
+    "up": "తల ఫోల్డర్",
+    "refresh": "రిఫ్రెష్",
+    "grid_view": "టైల్స్",
+    "list_view": "జాబితా",
+    "filter_placeholder": "పేరు ప్రకారం ఫిల్టర్ చేయండి",
+    "search_placeholder": "ఫైల్స్ వెతకండి",
+    "clear_search": "వెతుకుదల తీసేయండి",
+    "show_hide_sidebar": "Home Assistant సైడ్‍బార్ చూపించు/దాచు",
+    "hint_touch": "ఎడిట్ చేయడానికి, ప్రివ్యూ చూడటానికి, డౌన్‍లోడ్ చేయడానికి, పేరు మార్చడానికి లేదా తొలగించడానికి ఫైల్ మెనూ తెరవండి.",
+    "more_options": "మరిన్ని ఎంపికలు",
+    "loading": "లోడ్ అవుతోంది…",
+    "load_failed": "ఈ ఫోల్డర్‍ను లోడ్ చేయలేకపోయింది",
+    "retry": "మళ్లీ ప్రయత్నించండి",
+    "no_results": "సరిపోలే అంశాలు లేవు",
+    "view_options": "వీక్షణ ఎంపికలు",
+    "show_size": "ఫైల్ పరిమాణం చూపించు",
+    "show_time": "మార్పు తేదీ చూపించు",
+    "drop_hint": "ఈ ఫోల్డర్‍లోకి అప్‍లోడ్ చేయడానికి వదలండి",
+    "confirm_upload": "అప్‍లోడ్ నిర్ధారించండి",
+    "queue_title": "అప్‍లోడ్ క్యూ ({count})",
+    "queue_added": "{added} జోడించబడ్డాయి, క్యూలో {total}",
+    "queue_folder_meta": "{files} ఫైల్స్ · {size}",
+    "queue_total": "{rows} అంశాలు · {size}",
+    "queue_upload": "అన్నీ అప్‍లోడ్ చేయండి",
+    "queue_clear": "తీసేయండి",
+    "queue_progress": "అప్‍లోడ్ అవుతోంది {done}/{total}",
+    "queue_open": "అప్‍లోడ్ క్యూ ({count})",
+    "folder_unreadable": "ఈ బ్రౌజర్ లాగిన ఫోల్డర్‍ను తెరవలేకపోయింది. ⋯ → ఫోల్డర్ అప్‍లోడ్ వాడండి.",
+    "folder_unreadable_some": "{count} చదవలేని ఫోల్డర్‍లు దాటవేయబడ్డాయి. ⋯ → ఫోల్డర్ అప్‍లోడ్ వాడండి.",
+    "remove": "తొలగించు",
+    "upload_target": "గమ్యస్థానం",
+    "upload": "అప్‍లోడ్",
+    "upload_total": "{total} ఫైల్స్ · {size}",
+    "empty_hint": "ఈ ఫోల్డర్‍లో ఫైల్స్ లేవు. సృష్టించడానికి లేదా అప్‍లోడ్ చేయడానికి పై బటన్లు వాడండి.",
+    "empty_files": "ఫైల్స్ లేవు",
+    "new_file": "కొత్త ఫైల్",
+    "new_folder": "కొత్త ఫోల్డర్",
+    "upload_files": "ఫైల్స్ అప్‍లోడ్ చేయండి",
+    "upload_folder": "ఫోల్డర్ అప్‍లోడ్ చేయండి",
+    "download_folder": "ఫోల్డర్ డౌన్‍లోడ్ చేయండి",
+    "rename_folder": "ఫోల్డర్ పేరు మార్చండి",
+    "delete_folder": "ఫోల్డర్ తొలగించండి",
+    "open": "తెరవండి",
+    "save": "భద్రపరచండి",
+    "format": "ఫార్మాట్ చేయండి",
+    "format_done": "ఫార్మాట్ అయింది",
+    "format_no_change": "ఇప్పటికే సరిగ్గా ఉంది",
+    "format_unsupported": "ఈ ఫైల్ రకానికి ఫార్మాటర్ లేదు",
+    "lint_ok": "సింటాక్స్ బాగుంది",
+    "lint_py_ok": "ఖాళీలు బాగున్నాయి",
+    "lint_issues_one": "{count} సూచన",
+    "lint_issues_other": "{count} సూచనలు",
+    "lint_line": "లైన్ {line}: {message}",
+    "lint_syntax": "చెల్లదు: {message}",
+    "lint_tab_indent": "ఇండెంట్ కోసం tab వాడారు (ఫార్మాటింగ్ దాన్ని ఖాళీలుగా మారుస్తుంది)",
+    "lint_trailing_space": "లైన్ చివరి ఖాళీలు",
+    "lint_quote": "మూయబడని ఉద్ధరణలు",
+    "lint_odd_indent": "{indent} ఇండెంట్ 2 కి గుణకం కాదు",
+    "lint_no_colon_space": "\"{key}:\" తర్వాత ఖాళీ లేదు",
+    "lint_duplicate_key": "డూప్లికేట్ కీ \"{key}\" (మొదట లైన్ {line} లో)",
+    "lint_final_newline": "ఫైల్ చివర కొత్త లైన్ లేదు",
+    "lint_mixed_indent": "ఇండెంట్‍లో tab లు, ఖాళీలు కలిసిపోయాయి (ఫార్మాటింగ్ వాటిని మార్చదు)",
+    "cancel": "రద్దు చేయండి",
+    "confirm": "నిర్ధారించండి",
+    "close": "మూయండి",
+    "rename": "పేరు మార్చండి",
+    "delete": "తొలగించండి",
+    "edit": "ఎడిట్ చేయండి",
+    "download": "డౌన్‍లోడ్ చేయండి",
+    "preview": "ప్రివ్యూ",
+    "preview_fit": "విండోకు సరిపోల్చండి",
+    "preview_actual": "నిజమైన పరిమాణం",
+    "preview_open": "కొత్త ట్యాబ్‍లో తెరవండి",
+    "preview_prev": "మునుపటి చిత్రం",
+    "preview_next": "తర్వాతి చిత్రం",
+    "preview_loading": "చిత్రం లోడ్ అవుతోంది…",
+    "preview_failed": "ఈ ఫైల్‍ను తెరవలేకపోయింది",
+    "preview_play": "ప్లే చేయండి",
+    "current_name": "ప్రస్తుత పేరు",
+    "info": "సమాచారం",
+    "info_title": "అంశం సమాచారం",
+    "info_type": "రకం",
+    "info_size": "ఉపయోగించిన స్థలం",
+    "info_contents": "కంటెంట్",
+    "info_files": "ఫైల్స్",
+    "info_folders": "ఫోల్డర్‍లు",
+    "info_created": "సృష్టించబడింది",
+    "info_modified": "మార్చబడింది",
+    "info_accessed": "తెరవబడింది",
+    "info_permission": "అనుమతులు",
+    "info_path": "స్థానం",
+    "info_unknown": "తెలియదు",
+    "info_loading": "వివరాలు చదువుతోంది…",
+    "read_only": "చదవడమే",
+    "read_write": "చదవడం/రాయడం",
+    "overwrite_hint": "గమనిక: అదే పేరున్న ఫైల్స్ ఓవర్‍రైట్ అవుతాయి.",
+    "unsupported_edit": "ఈ ఫైల్ ఫార్మాట్‍ను టెక్స్ట్‍గా ఎడిట్ చేయలేకపోతాం.",
+    "saved": "భద్రపరచబడింది",
+    "saved_error": "భద్రపరచడం విఫలమైంది",
+    "request_failed": "అభ్యర్థన విఫలమైంది",
+    "no_files": "ముందు ఫైల్స్ ఎంచుకోండి",
+    "version": "వెర్షన్",
+    "author": "రచయిత",
+    "link": "ప్రాజెక్ట్ లింక్",
+    "unsaved": "భద్రపరచని మార్పులున్నాయి. వాటిని తీసేయాలా?",
+    "new_name": "కొత్త {type} పేరు",
+    "upload_success": "{total} ఫైల్స్‍లో {success} అప్‍లోడ్ అయ్యాయి",
+    "download_confirm": "\"{name}\" డౌన్‍లోడ్ చేయాలా?",
+    "download_confirm_folder": "\"{name}\" డౌన్‍లోడ్ చేయాలా? ముందు zip లో ప్యాక్ అవుతుంది.",
+    "delete_confirm": "\"{name}\" తొలగించాలా? దీన్ని వెనక్కి తీసుకోలేకపోతాం.",
+    "items": "{count} ఫైల్స్"
+  }
+}
