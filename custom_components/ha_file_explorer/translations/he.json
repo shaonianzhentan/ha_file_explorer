@@ -14,6 +14,23 @@
       "single_instance_allowed": "מותר מופע אחד בלבד."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "אפשרויות",
+        "description": "הגדרת מגבלת הגודל המשותפת להעלאה, הורדה ותצוגה מקדימה של מדיה.",
+        "data": {
+          "max_file_size": "גודל קובץ מרבי (MB)"
+        },
+        "data_description": {
+          "max_file_size": "משמש להעלאה, הורדה ולתצוגה מקדימה של תמונות, וידאו ושמע. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "יש להזין ערך בין 1 ל-4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "נדרשות הרשאות מנהל"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "לא ניתן להציג תצוגה מקדימה של תבנית קובץ זו באינטרנט"
-    },
-    "video_too_large": {
-      "message": "הווידאו חורג מ-100 MB, הורידו אותו לנגינה"
-    },
-    "image_too_large": {
-      "message": "התמונה חורגת מ-32 MB, הורידו אותה לצפייה"
     },
     "invalid_domain": {
       "message": "תחום אינטגרציה לא תקין"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "המחיקה נכשלה: {err}"
+    },
+    "file_too_large": {
+      "message": "הקובץ גדול מ-{limit}. יש להוריד אותו כדי לפתוח אותו מקומית."
     }
   },
   "common": {

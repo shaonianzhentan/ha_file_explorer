@@ -14,6 +14,23 @@
       "single_instance_allowed": "صرف ایک مثال کی اجازت ہے۔"
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "اختیارات",
+        "description": "اپ لوڈ، ڈاؤن لوڈ اور میڈیا پیش نظارے کے لیے مشترکہ سائز کی حد مقرر کریں۔",
+        "data": {
+          "max_file_size": "زیادہ سے زیادہ فائل سائز (MB)"
+        },
+        "data_description": {
+          "max_file_size": "اپ لوڈ، ڈاؤن لوڈ اور تصویر، ویڈیو و آڈیو پیش نظارے پر لاگو ہوتا ہے۔ 1–4096 MB۔"
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "1 سے 4096 MB کے درمیان قدر درج کریں۔"
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "ایڈمنسٹریٹر کی اجازت درکار ہے"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "اس فائل فارمیٹ کو آن لائن نہیں دیکھا جا سکتا"
-    },
-    "video_too_large": {
-      "message": "ویڈیو 100 MB سے زیادہ ہے، چلانے کے لیے ڈاؤن لوڈ کریں"
-    },
-    "image_too_large": {
-      "message": "تصویر 32 MB سے زیادہ ہے، دیکھنے کے لیے ڈاؤن لوڈ کریں"
     },
     "invalid_domain": {
       "message": "غلط انٹیگریشن ڈومین"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "حذف کرنا ناکام: {err}"
+    },
+    "file_too_large": {
+      "message": "فائل {limit} سے بڑی ہے۔ مقامی طور پر کھولنے کے لیے ڈاؤن لوڈ کریں۔"
     }
   },
   "common": {

@@ -14,6 +14,23 @@
       "single_instance_allowed": "Slegs een instansie toegelaat."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opsies",
+        "description": "Stel die groottelimiet vir oplaai, aflaai en media-voorskoue.",
+        "data": {
+          "max_file_size": "Maksimum lêergrootte (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Gebruik vir oplaai, aflaai en voorskoue van beelde, video's en klank. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Voer 'n waarde tussen 1 en 4096 MB in."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Administrateurtoestemming vereis"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Hierdie lêerformaat kan nie aanlyn voorbeskou word nie"
-    },
-    "video_too_large": {
-      "message": "Video oorskry 100 MB, laai dit af om te speel"
-    },
-    "image_too_large": {
-      "message": "Beeld oorskry 32 MB, laai dit af om te besigtig"
     },
     "invalid_domain": {
       "message": "Ongeldige integrasiedomein"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Skrap het misluk: {err}"
+    },
+    "file_too_large": {
+      "message": "Die lêer is groter as {limit}. Laai dit af om dit plaaslik oop te maak."
     }
   },
   "common": {

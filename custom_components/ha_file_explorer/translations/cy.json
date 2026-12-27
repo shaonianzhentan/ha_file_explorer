@@ -14,6 +14,23 @@
       "single_instance_allowed": "Dim ond un enghraifft a ganiateir."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opsiynau",
+        "description": "Gosodwch y terfyn maint a rennir gan lwytho i fyny, llwytho i lawr a rhagolygon cyfryngau.",
+        "data": {
+          "max_file_size": "Maint uchaf y ffeil (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Defnyddir ar gyfer llwytho i fyny, llwytho i lawr a rhagolygon delweddau, fideos ac sain. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Rhowch werth rhwng 1 a 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Angen caniatâd gweinyddwr"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Ni ellir rhagolwg y fformat ffeil hwn ar-lein"
-    },
-    "video_too_large": {
-      "message": "Mae'r fideo dros 100 MB, lawrlwythwch ef i'w chwarae"
-    },
-    "image_too_large": {
-      "message": "Mae'r ddelwedd dros 32 MB, lawrlwythwch hi i'w gweld"
     },
     "invalid_domain": {
       "message": "Parth integreiddio annilys"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Methodd dileu: {err}"
+    },
+    "file_too_large": {
+      "message": "Mae'r ffeil yn fwy na {limit}. Llwythwch hi i lawr i'w hagor yn lleol."
     }
   },
   "common": {

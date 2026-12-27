@@ -14,6 +14,23 @@
       "single_instance_allowed": "Endast en instans tillåten."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Alternativ",
+        "description": "Ange storleksgränsen som delas av uppladdning, nedladdning och medieförhandsvisning.",
+        "data": {
+          "max_file_size": "Maximal filstorlek (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Används för uppladdning, nedladdning och förhandsvisning av bilder, videor och ljud. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Ange ett värde mellan 1 och 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Administratörbehörigheter krävs"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Det här filformatet kan inte förhandsgranskas online"
-    },
-    "video_too_large": {
-      "message": "Videon överstiger 100 MB, ladda ner den för att spela upp"
-    },
-    "image_too_large": {
-      "message": "Bilden överstiger 32 MB, ladda ner den för att visa"
     },
     "invalid_domain": {
       "message": "Ogiltig integrationsdomän"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Borttagning misslyckades: {err}"
+    },
+    "file_too_large": {
+      "message": "Filen överskrider {limit}. Ladda ner den för att öppna den lokalt."
     }
   },
   "common": {

@@ -14,6 +14,23 @@
       "single_instance_allowed": "Este permisă o singură instanță."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opțiuni",
+        "description": "Setează limita de dimensiune comună pentru încărcare, descărcare și previzualizare.",
+        "data": {
+          "max_file_size": "Dimensiune maximă a fișierului (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Se aplică la încărcare, descărcare și previzualizarea imaginilor, videoclipurilor și sunetului. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Introduceți o valoare între 1 și 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Sunt necesare permisiuni de administrator"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Acest format de fișier nu poate fi previzualizat online"
-    },
-    "video_too_large": {
-      "message": "Video-ul depășește 100 MB, descărcați-l pentru a-l reda"
-    },
-    "image_too_large": {
-      "message": "Imaginea depășește 32 MB, descărcați-o pentru a o vedea"
     },
     "invalid_domain": {
       "message": "Domeniu de integrare nevalid"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Ștergerea a eșuat: {err}"
+    },
+    "file_too_large": {
+      "message": "Fișierul depășește {limit}. Descărcați-l pentru a-l deschide local."
     }
   },
   "common": {

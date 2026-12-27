@@ -14,6 +14,23 @@
       "single_instance_allowed": "Nur eine Instanz erlaubt."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Optionen",
+        "description": "Legt die Größenobergrenze für Upload, Download und Medienvorschau fest.",
+        "data": {
+          "max_file_size": "Maximale Dateigröße (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Gilt für Upload, Download sowie Bild-, Video- und Audiovorschau. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Gib einen Wert zwischen 1 und 4096 MB ein."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Administratorberechtigung erforderlich"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Dieses Dateiformat kann nicht online angezeigt werden"
-    },
-    "video_too_large": {
-      "message": "Video über 100 MB, bitte herunterladen zum Abspielen"
-    },
-    "image_too_large": {
-      "message": "Bild über 32 MB, bitte herunterladen zum Anzeigen"
     },
     "invalid_domain": {
       "message": "Ungültige Integrationsdomäne"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Löschen fehlgeschlagen: {err}"
+    },
+    "file_too_large": {
+      "message": "Die Datei überschreitet {limit}. Lade sie herunter, um sie lokal zu öffnen."
     }
   },
   "common": {

@@ -14,6 +14,23 @@
       "single_instance_allowed": "Hanya satu instance yang diizinkan."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opsi",
+        "description": "Atur batas ukuran bersama untuk unggah, unduh, dan pratinjau media.",
+        "data": {
+          "max_file_size": "Ukuran file maksimum (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Digunakan untuk unggah, unduh, dan pratinjau gambar, video, serta audio. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Masukkan nilai antara 1 dan 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Izin administrator diperlukan"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Jenis berkas ini tidak dapat dilihat daring"
-    },
-    "video_too_large": {
-      "message": "Video melebihi 100 MB, unduh untuk memutarnya"
-    },
-    "image_too_large": {
-      "message": "Gambar melebihi 32 MB, unduh untuk melihatnya"
     },
     "invalid_domain": {
       "message": "Domain integrasi tidak valid"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Penghapusan gagal: {err}"
+    },
+    "file_too_large": {
+      "message": "File melebihi {limit}. Unduh untuk membukanya secara lokal."
     }
   },
   "common": {

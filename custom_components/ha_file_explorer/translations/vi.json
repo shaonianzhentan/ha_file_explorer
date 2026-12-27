@@ -14,6 +14,23 @@
       "single_instance_allowed": "Chỉ cho phép một phiên bản."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Tùy chọn",
+        "description": "Đặt giới hạn kích thước dùng chung cho tải lên, tải xuống và xem trước media.",
+        "data": {
+          "max_file_size": "Kích thước tệp tối đa (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Áp dụng cho tải lên, tải xuống và xem trước ảnh, video và âm thanh. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Nhập giá trị từ 1 đến 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Cần quyền quản trị viên"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Không thể xem trước định dạng tệp này trực tuyến"
-    },
-    "video_too_large": {
-      "message": "Video vượt quá 100 MB, hãy tải xuống để phát"
-    },
-    "image_too_large": {
-      "message": "Hình ảnh vượt quá 32 MB, hãy tải xuống để xem"
     },
     "invalid_domain": {
       "message": "Miền tích hợp không hợp lệ"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Xóa thất bại: {err}"
+    },
+    "file_too_large": {
+      "message": "Tệp vượt quá {limit}. Hãy tải xuống để mở cục bộ."
     }
   },
   "common": {

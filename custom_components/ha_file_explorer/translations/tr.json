@@ -14,6 +14,23 @@
       "single_instance_allowed": "Yalnızca bir örnekye izin verilir."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Seçenekler",
+        "description": "Yükleme, indirme ve medya önizlemesi için ortak boyut sınırını ayarlayın.",
+        "data": {
+          "max_file_size": "Maksimum dosya boyutu (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Yükleme, indirme ve görsel, video ve ses önizlemeleri için kullanılır. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "1 ile 4096 MB arasında bir değer girin."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Yönetici izni gerekli"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Bu dosya biçimi çevrimiçi önizlenemez"
-    },
-    "video_too_large": {
-      "message": "Video 100 MB'ı aşıyor, oynatmak için indirin"
-    },
-    "image_too_large": {
-      "message": "Görsel 32 MB'ı aşıyor, görmek için indirin"
     },
     "invalid_domain": {
       "message": "Geçersiz entegrasyon alan adı"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Silme başarısız: {err}"
+    },
+    "file_too_large": {
+      "message": "Dosya {limit} sınırını aşıyor. Yerel olarak açmak için indirin."
     }
   },
   "common": {

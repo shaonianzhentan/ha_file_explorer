@@ -14,6 +14,23 @@
       "single_instance_allowed": "Atļauts tikai viens gadījums."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcijas",
+        "description": "Iestatiet augšupielādes, lejupielādes un mediju priekšskatījuma kopējo izmēra ierobežojumu.",
+        "data": {
+          "max_file_size": "Maksimālais faila izmērs (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Attiecas uz augšupielādi, lejupielādi un attēlu, video un audio priekšskatījumu. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Ievadiet vērtību no 1 līdz 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Nepieciešamas administratora atļaujas"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Šo faila formātu nevar skatīt tiešsaistē"
-    },
-    "video_too_large": {
-      "message": "Video pārsniedz 100 MB, lejupielādējiet to"
-    },
-    "image_too_large": {
-      "message": "Attēls pārsniedz 32 MB, lejupielādējiet to"
     },
     "invalid_domain": {
       "message": "Nederīgs integrācijas domēns"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Izdzēšana neizdevās: {err}"
+    },
+    "file_too_large": {
+      "message": "Fails pārsniedz {limit}. Lejupielādējiet to, lai atvērtu lokāli."
     }
   },
   "common": {

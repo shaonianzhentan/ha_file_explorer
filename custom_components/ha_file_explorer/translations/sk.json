@@ -14,6 +14,23 @@
       "single_instance_allowed": "Povolená je iba jedna inštancia."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Možnosti",
+        "description": "Nastavte limit veľkosti pre nahrávanie, sťahovanie a náhľad médií.",
+        "data": {
+          "max_file_size": "Maximálna veľkosť súboru (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Používa sa pri nahrávaní, sťahovaní a náhľadoch obrázkov, videí a zvuku. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Zadajte hodnotu medzi 1 a 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Vyžadujú sa oprávnenia správcu"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Tento formát súboru nie je možné zobraziť online"
-    },
-    "video_too_large": {
-      "message": "Video presahuje 100 MB, stiahnite ho na prehranie"
-    },
-    "image_too_large": {
-      "message": "Obrázok presahuje 32 MB, stiahnite ho na zobrazenie"
     },
     "invalid_domain": {
       "message": "Neplatná doména integrácie"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Odstraňovanie zlyhalo: {err}"
+    },
+    "file_too_large": {
+      "message": "Súbor presahuje {limit}. Stiahnite ho a otvorte lokálne."
     }
   },
   "common": {

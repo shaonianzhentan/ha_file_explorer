@@ -14,6 +14,23 @@
       "single_instance_allowed": "僅允許單一設定。"
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "選項",
+        "description": "設定上傳、下載與媒體預覽共用的檔案大小上限。",
+        "data": {
+          "max_file_size": "最大檔案大小（MB）"
+        },
+        "data_description": {
+          "max_file_size": "上傳、下載以及圖片、影片、音訊預覽都使用此上限，可填 1–4096 MB。"
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "請輸入 1 到 4096 之間的數值。"
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "需要管理員權限"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "該檔案格式不支援線上預覽"
-    },
-    "video_too_large": {
-      "message": "影片超過 100 MB，請下載後播放"
-    },
-    "image_too_large": {
-      "message": "圖片超過 32 MB，請下載後查看"
     },
     "invalid_domain": {
       "message": "網域不合法"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "刪除失敗：{err}"
+    },
+    "file_too_large": {
+      "message": "檔案超過 {limit}，請下載到本機開啟。"
     }
   },
   "common": {

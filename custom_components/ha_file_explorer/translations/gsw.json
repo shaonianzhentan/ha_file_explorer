@@ -14,6 +14,23 @@
       "single_instance_allowed": "Nur eini Instanz erlaubt."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Optione",
+        "description": "Setzt di Grössilimite für Ufelade, Abelade und Medie-Vorschau.",
+        "data": {
+          "max_file_size": "Maximali Dateigrössi (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Gilt für Ufelade, Abelade und Vorschau vo Bilder, Videos und Ton. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Gib en Wärt zwüsche 1 und 4096 MB ii."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Admin-Berechtigung nötig"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Dä Dateityp chönne nid online aagluegt wärde"
-    },
-    "video_too_large": {
-      "message": "S Video isch über 100 MB, lad es ab zum Abspile"
-    },
-    "image_too_large": {
-      "message": "S Bild isch über 32 MB, lad es ab zum Aaluege"
     },
     "invalid_domain": {
       "message": "Ungültigi Integrations-Domain"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Lösche fehlgschlage: {err}"
+    },
+    "file_too_large": {
+      "message": "D Datei isch grösser als {limit}. Lad si abe, zum si lokal ufzmache."
     }
   },
   "common": {

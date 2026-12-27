@@ -14,6 +14,23 @@
       "single_instance_allowed": "Csak egy példány engedélyezett."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Beállítások",
+        "description": "A feltöltés, letöltés és médiaelőnézet közös mérethatárának beállítása.",
+        "data": {
+          "max_file_size": "Maximális fájlméret (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Feltöltéshez, letöltéshez, valamint kép-, videó- és hangelőnézethez. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Adjon meg 1 és 4096 MB közötti értéket."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Rendszergazdai jogosultság szükséges"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Ez a fájlformátum nem tekinthető meg online"
-    },
-    "video_too_large": {
-      "message": "A videó meghaladja a 100 MB-ot, töltse le a lejátszáshoz"
-    },
-    "image_too_large": {
-      "message": "A kép meghaladja a 32 MB-ot, töltse le a megtekintéshez"
     },
     "invalid_domain": {
       "message": "Érvénytelen integrációs domén"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "A törlés sikertelen: {err}"
+    },
+    "file_too_large": {
+      "message": "A fájl meghaladja a(z) {limit} értéket. Töltse le a helyi megnyitáshoz."
     }
   },
   "common": {

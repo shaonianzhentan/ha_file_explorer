@@ -14,6 +14,23 @@
       "single_instance_allowed": "Lejohet vetëm një rast."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opsionet",
+        "description": "Vendos kufirin e madhësisë për ngarkim, shkarkim dhe parapamje mediash.",
+        "data": {
+          "max_file_size": "Madhësia maksimale e skedarit (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Përdoret për ngarkim, shkarkim dhe parapamje të imazheve, videove dhe audios. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Futni një vlerë midis 1 dhe 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Kërkohen leje administratori"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Ky format skedari nuk mund të shikohet online"
-    },
-    "video_too_large": {
-      "message": "Videoja kalon 100 MB, shkarkojeni për ta luajtur"
-    },
-    "image_too_large": {
-      "message": "Imazhi kalon 32 MB, shkarkojeni për ta parë"
     },
     "invalid_domain": {
       "message": "Domain i pavlefshëm i integrimit"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Fshirja dështoi: {err}"
+    },
+    "file_too_large": {
+      "message": "Skedari tejkalon {limit}. Shkarkojeni për ta hapur lokalisht."
     }
   },
   "common": {

@@ -14,6 +14,23 @@
       "single_instance_allowed": "Leidžiamas tik vienas egzempliorius."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Parinktys",
+        "description": "Nustatykite bendrą įkėlimo, atsisiuntimo ir medijos peržiūros dydžio limitą.",
+        "data": {
+          "max_file_size": "Maksimalus failo dydis (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Naudojama įkeliant, atsisiunčiant bei peržiūrint vaizdus, vaizdo įrašus ir garsą. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Įveskite reikšmę nuo 1 iki 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Reikalingos administratoriaus teisės"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Šio failo formato negalima peržiūrėti internete"
-    },
-    "video_too_large": {
-      "message": "Vaizdo įrašas didesnis nei 100 MB, atsisiųskite jį"
-    },
-    "image_too_large": {
-      "message": "Vaizdas didesnis nei 32 MB, atsisiųskite jį"
     },
     "invalid_domain": {
       "message": "Neteisingas integracijos domenas"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Ištrynimas nepavyko: {err}"
+    },
+    "file_too_large": {
+      "message": "Failas viršija {limit}. Atsisiųskite, kad atidarytumėte vietoje."
     }
   },
   "common": {

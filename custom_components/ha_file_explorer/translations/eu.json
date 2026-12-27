@@ -14,6 +14,23 @@
       "single_instance_allowed": "Instantzia bakarra onartzen da."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Aukerak",
+        "description": "Ezarri igotze, deskarga eta multimedia aurrebistek partekatzen duten tamainaren muga.",
+        "data": {
+          "max_file_size": "Fitxategiaren gehieneko tamaina (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Igotzeko, deskargatzeko eta irudi, bideo eta audio aurrebistetarako erabiltzen da. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Sartu 1 eta 4096 MB arteko balio bat."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Administratzaile-baimena behar da"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Fitxategi-formatu hau ezin da linean aurreikusi"
-    },
-    "video_too_large": {
-      "message": "Bideoak 100 MB gainditzen ditu, deskargatu erreproduzitzeko"
-    },
-    "image_too_large": {
-      "message": "Irudiak 32 MB gainditzen ditu, deskargatu ikusteko"
     },
     "invalid_domain": {
       "message": "Integrazio-domeinu baliogabea"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Ezabaketak huts egin du: {err}"
+    },
+    "file_too_large": {
+      "message": "Fitxategiak {limit} gainditzen du. Deskargatu bertan irekitzeko."
     }
   },
   "common": {

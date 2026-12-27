@@ -14,6 +14,23 @@
       "single_instance_allowed": "仅允许单个配置."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "选项",
+        "description": "设置上传、下载和媒体预览共用的文件大小上限。",
+        "data": {
+          "max_file_size": "最大文件大小（MB）"
+        },
+        "data_description": {
+          "max_file_size": "上传、下载以及图片、视频、音频预览都使用此上限，可填 1–4096 MB。"
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "请输入 1 到 4096 之间的数值。"
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "需要管理员权限"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "该文件格式不支持在线预览"
-    },
-    "video_too_large": {
-      "message": "视频超过 100 MB，请下载后播放"
-    },
-    "image_too_large": {
-      "message": "图片超过 32 MB，请下载后查看"
     },
     "invalid_domain": {
       "message": "域名不合法"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "删除失败：{err}"
+    },
+    "file_too_large": {
+      "message": "文件超过 {limit}，请下载到本地打开。"
     }
   },
   "common": {

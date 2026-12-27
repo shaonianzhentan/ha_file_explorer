@@ -14,6 +14,23 @@
       "single_instance_allowed": "Ceadaítear sampla amháin amháin."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Roghanna",
+        "description": "Socraigh an teorainn mhéide a roinntear idir uaslódáil, íoslódáil agus réamhamhairc meán.",
+        "data": {
+          "max_file_size": "Uasmhéid comhaid (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Úsáidtear é le haghaidh uaslódála, íoslódála agus réamhamharc ar íomhánna, físeáin agus fuaime. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Cuir isteach luach idir 1 agus 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Teastaíonn cead riaracháin"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Ní féidir réamhamharc a dhéanamh ar an bhformáid comhaid seo ar líne"
-    },
-    "video_too_large": {
-      "message": "Tá an físeán os cionn 100 MB, íoslódáil chun é a sheinm"
-    },
-    "image_too_large": {
-      "message": "Tá an íomhá os cionn 32 MB, íoslódáil chun í a fheiceáil"
     },
     "invalid_domain": {
       "message": "Fearann comhtháthaithe neamhbhailí"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Theip ar scriosadh: {err}"
+    },
+    "file_too_large": {
+      "message": "Tá an comhad níos mó ná {limit}. Íoslódáil é chun é a oscailt go háitiúil."
     }
   },
   "common": {

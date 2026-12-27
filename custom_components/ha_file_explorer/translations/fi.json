@@ -14,6 +14,23 @@
       "single_instance_allowed": "Vain yksi instanssi sallitaan."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Asetukset",
+        "description": "Aseta latauksen, lataamisen ja mediasisällön esikatselun yhteinen kokoraja.",
+        "data": {
+          "max_file_size": "Tiedoston enimmäiskoko (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Käytetään latauksessa, lataamisessa sekä kuvien, videoiden ja äänen esikatselussa. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Anna arvo väliltä 1–4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Järjestelmänvalvojan oikeudet vaaditaan"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Tätä tiedostomuotoa ei voi esikatsella verkossa"
-    },
-    "video_too_large": {
-      "message": "Video ylittää 100 MB, lataa se toistaaksesi"
-    },
-    "image_too_large": {
-      "message": "Kuva ylittää 32 MB, lataa se nähdäksesi"
     },
     "invalid_domain": {
       "message": "Virheellinen integraatiotunniste"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Poistaminen epäonnistui: {err}"
+    },
+    "file_too_large": {
+      "message": "Tiedosto ylittää {limit}. Lataa se avataksesi sen paikallisesti."
     }
   },
   "common": {

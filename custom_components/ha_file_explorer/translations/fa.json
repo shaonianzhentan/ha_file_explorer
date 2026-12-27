@@ -14,6 +14,23 @@
       "single_instance_allowed": "تنها یک نمونه مجاز است."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "گزینه‌ها",
+        "description": "حد حجم مشترک بارگذاری، بارگیری و پیش‌نمایش رسانه را تعیین کنید.",
+        "data": {
+          "max_file_size": "حداکثر اندازه فایل (MB)"
+        },
+        "data_description": {
+          "max_file_size": "برای بارگذاری، بارگیری و پیش‌نمایش تصویر، ویدیو و صدا استفاده می‌شود. ۱–۴۰۹۶ MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "مقداری بین ۱ تا ۴۰۹۶ MB وارد کنید."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "مجوز سرپرست لازم است"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "نمایش آنلاین این نوع فایل ممکن نیست"
-    },
-    "video_too_large": {
-      "message": "ویدیو بیش از 100 MB است، برای پخش بارگیری کنید"
-    },
-    "image_too_large": {
-      "message": "تصویر بیش از 32 MB است، برای مشاهده بارگیری کنید"
     },
     "invalid_domain": {
       "message": "دامنه یکپارچگی نامعتبر"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "حذف ناموفق: {err}"
+    },
+    "file_too_large": {
+      "message": "حجم فایل از {limit} بیشتر است. برای باز کردن آن به‌صورت محلی دانلود کنید."
     }
   },
   "common": {

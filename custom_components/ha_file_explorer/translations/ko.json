@@ -14,6 +14,23 @@
       "single_instance_allowed": "인스턴스는 하나만 허용됩니다."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "옵션",
+        "description": "업로드, 다운로드, 미디어 미리보기에 공통으로 적용할 크기 상한을 설정합니다.",
+        "data": {
+          "max_file_size": "최대 파일 크기(MB)"
+        },
+        "data_description": {
+          "max_file_size": "업로드, 다운로드, 이미지·동영상·오디오 미리보기에 적용됩니다. 1~4096MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "1~4096MB 사이의 값을 입력하세요."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "관리자 권한이 필요합니다"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "이 파일 형식은 온라인으로 미리 볼 수 없습니다"
-    },
-    "video_too_large": {
-      "message": "동영상이 100MB를 초과합니다. 다운로드하여 재생하세요"
-    },
-    "image_too_large": {
-      "message": "이미지가 32MB를 초과합니다. 다운로드하여 보세요"
     },
     "invalid_domain": {
       "message": "유효하지 않은 통합 도메인입니다"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "삭제 실패: {err}"
+    },
+    "file_too_large": {
+      "message": "파일이 {limit}을(를) 초과합니다. 로컬에서 열려면 다운로드하세요."
     }
   },
   "common": {

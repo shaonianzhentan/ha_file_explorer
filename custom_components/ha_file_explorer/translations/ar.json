@@ -14,6 +14,23 @@
       "single_instance_allowed": "يُسمح بنسخة واحدة فقط."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "الخيارات",
+        "description": "حدّد الحد الأقصى للحجم المشترك بين الرفع والتنزيل ومعاينات الوسائط.",
+        "data": {
+          "max_file_size": "أقصى حجم للملف (ميغابايت)"
+        },
+        "data_description": {
+          "max_file_size": "يُستخدم للرفع والتنزيل ومعاينة الصور والفيديو والصوت. 1–4096 ميغابايت."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "أدخل قيمة بين 1 و4096 ميغابايت."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "مطلوب إذن المسؤول"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "لا يمكن معاينة هذا النوع من الملفات عبر الإنترنت"
-    },
-    "video_too_large": {
-      "message": "حجم الفيديو يتجاوز 100 MB، يرجى تنزيله لتشغيله"
-    },
-    "image_too_large": {
-      "message": "حجم الصورة يتجاوز 32 MB، يرجى تنزيلها لعرضها"
     },
     "invalid_domain": {
       "message": "نطاق التكامل غير صالح"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "فشل الحذف: {err}"
+    },
+    "file_too_large": {
+      "message": "حجم الملف يتجاوز {limit}. نزّله لفتحه محليًا."
     }
   },
   "common": {

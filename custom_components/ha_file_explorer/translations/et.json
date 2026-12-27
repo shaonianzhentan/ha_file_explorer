@@ -14,6 +14,23 @@
       "single_instance_allowed": "Lubatud on ainult üks eksemplar."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Valikud",
+        "description": "Määra üleslaadimisel, allalaadimisel ja meedia eelvaates kasutatav suuruse ülempiir.",
+        "data": {
+          "max_file_size": "Faili maksimaalne suurus (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Kasutatakse üles- ja allalaadimisel ning piltide, videote ja heli eelvaates. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Sisesta väärtus vahemikus 1–4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Administraatoriõigused on nõutavad"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Selle failivormingu eelvaade pole võrgus võimalik"
-    },
-    "video_too_large": {
-      "message": "Video ületab 100 MB, laadige alla esitamiseks"
-    },
-    "image_too_large": {
-      "message": "Pilt ületab 32 MB, laadige alla vaatamiseks"
     },
     "invalid_domain": {
       "message": "Vigane integratsioonidomeen"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Kustutamine ebaõnnestus: {err}"
+    },
+    "file_too_large": {
+      "message": "Fail ületab {limit}. Laadi see alla, et seda kohapeal avada."
     }
   },
   "common": {

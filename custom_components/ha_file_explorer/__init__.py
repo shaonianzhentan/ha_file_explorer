@@ -18,7 +18,7 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers import config_validation as cv
 from homeassistant.helpers.typing import ConfigType
 
-from .http_api import MAX_UPLOAD_SIZE, HttpApi
+from .http_api import DEFAULT_MAX_FILE_SIZE, RUNTIME_KEY, HttpApi
 from .manifest import manifest
 
 DOMAIN = manifest.domain
@@ -49,14 +49,38 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
         [StaticPathConfig(STATIC_URL_PATH, str(WWW_DIR), True)]
     )
     hass.http.register_view(HttpApi)
-    # aiohttp copies this limit into every new request; HA defaults to 16 MB.
-    hass.http.app._client_max_size = MAX_UPLOAD_SIZE
     hass.data[HTTP_READY_KEY] = True
     return True
 
 
+def _max_file_size_bytes(entry: ConfigEntry) -> int:
+    """The configured ceiling in bytes; the options page stores megabytes."""
+    try:
+        megabytes = int(
+            entry.options.get(
+                "max_file_size", DEFAULT_MAX_FILE_SIZE // (1024 * 1024)
+            )
+        )
+    except (TypeError, ValueError):
+        return DEFAULT_MAX_FILE_SIZE
+    return max(megabytes, 1) * 1024 * 1024
+
+
+async def _async_options_updated(hass: HomeAssistant, entry: ConfigEntry) -> None:
+    """Apply a settings change without waiting for a restart."""
+    await hass.config_entries.async_reload(entry.entry_id)
+
+
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     """Register the file explorer as a native HA custom panel."""
+    limit = _max_file_size_bytes(entry)
+    hass.data[RUNTIME_KEY] = {"max_file_size": limit}
+    # aiohttp copies this limit into every new request; HA defaults to 16 MB.
+    # The upload handler also sets it per request, this keeps the app default in
+    # step so bodies are rejected before they reach the handler.
+    hass.http.app._client_max_size = limit
+    entry.async_on_unload(entry.add_update_listener(_async_options_updated))
+
     async_register_built_in_panel(
         hass,
         component_name="custom",
@@ -82,4 +106,5 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
 async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     """Remove the panel when the config entry is unloaded."""
     async_remove_panel(hass, DOMAIN)
+    hass.data.pop(RUNTIME_KEY, None)
     return True

@@ -14,6 +14,23 @@
       "single_instance_allowed": "インスタンスは 1 つだけ許可されます。"
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "オプション",
+        "description": "アップロード・ダウンロード・メディアプレビューで共通のサイズ上限を設定します。",
+        "data": {
+          "max_file_size": "最大ファイルサイズ（MB）"
+        },
+        "data_description": {
+          "max_file_size": "アップロード、ダウンロード、画像・動画・音声のプレビューに適用されます。1～4096 MB。"
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "1～4096 MB の値を入力してください。"
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "管理者権限が必要です"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "このファイル形式はオンラインでプレビューできません"
-    },
-    "video_too_large": {
-      "message": "動画が 100 MB を超えています。ダウンロードして再生してください"
-    },
-    "image_too_large": {
-      "message": "画像が 32 MB を超えています。ダウンロードして表示してください"
     },
     "invalid_domain": {
       "message": "無効な集成ドメインです"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "削除に失敗しました: {err}"
+    },
+    "file_too_large": {
+      "message": "ファイルが {limit} を超えています。ローカルで開くにはダウンロードしてください。"
     }
   },
   "common": {

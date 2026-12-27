@@ -14,6 +14,23 @@
       "single_instance_allowed": "केवल एक इंस्टेंस की अनुमति है।"
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "विकल्प",
+        "description": "अपलोड, डाउनलोड और मीडिया पूर्वावलोकन के लिए साझा आकार सीमा सेट करें।",
+        "data": {
+          "max_file_size": "अधिकतम फ़ाइल आकार (MB)"
+        },
+        "data_description": {
+          "max_file_size": "अपलोड, डाउनलोड और छवि, वीडियो व ऑडियो पूर्वावलोकन के लिए उपयोग होता है। 1–4096 MB।"
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "1 से 4096 MB के बीच मान दर्ज करें।"
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "प्रशासक की अनुमति आवश्यक"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "इस फ़ाइल प्रकार का ऑनलाइन पूर्वावलोकन नहीं किया जा सकता"
-    },
-    "video_too_large": {
-      "message": "वीडियो 100 MB से अधिक है, चलाने के लिए डाउनलोड करें"
-    },
-    "image_too_large": {
-      "message": "छवि 32 MB से अधिक है, देखने के लिए डाउनलोड करें"
     },
     "invalid_domain": {
       "message": "अमान्य इंटीग्रेशन डोमेन"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "हटाना विफल: {err}"
+    },
+    "file_too_large": {
+      "message": "फ़ाइल {limit} से बड़ी है। स्थानीय रूप से खोलने के लिए इसे डाउनलोड करें।"
     }
   },
   "common": {

@@ -14,6 +14,23 @@
       "single_instance_allowed": "Allinne ien eksimplear tastien."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opsjes",
+        "description": "Stel de grins foar bestânsgrutte yn foar oplade, downloade en media-foarbylden.",
+        "data": {
+          "max_file_size": "Maksimale bestânsgrutte (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Brûkt foar oplade, downloade en foarbylden fan ôfbyldings, fideo's en audio. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Fier in wearde yn tusken 1 en 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Beheardersrjochten fereaske"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Dit triemformaat kin net online besjoen wurde"
-    },
-    "video_too_large": {
-      "message": "Fideo grutter as 100 MB, download it om ôf te spyljen"
-    },
-    "image_too_large": {
-      "message": "Ofbylding grutter as 32 MB, download it om te besjen"
     },
     "invalid_domain": {
       "message": "Ungeldich yntegraasjedomein"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Wiskjen mislearre: {err}"
+    },
+    "file_too_large": {
+      "message": "It bestân is grutter as {limit}. Download it om it lokaal te iepenjen."
     }
   },
   "common": {

@@ -14,6 +14,23 @@
       "single_instance_allowed": "Slechts één instantie toegestaan."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opties",
+        "description": "Stel de groottelimiet in voor uploaden, downloaden en mediavoorbeeld.",
+        "data": {
+          "max_file_size": "Maximale bestandsgrootte (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Geldt voor uploaden, downloaden en voorbeelden van afbeeldingen, video en audio. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Voer een waarde tussen 1 en 4096 MB in."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Beheerdersrechten vereist"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Dit bestandsformaat kan niet online worden weergegeven"
-    },
-    "video_too_large": {
-      "message": "Video groter dan 100 MB, download deze om af te spelen"
-    },
-    "image_too_large": {
-      "message": "Afbeelding groter dan 32 MB, download deze om te bekijken"
     },
     "invalid_domain": {
       "message": "Ongeldig integratiedomein"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Verwijderen mislukt: {err}"
+    },
+    "file_too_large": {
+      "message": "Het bestand is groter dan {limit}. Download het om het lokaal te openen."
     }
   },
   "common": {

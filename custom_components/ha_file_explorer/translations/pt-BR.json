@@ -14,6 +14,23 @@
       "single_instance_allowed": "Apenas uma instância permitida."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opções",
+        "description": "Define o limite de tamanho compartilhado por upload, download e pré-visualização.",
+        "data": {
+          "max_file_size": "Tamanho máximo do arquivo (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Usado para upload, download e pré-visualização de imagens, vídeos e áudio. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Digite um valor entre 1 e 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "É necessária permissão de administrador"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Este formato de arquivo não pode ser visualizado online"
-    },
-    "video_too_large": {
-      "message": "O vídeo excede 100 MB, baixe-o para reproduzir"
-    },
-    "image_too_large": {
-      "message": "A imagem excede 32 MB, baixe-a para ver"
     },
     "invalid_domain": {
       "message": "Domínio de integração inválido"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Falha ao excluir: {err}"
+    },
+    "file_too_large": {
+      "message": "O arquivo excede {limit}. Baixe-o para abri-lo localmente."
     }
   },
   "common": {

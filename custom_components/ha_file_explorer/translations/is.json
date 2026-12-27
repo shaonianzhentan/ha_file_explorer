@@ -14,6 +14,23 @@
       "single_instance_allowed": "Aðeins einu tilviki er leyft."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Valkostir",
+        "description": "Stilltu stærðarmörkin sem hluthleðsla, niðurhal og forskoðun miðla deila.",
+        "data": {
+          "max_file_size": "Hámarksstærð skráar (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Notað fyrir hluthleðslu, niðurhal og forskoðun mynda, myndbanda og hljóðs. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Sláðu inn gildi á milli 1 og 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Stjórnunarheimildir krafist"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Ekki er hægt að forskoða þessa skráargerð á netinu"
-    },
-    "video_too_large": {
-      "message": "Myndbandið er yfir 100 MB, hlaðið niður til að spila"
-    },
-    "image_too_large": {
-      "message": "Myndin er yfir 32 MB, hlaðið niður til að sjá"
     },
     "invalid_domain": {
       "message": "Ógilt samþættingarlén"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Eyðing mistókst: {err}"
+    },
+    "file_too_large": {
+      "message": "Skráin fer yfir {limit}. Hladdu henni niður til að opna hana staðbundið."
     }
   },
   "common": {

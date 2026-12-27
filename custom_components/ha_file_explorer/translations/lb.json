@@ -14,6 +14,23 @@
       "single_instance_allowed": "Nëmmen eng Instanz erlaabt."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Optiounen",
+        "description": "Setz d'Gréisstlimit fir eroplueden, eroflueden an d'Virschau vu Medien.",
+        "data": {
+          "max_file_size": "Maximal Dateigréisst (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Gëtt fir eroplueden, eroflueden an d'Virschau vun Biller, Videoen an Audio benotzt. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Gëff e Wäert tëscht 1 an 4096 MB an."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Admin-Rechter néideg"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Dëse Fichierformat kann net online gekuckt ginn"
-    },
-    "video_too_large": {
-      "message": "D'Video iwwerschreit 100 MB, luet et erof fir et ofzespillen"
-    },
-    "image_too_large": {
-      "message": "D'Bild iwwerschreit 32 MB, luet et erof fir et ze kucken"
     },
     "invalid_domain": {
       "message": "Ongülteg Integratiouns-Domain"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Läschen fehlgeschloen: {err}"
+    },
+    "file_too_large": {
+      "message": "D'Datei iwwerschreift {limit}. Luet se erof, fir se lokal opzemaachen."
     }
   },
   "common": {

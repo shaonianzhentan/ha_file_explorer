@@ -14,6 +14,23 @@
       "single_instance_allowed": "Nur unu instanco estas permesita."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Agordoj",
+        "description": "Agordu la grandlimon por alŝuto, elŝuto kaj antaŭrigardo de aŭdvidaj dosieroj.",
+        "data": {
+          "max_file_size": "Maksimuma dosiergrando (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Uzata por alŝuto, elŝuto kaj antaŭrigardo de bildoj, filmetoj kaj sono. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Entajpu valoron inter 1 kaj 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Necesas administraj permesoj"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Ĉi tiu dosierformato ne povas esti antaŭrigardita interrete"
-    },
-    "video_too_large": {
-      "message": "La video superas 100 MB, elŝutu ĝin por ludi"
-    },
-    "image_too_large": {
-      "message": "La bildo superas 32 MB, elŝutu ĝin por vidi"
     },
     "invalid_domain": {
       "message": "Nevalida integriga domajno"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Forigo malsukcesis: {err}"
+    },
+    "file_too_large": {
+      "message": "La dosiero superas {limit}. Elŝutu ĝin por malfermi ĝin loke."
     }
   },
   "common": {

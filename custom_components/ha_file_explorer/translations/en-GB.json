@@ -14,6 +14,23 @@
       "single_instance_allowed": "Single Instance Allowed."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options",
+        "description": "Set the size ceiling shared by uploads, downloads and media previews.",
+        "data": {
+          "max_file_size": "Maximum file size (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Applies to uploads, downloads and image, video and audio previews. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Enter a value between 1 and 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Administrator permission required"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "This file format cannot be previewed online"
-    },
-    "video_too_large": {
-      "message": "Video exceeds 100 MB, please download it to play"
-    },
-    "image_too_large": {
-      "message": "Image exceeds 32 MB, please download it to view"
     },
     "invalid_domain": {
       "message": "Invalid integration domain"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Delete failed: {err}"
+    },
+    "file_too_large": {
+      "message": "The file exceeds {limit}. Download it to open it locally."
     }
   },
   "common": {

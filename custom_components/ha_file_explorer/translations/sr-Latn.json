@@ -14,6 +14,23 @@
       "single_instance_allowed": "Dozvoljena je samo jedna instanca."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcije",
+        "description": "Podesite ograničenje veličine za otpremanje, preuzimanje i pregled medija.",
+        "data": {
+          "max_file_size": "Maksimalna veličina datoteke (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Koristi se za otpremanje, preuzimanje i pregled slika, video zapisa i zvuka. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Unesite vrednost između 1 i 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Potrebna su administratorska ovlašćenja"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Ovaj format datoteke se ne može pregledati na mreži"
-    },
-    "video_too_large": {
-      "message": "Video prelazi 100 MB, preuzmite ga za reprodukciju"
-    },
-    "image_too_large": {
-      "message": "Slika prelazi 32 MB, preuzmite je za prikaz"
     },
     "invalid_domain": {
       "message": "Nevažeći domen integracije"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Brisanje nije uspelo: {err}"
+    },
+    "file_too_large": {
+      "message": "Datoteka prelazi {limit}. Preuzmite je da biste je otvorili lokalno."
     }
   },
   "common": {

@@ -14,6 +14,23 @@
       "single_instance_allowed": "শুধুমাত্র একটি ইনস্ট্যান্স অনুমোদিত।"
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "বিকল্প",
+        "description": "আপলোড, ডাউনলোড ও মিডিয়া প্রিভিউতে ব্যবহৃত আকারের সীমা নির্ধারণ করুন।",
+        "data": {
+          "max_file_size": "সর্বোচ্চ ফাইল আকার (MB)"
+        },
+        "data_description": {
+          "max_file_size": "আপলোড, ডাউনলোড এবং ছবি, ভিডিও ও অডিও প্রিভিউতে প্রযোজ্য। 1–4096 MB।"
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "১ থেকে ৪০৯৬ MB-এর মধ্যে একটি মান দিন।"
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "প্রশাসকের অনুমতি প্রয়োজন"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "এই ফাইল ফরম্যাটটি অনলাইনে প্রিভিউ করা যাবে না"
-    },
-    "video_too_large": {
-      "message": "ভিডিও 100 MB অতিক্রম করেছে, চালাতে ডাউনলোড করুন"
-    },
-    "image_too_large": {
-      "message": "ছবি 32 MB অতিক্রম করেছে, দেখতে ডাউনলোড করুন"
     },
     "invalid_domain": {
       "message": "অবৈধ ইন্টিগ্রেশন ডোমেইন"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "মুছে ফেলা ব্যর্থ হয়েছে: {err}"
+    },
+    "file_too_large": {
+      "message": "ফাইলটি {limit} ছাড়িয়ে গেছে। স্থানীয়ভাবে খুলতে ডাউনলোড করুন।"
     }
   },
   "common": {

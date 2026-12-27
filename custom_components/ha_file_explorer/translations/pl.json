@@ -14,6 +14,23 @@
       "single_instance_allowed": "Dozwolona jest tylko jedna instancja."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcje",
+        "description": "Ustaw limit rozmiaru wspólny dla przesyłania, pobierania i podglądu multimediów.",
+        "data": {
+          "max_file_size": "Maksymalny rozmiar pliku (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Dotyczy przesyłania, pobierania oraz podglądu obrazów, filmów i dźwięku. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Wprowadź wartość od 1 do 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Wymagane uprawnienia administratora"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Ten format pliku nie może być wyświetlony online"
-    },
-    "video_too_large": {
-      "message": "Wideo przekracza 100 MB, pobierz je, aby odtworzyć"
-    },
-    "image_too_large": {
-      "message": "Obraz przekracza 32 MB, pobierz go, aby wyświetlić"
     },
     "invalid_domain": {
       "message": "Nieprawidłowa domena integracji"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Usuwanie nie powiodło się: {err}"
+    },
+    "file_too_large": {
+      "message": "Plik przekracza {limit}. Pobierz go, aby otworzyć lokalnie."
     }
   },
   "common": {

@@ -14,6 +14,23 @@
       "single_instance_allowed": "Només es permet una instància."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcions",
+        "description": "Defineix el límit de mida compartit per pujades, baixades i previsualitzacions.",
+        "data": {
+          "max_file_size": "Mida màxima del fitxer (MB)"
+        },
+        "data_description": {
+          "max_file_size": "S'utilitza per a pujades, baixades i previsualitzacions d'imatges, vídeos i àudio. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Introduïu un valor entre 1 i 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Calen permisos d'administrador"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Aquest format de fitxer no es pot previsualitzar en línia"
-    },
-    "video_too_large": {
-      "message": "El vídeo supera els 100 MB, descarrega'l per reproduir-lo"
-    },
-    "image_too_large": {
-      "message": "La imatge supera els 32 MB, descarrega-la per veure-la"
     },
     "invalid_domain": {
       "message": "Domini d'integració no vàlid"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Error en eliminar: {err}"
+    },
+    "file_too_large": {
+      "message": "El fitxer supera {limit}. Baixeu-lo per obrir-lo localment."
     }
   },
   "common": {

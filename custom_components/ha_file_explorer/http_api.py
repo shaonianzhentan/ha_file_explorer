@@ -19,7 +19,6 @@ from .file_api import (
     get_item_info,
     load_content,
     mkdir,
-    read_file,
     rename_file,
     save_content,
     write_file,
@@ -28,10 +27,15 @@ from .manifest import manifest
 
 DOMAIN = manifest.domain
 API_URL = f"/api/{DOMAIN}"
-MAX_UPLOAD_SIZE = 100 * 1024 * 1024  # 100 MB
-MAX_PREVIEW_SIZE = 32 * 1024 * 1024  # 32 MB, keeps one image out of swap
-MAX_PREVIEW_VIDEO_SIZE = 100 * 1024 * 1024  # 100 MB, same ceiling as uploads
-MAX_PREVIEW_AUDIO_SIZE = 100 * 1024 * 1024  # 100 MB, streamed like video
+# One ceiling for every transfer. Uploads, downloads and image/video/audio
+# previews all share it: if a file may be uploaded it may also be opened or
+# downloaded. The value is editable from the integration options; this is only
+# the fallback for entries that never changed it.
+DEFAULT_MAX_FILE_SIZE = 100 * 1024 * 1024  # 100 MB
+MIN_MAX_FILE_SIZE_MB = 1
+MAX_MAX_FILE_SIZE_MB = 4096
+# Where the running entry leaves its resolved limits for the views to read.
+RUNTIME_KEY = f"{DOMAIN}_runtime"
 # A HA integration domain is always lowercase snake_case; anything else is
 # rejected before it ever reaches the filesystem.
 BRAND_DOMAIN = re.compile(r"^[a-z0-9_]+$")
@@ -119,6 +123,28 @@ AUDIO_TYPES = {
     ".ape": "audio/x-ape",
     ".mka": "audio/x-matroska",
 }
+
+
+def max_file_size(hass: object) -> int:
+    """Return the configured ceiling in bytes, falling back to the default.
+
+    The entry writes the resolved value into `hass.data` on setup and on every
+    options change, so a settings edit takes effect without a restart.
+    """
+    runtime = getattr(hass, "data", {}).get(RUNTIME_KEY) or {}
+    try:
+        size = int(runtime.get("max_file_size", DEFAULT_MAX_FILE_SIZE))
+    except (TypeError, ValueError):
+        return DEFAULT_MAX_FILE_SIZE
+    return size if size > 0 else DEFAULT_MAX_FILE_SIZE
+
+
+def limit_text(size: int) -> str:
+    """Render a byte limit for a message, e.g. `100 MB` instead of `100.00 MB`."""
+    for unit, factor in (("GB", 1024**3), ("MB", 1024**2), ("KB", 1024)):
+        if size % factor == 0 and size >= factor:
+            return f"{size // factor} {unit}"
+    return format_size(size)
 
 
 def _config_root(request: web.Request) -> Path:
@@ -226,26 +252,36 @@ class HttpApi(HomeAssistantView):
                 return self.json({"code": 0, "data": data})
 
             if action == "download":
+                limit = max_file_size(hass)
                 if path.is_dir():
                     name = f"{path.name or 'config'}.zip"
                     content = await hass.async_add_executor_job(dir_to_zip, str(path))
                     content_type = "application/zip"
                 elif path.is_file():
+                    if path.stat().st_size > limit:
+                        return self._error(
+                            await self._msg(
+                                request, "file_too_large", limit=limit_text(limit)
+                            ),
+                            413,
+                        )
+                    # Streamed off disk below: a file at the ceiling must not be
+                    # copied into memory just to be handed to the browser.
                     name = path.name
-                    content = await hass.async_add_executor_job(read_file, str(path))
+                    content = None
                     content_type = "application/octet-stream"
                 else:
                     return self._error(await self._msg(request, "file_not_found"), 404)
-                return web.Response(
-                    body=content,
-                    headers={
-                        "Content-Disposition": (
-                            f"attachment; filename=\"download\"; "
-                            f"filename*=UTF-8''{quote(name)}"
-                        ),
-                        "Content-Type": content_type,
-                    },
-                )
+                headers = {
+                    "Content-Disposition": (
+                        f"attachment; filename=\"download\"; "
+                        f"filename*=UTF-8''{quote(name)}"
+                    ),
+                    "Content-Type": content_type,
+                }
+                if content is None:
+                    return web.FileResponse(path, headers=headers)
+                return web.Response(body=content, headers=headers)
 
             if action == "preview":
                 # Same-origin proxy for the panel's media dialog: the browser
@@ -264,46 +300,21 @@ class HttpApi(HomeAssistantView):
                     return self._error(
                         await self._msg(request, "format_not_supported")
                     )
-                size = path.stat().st_size
-                if suffix in VIDEO_TYPES or suffix in AUDIO_TYPES:
-                    limit = (
-                        MAX_PREVIEW_VIDEO_SIZE
-                        if suffix in VIDEO_TYPES
-                        else MAX_PREVIEW_AUDIO_SIZE
-                    )
-                    if size > limit:
-                        return self._error(
-                            await self._msg(
-                                request,
-                                "video_too_large"
-                                if suffix in VIDEO_TYPES
-                                else "audio_too_large",
-                            ),
-                            413,
-                        )
-                    # Streamed straight off disk: a 100 MB clip must not be
-                    # copied into the event loop's memory for every play.
-                    return web.FileResponse(
-                        path,
-                        headers={
-                            "Content-Type": content_type,
-                            "Content-Disposition": (
-                                f"inline; filename*=UTF-8''{quote(path.name)}"
-                            ),
-                            "Cache-Control": "private, max-age=300",
-                            "X-Content-Type-Options": "nosniff",
-                        },
-                    )
-                if size > MAX_PREVIEW_SIZE:
+                limit = max_file_size(hass)
+                if path.stat().st_size > limit:
                     return self._error(
-                        await self._msg(request, "image_too_large"), 413
+                        await self._msg(
+                            request, "file_too_large", limit=limit_text(limit)
+                        ),
+                        413,
                     )
-                content = await hass.async_add_executor_job(read_file, str(path))
-                return web.Response(
-                    body=content,
+                # Streamed for every media type. Images used to be read whole
+                # into memory because their ceiling was small (32 MB); now that
+                # one ceiling covers uploads too, they stream like the rest.
+                return web.FileResponse(
+                    path,
                     headers={
                         "Content-Type": content_type,
-                        # inline: this is a display endpoint, not a download.
                         "Content-Disposition": (
                             f"inline; filename*=UTF-8''{quote(path.name)}"
                         ),
@@ -427,7 +438,7 @@ class HttpApi(HomeAssistantView):
             return denied
         # aiohttp copies the application limit into the request when it is
         # created. Raise it for this upload only, before the body is read.
-        request._client_max_size = MAX_UPLOAD_SIZE
+        request._client_max_size = max_file_size(request.app["hass"])
         hass = request.app["hass"]
 
         if action == "upload":

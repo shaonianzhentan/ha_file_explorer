@@ -14,6 +14,23 @@
       "single_instance_allowed": "Kun én instans tillatt."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Innstillinger",
+        "description": "Angi størrelsesgrensen for opplasting, nedlasting og forhåndsvisning av media.",
+        "data": {
+          "max_file_size": "Maksimal filstørrelse (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Brukes for opplasting, nedlasting og forhåndsvisning av bilder, video og lyd. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Angi en verdi mellom 1 og 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Administratorrettigheter påkrevd"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Dette filformatet kan ikke forhåndsvises online"
-    },
-    "video_too_large": {
-      "message": "Videoen overstiger 100 MB, last den ned for å spille av"
-    },
-    "image_too_large": {
-      "message": "Bildet overstiger 32 MB, last det ned for å se"
     },
     "invalid_domain": {
       "message": "Ugyldig integrasjonsdomene"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Sletting mislyktes: {err}"
+    },
+    "file_too_large": {
+      "message": "Filen overstiger {limit}. Last den ned for å åpne den lokalt."
     }
   },
   "common": {

@@ -14,6 +14,23 @@
       "single_instance_allowed": "Só se permite unha instancia."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Opcións",
+        "description": "Define o límite de tamaño compartido por subas, descargas e previsualizacións.",
+        "data": {
+          "max_file_size": "Tamaño máximo do ficheiro (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Úsase para subas, descargas e previsualizacións de imaxes, vídeos e son. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Introduce un valor entre 1 e 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Requírese permiso de administrador"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Este formato de ficheiro non se pode ver en liña"
-    },
-    "video_too_large": {
-      "message": "O vídeo supera os 100 MB, descárgao para reproducilo"
-    },
-    "image_too_large": {
-      "message": "A imaxe supera os 32 MB, descárgaa para vela"
     },
     "invalid_domain": {
       "message": "Dominio de integración non válido"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Erro ao eliminar: {err}"
+    },
+    "file_too_large": {
+      "message": "O ficheiro supera {limit}. Descárgao para abrilo localmente."
     }
   },
   "common": {

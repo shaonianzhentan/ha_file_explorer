@@ -14,6 +14,23 @@
       "single_instance_allowed": "Hanya satu tikaan dibenarkan."
     }
   },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Pilihan",
+        "description": "Tetapkan had saiz yang dikongsi oleh muat naik, muat turun dan pratonton media.",
+        "data": {
+          "max_file_size": "Saiz fail maksimum (MB)"
+        },
+        "data_description": {
+          "max_file_size": "Digunakan untuk muat naik, muat turun dan pratonton imej, video dan audio. 1–4096 MB."
+        }
+      }
+    },
+    "error": {
+      "invalid_max_file_size": "Masukkan nilai antara 1 dan 4096 MB."
+    }
+  },
   "exceptions": {
     "admin_required": {
       "message": "Memerlukan kebenaran pentadbir"
@@ -29,12 +46,6 @@
     },
     "format_not_supported": {
       "message": "Format fail ini tidak boleh dilihat dalam talian"
-    },
-    "video_too_large": {
-      "message": "Video melebihi 100 MB, muat turun untuk memainkannya"
-    },
-    "image_too_large": {
-      "message": "Imej melebihi 32 MB, muat turun untuk melihatnya"
     },
     "invalid_domain": {
       "message": "Domain integrasi tidak sah"
@@ -89,6 +100,9 @@
     },
     "delete_failed": {
       "message": "Gagal memadam: {err}"
+    },
+    "file_too_large": {
+      "message": "Fail melebihi {limit}. Muat turun untuk membukanya secara setempat."
     }
   },
   "common": {
