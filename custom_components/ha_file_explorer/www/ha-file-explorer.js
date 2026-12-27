@@ -25,6 +25,7 @@ import {
   haSystemKind,
   isEditable,
   isMedia,
+  isPlayableAudio,
   isVideo,
   joinPath,
   parentPath,
@@ -1237,7 +1238,11 @@ class HaFileExplorerPanel extends HTMLElement {
       if (isMedia(name)) {
         actions.push([
           "preview-item",
-          isVideo(name) ? "mdi:play-box-outline" : "mdi:image-search",
+          isVideo(name)
+            ? "mdi:play-box-outline"
+            : isPlayableAudio(name)
+            ? "mdi:music-note"
+            : "mdi:image-search",
           this._t("preview"),
         ]);
       }
@@ -1773,6 +1778,7 @@ class HaFileExplorerPanel extends HTMLElement {
         url: media.url,
         revoke: media.revoke,
         video: isVideo(item.name),
+        audio: isPlayableAudio(item.name),
         // 1 = fitted into the stage. Wheel zoom multiplies this, and `base`
         // remembers the fitted pixel width so the math survives re-renders.
         scale: 1,
@@ -1833,7 +1839,7 @@ class HaFileExplorerPanel extends HTMLElement {
           }</span>
           <span class="fe-spacer"></span>
           ${
-            preview.video
+            preview.video || preview.audio
               ? ""
               : this._iconButton(
                   "preview-zoom",
@@ -1862,6 +1868,14 @@ class HaFileExplorerPanel extends HTMLElement {
                  <button class="fe-preview-play" data-action="preview-play" title="${esc(
                    this._t("previewPlay")
                  )}" aria-label="${esc(this._t("previewPlay"))}"><ha-icon class="fe-ico" icon="mdi:play"></ha-icon></button>`
+              : preview.audio
+              ? `<div class="fe-preview-audio-card">
+                   <ha-icon class="fe-ico fe-preview-audio-ico" icon="mdi:music-note"></ha-icon>
+                   <div class="fe-preview-audio-name">${esc(preview.name)}</div>
+                   <audio class="fe-preview-audio" src="${esc(
+                     preview.url
+                   )}" controls preload="metadata"></audio>
+                 </div>`
               : `<img class="fe-preview-img${preview.scale !== 1 ? " zoomed" : ""}" data-action="preview-zoom" src="${esc(
                   preview.url
                 )}" alt="${esc(preview.name)}">`
@@ -1890,7 +1904,12 @@ class HaFileExplorerPanel extends HTMLElement {
     }
     // HEIC / TIFF, or a codec the browser does not ship: say so instead of
     // leaving a broken element behind.
-    const media = root.querySelector(".fe-preview-img, .fe-preview-video");
+    // HEIC / TIFF, a codec the browser does not ship, or an audio file it
+    // claimed to support but cannot decode: say so instead of leaving a broken
+    // element behind.
+    const media = root.querySelector(
+      ".fe-preview-img, .fe-preview-video, .fe-preview-audio"
+    );
     if (media) {
       media.addEventListener("error", () => {
         const stage = root.querySelector(".fe-preview-stage");
@@ -1961,7 +1980,7 @@ class HaFileExplorerPanel extends HTMLElement {
 
   _onPreviewWheel(event) {
     const preview = this._preview;
-    if (!preview || preview.video || !event.deltaY) return;
+    if (!preview || preview.video || preview.audio || !event.deltaY) return;
     event.preventDefault();
     // Exponential so every notch feels the same at any zoom level.
     const factor = Math.exp(-event.deltaY * 0.0022);
@@ -1973,7 +1992,7 @@ class HaFileExplorerPanel extends HTMLElement {
 
   _togglePreviewZoom() {
     const preview = this._preview;
-    if (!preview || preview.video) return;
+    if (!preview || preview.video || preview.audio) return;
     if (preview.scale !== 1) {
       this._applyPreviewScale(1);
       return;

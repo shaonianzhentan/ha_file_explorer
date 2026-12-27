@@ -645,6 +645,22 @@ textarea.fe-code::selection { color: transparent; background: color-mix(in srgb,
   padding: 10px 16px; border-radius: 8px; font-size: var(--fe-font-m);
   color: #f2f4f8; background: rgba(0, 0, 0, 0.55); pointer-events: none;
 }
+/* Audio has no picture to fill the stage, so it gets one compact player card
+   in the middle. The native element keeps play/seek/volume/speed for free. */
+.fe-preview-audio-card {
+  display: flex; flex-direction: column; align-items: center; gap: 18px;
+  width: min(460px, 100%); padding: 30px 26px 26px;
+  border-radius: 14px; border: 1px solid rgba(255, 255, 255, 0.10);
+  background: rgba(255, 255, 255, 0.07);
+}
+.fe-preview-audio-ico { width: 64px; height: 64px; color: #c9d2e0; }
+.fe-preview-audio-name {
+  font-size: 17px; font-weight: 600; color: #f2f4f8;
+  max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+/* Native controls follow the page's colour scheme; this keeps them dark on the
+   dimmed backdrop instead of a bright white slab. */
+.fe-preview-audio { width: 100%; height: 40px; color-scheme: dark; }
 .fe-preview-nav {
   position: absolute; top: 50%; transform: translateY(-50%);
   width: 40px; height: 64px; display: grid; place-items: center;

@@ -31,6 +31,7 @@ API_URL = f"/api/{DOMAIN}"
 MAX_UPLOAD_SIZE = 100 * 1024 * 1024  # 100 MB
 MAX_PREVIEW_SIZE = 32 * 1024 * 1024  # 32 MB, keeps one image out of swap
 MAX_PREVIEW_VIDEO_SIZE = 100 * 1024 * 1024  # 100 MB, same ceiling as uploads
+MAX_PREVIEW_AUDIO_SIZE = 100 * 1024 * 1024  # 100 MB, streamed like video
 # A HA integration domain is always lowercase snake_case; anything else is
 # rejected before it ever reaches the filesystem.
 BRAND_DOMAIN = re.compile(r"^[a-z0-9_]+$")
@@ -92,6 +93,31 @@ VIDEO_TYPES = {
     ".mpeg": "video/mpeg",
     ".wmv": "video/x-ms-wmv",
     ".3gp": "video/3gpp",
+}
+
+# Audio extensions the preview dialog may play. Keep in sync with AUDIO_MIME in
+# www/modules/format.js: that table is the widest range, and the browser decides
+# at runtime (canPlayType) which of them it can actually decode. Streamed, never
+# read into memory, exactly like video.
+AUDIO_TYPES = {
+    ".mp3": "audio/mpeg",
+    ".m4a": "audio/mp4",
+    ".m4b": "audio/mp4",
+    ".aac": "audio/aac",
+    ".flac": "audio/flac",
+    ".wav": "audio/wav",
+    ".wave": "audio/wav",
+    ".ogg": "audio/ogg",
+    ".oga": "audio/ogg",
+    ".opus": "audio/ogg",
+    ".wma": "audio/x-ms-wma",
+    ".aiff": "audio/aiff",
+    ".aif": "audio/x-aiff",
+    ".amr": "audio/amr",
+    ".mid": "audio/midi",
+    ".midi": "audio/midi",
+    ".ape": "audio/x-ape",
+    ".mka": "audio/x-matroska",
 }
 
 
@@ -229,16 +255,31 @@ class HttpApi(HomeAssistantView):
                 if not path.is_file():
                     return self._error(await self._msg(request, "file_not_found"), 404)
                 suffix = path.suffix.lower()
-                content_type = IMAGE_TYPES.get(suffix) or VIDEO_TYPES.get(suffix)
+                content_type = (
+                    IMAGE_TYPES.get(suffix)
+                    or VIDEO_TYPES.get(suffix)
+                    or AUDIO_TYPES.get(suffix)
+                )
                 if not content_type:
                     return self._error(
                         await self._msg(request, "format_not_supported")
                     )
                 size = path.stat().st_size
-                if suffix in VIDEO_TYPES:
-                    if size > MAX_PREVIEW_VIDEO_SIZE:
+                if suffix in VIDEO_TYPES or suffix in AUDIO_TYPES:
+                    limit = (
+                        MAX_PREVIEW_VIDEO_SIZE
+                        if suffix in VIDEO_TYPES
+                        else MAX_PREVIEW_AUDIO_SIZE
+                    )
+                    if size > limit:
                         return self._error(
-                            await self._msg(request, "video_too_large"), 413
+                            await self._msg(
+                                request,
+                                "video_too_large"
+                                if suffix in VIDEO_TYPES
+                                else "audio_too_large",
+                            ),
+                            413,
                         )
                     # Streamed straight off disk: a 100 MB clip must not be
                     # copied into the event loop's memory for every play.

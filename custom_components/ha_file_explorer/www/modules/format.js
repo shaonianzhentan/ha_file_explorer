@@ -59,11 +59,38 @@ const VIDEO_MIME = {
   "3gp": "video/3gpp",
 };
 
-/** Audio is not previewable (no player in the dialog) but it is still binary. */
-const AUDIO_EXTENSIONS = [
-  "mp3", "m4a", "m4b", "aac", "flac", "wav", "wave", "ogg", "oga", "opus",
-  "wma", "aiff", "aif", "amr", "mid", "midi", "ape", "mka",
-];
+/**
+ * Audio formats the preview dialog may play. Keep this in sync with
+ * `AUDIO_TYPES` in http_api.py, which types the proxy response.
+ *
+ * This is the *widest* list browsers could support, not the list they do:
+ * whether a given browser can decode one of these is decided at runtime by
+ * `canPlayType` (Safari plays aiff, Chrome does not; Android plays amr). A file
+ * the browser cannot decode never becomes previewable.
+ */
+const AUDIO_MIME = {
+  mp3: "audio/mpeg",
+  m4a: "audio/mp4",
+  m4b: "audio/mp4",
+  aac: "audio/aac",
+  flac: "audio/flac",
+  wav: "audio/wav",
+  wave: "audio/wav",
+  ogg: "audio/ogg",
+  oga: "audio/ogg",
+  opus: "audio/ogg; codecs=opus",
+  wma: "audio/x-ms-wma",
+  aiff: "audio/aiff",
+  aif: "audio/x-aiff",
+  amr: "audio/amr",
+  mid: "audio/midi",
+  midi: "audio/midi",
+  ape: "audio/x-ape",
+  mka: "audio/x-matroska",
+};
+
+/** Binary like images and videos, so never text-editable whatever the codec. */
+const AUDIO_EXTENSIONS = Object.keys(AUDIO_MIME);
 
 /** Anything a stream playlist: text inside, but the icon should read as media. */
 const PLAYLIST_EXTENSIONS = ["m3u", "m3u8", "pls", "xspf"];
@@ -296,9 +323,43 @@ export function videoMime(name) {
   return VIDEO_MIME[extension(name)] || "application/octet-stream";
 }
 
-/** True for anything the preview dialog can show (image or video). */
+/** True for file names the dialog could play, if the browser decodes them. */
+export function isAudio(name) {
+  return Object.prototype.hasOwnProperty.call(AUDIO_MIME, extension(name));
+}
+
+/** MIME type of an audio file name, guessed from its extension. */
+export function audioMime(name) {
+  return AUDIO_MIME[extension(name)] || "application/octet-stream";
+}
+
+/** One <audio> element, reused for every probe; `false` when there is no DOM. */
+let audioProbe;
+function canDecode(mime) {
+  if (audioProbe === undefined) {
+    audioProbe = typeof Audio === "function" ? new Audio() : false;
+  }
+  if (!audioProbe) return false;
+  try {
+    return audioProbe.canPlayType(mime) !== "";
+  } catch (error) {
+    return false;
+  }
+}
+
+/**
+ * True when this browser claims it can decode the file. The extension table is
+ * the widest range we support; this is the runtime filter on top of it, so a
+ * format the browser cannot play never shows up as previewable.
+ */
+export function isPlayableAudio(name) {
+  const mime = AUDIO_MIME[extension(name)];
+  return Boolean(mime) && canDecode(mime);
+}
+
+/** True for anything the preview dialog can show (image, video or audio). */
 export function isMedia(name) {
-  return isImage(name) || isVideo(name);
+  return isImage(name) || isVideo(name) || isPlayableAudio(name);
 }
 
 export function editorMode(name) {

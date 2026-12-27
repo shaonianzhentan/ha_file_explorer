@@ -33,6 +33,9 @@
     "video_too_large": {
       "message": "Video exceeds 100 MB, please download it to play"
     },
+    "audio_too_large": {
+      "message": "Audio exceeds 100 MB, please download it to play"
+    },
     "image_too_large": {
       "message": "Image exceeds 32 MB, please download it to view"
     },
