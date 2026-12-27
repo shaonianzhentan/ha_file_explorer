@@ -32,7 +32,7 @@ After installation, restart home assistant, refresh the page and search for `ha_
 **View & edit**
 
 - [x] edit text file content in a built-in editor
-- [x] syntax highlighting and code formatting / lint hints for common formats
+- [x] syntax highlighting for ~85 languages, plus formatting / lint hints for JSON, YAML and Python (grammars are bundled and fetched only when a file of that type is opened, so it works offline)
 - [x] preview images and videos
 
 **Browse & navigate**

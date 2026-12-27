@@ -572,14 +572,49 @@ textarea.fe-code::selection { color: transparent; background: color-mix(in srgb,
 }
 </style>
 <script>window.Prism = { manual: true };</script>
-<script src="custom_components/ha_file_explorer/www/modules/vendor/prism.min.js"></script>
-<script src="custom_components/ha_file_explorer/www/modules/vendor/prism-yaml.min.js"></script>
-<script src="custom_components/ha_file_explorer/www/modules/vendor/prism-json.min.js"></script>
-<script src="custom_components/ha_file_explorer/www/modules/vendor/prism-python.min.js"></script>
-<script src="custom_components/ha_file_explorer/www/modules/vendor/prism-bash.min.js"></script>
-<script src="custom_components/ha_file_explorer/www/modules/vendor/prism-markdown.min.js"></script>
-<script src="custom_components/ha_file_explorer/www/modules/vendor/prism-typescript.min.js"></script>
-<script src="custom_components/ha_file_explorer/www/modules/vendor/prism-jsx.min.js"></script>
+<script>
+/* The vendored grammars ship gzipped and the panel inflates them in the
+   browser, so this preview does the same instead of using <script src>.
+   It needs an http origin: open the repo with `python -m http.server` and visit
+   /preview.html. From file:// the fetch is blocked and the page simply renders
+   without highlighting, which is why every step is guarded. */
+(async () => {
+  const base = "custom_components/ha_file_explorer/www/modules/vendor/";
+  const grammars = [
+    "core/prism.min.js.gz",
+    "components/prism-yaml.min.js.gz",
+    "components/prism-json.min.js.gz",
+    "components/prism-python.min.js.gz",
+    "components/prism-bash.min.js.gz",
+    "components/prism-markdown.min.js.gz",
+    "components/prism-typescript.min.js.gz",
+    "components/prism-jsx.min.js.gz",
+  ];
+  for (const grammar of grammars) {
+    try {
+      const packed = new Blob([await (await fetch(base + grammar)).arrayBuffer()]);
+      const code = await new Response(
+        packed.stream().pipeThrough(new DecompressionStream("gzip"))
+      ).text();
+      const blobUrl = URL.createObjectURL(new Blob([code], { type: "text/javascript" }));
+      try {
+        await new Promise((resolve, reject) => {
+          const script = document.createElement("script");
+          script.src = blobUrl;
+          script.onload = resolve;
+          script.onerror = reject;
+          document.head.appendChild(script);
+        });
+      } finally {
+        URL.revokeObjectURL(blobUrl);
+      }
+    } catch (error) {
+      console.warn("[preview] 无法加载高亮语法:", grammar, error);
+    }
+  }
+  if (window.paintHighlight) window.paintHighlight();
+})();
+</script>
 </head>
 <body>
 

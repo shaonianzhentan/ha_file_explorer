@@ -40,8 +40,13 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
     if hass.data.get(HTTP_READY_KEY):
         return True
 
+    # `cache_headers=True` sends `Cache-Control: public, max-age=2678400` (HA's
+    # 31-day static default), which is only safe because every URL below carries
+    # the integration version. The gzipped Prism grammars rely on it: the panel
+    # fetches them and inflates them in the browser, and without cache headers
+    # every panel load would re-download them.
     await hass.http.async_register_static_paths(
-        [StaticPathConfig(STATIC_URL_PATH, str(WWW_DIR), False)]
+        [StaticPathConfig(STATIC_URL_PATH, str(WWW_DIR), True)]
     )
     hass.http.register_view(HttpApi)
     # aiohttp copies this limit into every new request; HA defaults to 16 MB.

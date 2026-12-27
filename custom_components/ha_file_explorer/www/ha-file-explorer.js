@@ -10,9 +10,9 @@ import { createApi } from "./modules/api.js";
 import { createI18n } from "./modules/i18n.js";
 import {
   MAX_HIGHLIGHT_CHARS,
+  ensureLanguage,
   highlightToHTML,
   languageFor,
-  loadPrism,
 } from "./modules/highlight.js";
 import { formatText, lintKind, lintText } from "./modules/lint.js";
 import { styles } from "./modules/styles.js";
@@ -1489,11 +1489,7 @@ class HaFileExplorerPanel extends HTMLElement {
     });
     this._paintHighlight();
     this._lintNow();
-    loadPrism()
-      .then(() => this._paintHighlight())
-      .catch(() => {
-        /* No highlight is fine: the plain textarea keeps working. */
-      });
+    this._highlightWhenReady();
     code.focus();
     code.setSelectionRange(0, 0);
   }
@@ -1509,6 +1505,18 @@ class HaFileExplorerPanel extends HTMLElement {
     const language = text.length > MAX_HIGHLIGHT_CHARS ? "" : languageFor(this._editor.name);
     target.innerHTML = highlightToHTML(text, language);
     this._syncHighlightScroll();
+  }
+
+  /**
+   * Grammars load on demand, so the first paint is plain text. Ask for the one
+   * this file needs and repaint once it landed; if it cannot be loaded the
+   * plain text simply stays.
+   */
+  _highlightWhenReady() {
+    if ((this._editor.value || "").length > MAX_HIGHLIGHT_CHARS) return;
+    const language = languageFor(this._editor.name);
+    if (!language) return;
+    ensureLanguage(language).then(() => this._paintHighlight());
   }
 
   _syncHighlightScroll() {
