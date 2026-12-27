@@ -6,7 +6,7 @@
  * The layout follows Windows 11 Explorer: a compact command bar, an address
  * bar of breadcrumbs and one merged list where folders sit right above files.
  */
-import { createApi } from "./modules/api.js";
+import { createApi, SIGNED_IMAGE_LIMIT } from "./modules/api.js";
 import { createI18n } from "./modules/i18n.js";
 import {
   MAX_HIGHLIGHT_CHARS,
@@ -1754,19 +1754,24 @@ class HaFileExplorerPanel extends HTMLElement {
   }
 
   /**
-   * Load one image/video through the `preview` proxy endpoint and show it.
+   * Load one media file through the `preview` proxy endpoint and show it.
    *
-   * HA auth is a bearer header, so `<img src="/api/...">` would come back 401
-   * from HA's own auth layer: the bytes are fetched with `fetchWithAuth`
-   * instead and shown through an object URL.
+   * Video and audio always stream from a signed URL: they are the reason the
+   * proxy streams at all, and a blob would mean waiting for the whole file
+   * before the first frame. Images stream only above `SIGNED_IMAGE_LIMIT`;
+   * below it the blob round trip is cheaper than signing.
    */
   async _showPreviewAt(siblings, index) {
     const item = siblings[index];
     if (!item) return;
     const path = joinPath(splitPath(this._path), item.name);
     if (this._rowMenu) this._closeRowMenu();
+    const video = isVideo(item.name);
+    const audio = isPlayableAudio(item.name);
     try {
-      const media = await this._api.media(path);
+      const media = await this._api.media(path, {
+        stream: video || audio || item.size > SIGNED_IMAGE_LIMIT,
+      });
       const previous = this._preview;
       if (previous && previous.revoke) previous.revoke();
       this._preview = {
@@ -1777,8 +1782,8 @@ class HaFileExplorerPanel extends HTMLElement {
         total: siblings.length,
         url: media.url,
         revoke: media.revoke,
-        video: isVideo(item.name),
-        audio: isPlayableAudio(item.name),
+        video,
+        audio,
         // 1 = fitted into the stage. Wheel zoom multiplies this, and `base`
         // remembers the fitted pixel width so the math survives re-renders.
         scale: 1,
@@ -1848,7 +1853,10 @@ class HaFileExplorerPanel extends HTMLElement {
                 )
           }
           ${
-            preview.svg
+            // Video and audio play inline with the native player, so opening
+            // the same bytes in a new tab adds nothing. SVG stays excluded
+            // too: a top-level SVG document can run script.
+            preview.svg || preview.video || preview.audio
               ? ""
               : this._iconButton(
                   "preview-open",

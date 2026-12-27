@@ -1,6 +1,16 @@
 /** HTTP client for the File Explorer API, authenticated through the HA hass object. */
 const API = "/api/ha_file_explorer";
 
+/**
+ * Images above this size are previewed through a signed URL instead of a blob.
+ *
+ * A blob only exists once the whole file has arrived, so a big image waits for
+ * the last byte before the first pixel. A signed URL lets `<img>` fetch and
+ * decode progressively and keeps the bytes out of JS memory. Small images are
+ * not worth the extra round trip that signing costs.
+ */
+export const SIGNED_IMAGE_LIMIT = 4 * 1024 * 1024;
+
 function filenameFromDisposition(disposition) {
   if (!disposition) return "download";
   const utf8 = /filename\*=UTF-8''([^;]+)/i.exec(disposition);
@@ -123,8 +133,32 @@ export function createApi(hass) {
       return json("delete", { path }, { method: "DELETE" });
     },
 
-    /** Fetch an image or video through the preview proxy, as a blob URL. */
-    async media(path) {
+    /**
+     * Preview media through the preview proxy.
+     *
+     * With `stream` the caller gets a **signed URL**: HA's `auth/sign_path`
+     * puts an `authSig` in the query string, which is what lets `<video>`,
+     * `<audio>` and `<img>` authenticate without a bearer header. The browser
+     * then issues its own range requests, so playback starts on the first
+     * chunk, seeking is instant and nothing is held in JS memory.
+     *
+     * Without it (small images, and the standalone preview page which has no
+     * `hass` to sign with) the bytes are fetched and wrapped in an object URL,
+     * which is revoked when the dialog closes.
+     */
+    async media(path, { stream = false } = {}) {
+      if (stream && hass && typeof hass.callWS === "function") {
+        const signed = await hass.callWS({
+          type: "auth/sign_path",
+          path: buildUrl("preview", { path }),
+        });
+        return {
+          url: signed.path,
+          // Nothing to release: the URL is not an object URL. HA expires the
+          // signature on its own.
+          revoke() {},
+        };
+      }
       const response = await fetchWithAuth(buildUrl("preview", { path }), {
         method: "GET",
       });
