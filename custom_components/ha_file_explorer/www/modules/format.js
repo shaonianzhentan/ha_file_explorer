@@ -92,7 +92,10 @@ const FONT_EXTENSIONS = ["woff", "woff2", "ttf", "otf", "eot"];
  * apart the way hand-written duplicates do.
  */
 const NON_EDITABLE_EXTENSIONS = [
-  ...Object.keys(IMAGE_MIME),
+  // SVG is XML text: it previews like an image, but it stays editable, so it is
+  // the one image format kept out of the block list. Everything else stays
+  // derived from the MIME map, which is what keeps the two lists in step.
+  ...Object.keys(IMAGE_MIME).filter((ext) => ext !== "svg"),
   ...Object.keys(VIDEO_MIME),
   ...AUDIO_EXTENSIONS,
   ...ARCHIVE_EXTENSIONS,

@@ -218,6 +218,7 @@ export const BY_EXTENSION = {
   "sql": "sql",
   "styl": "stylus",
   "stylus": "stylus",
+  "svg": "markup",
   "swift": "swift",
   "tex": "latex",
   "tf": "hcl",
