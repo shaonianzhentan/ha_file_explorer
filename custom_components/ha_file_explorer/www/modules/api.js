@@ -91,15 +91,45 @@ export function createApi(hass) {
       );
     },
 
-    /** Upload a single file as multipart/form-data. */
-    async upload(path, file) {
-      const form = new FormData();
-      form.append("file", file, file.name);
-      const response = await fetchWithAuth(buildUrl("upload", { path }), {
-        method: "POST",
-        body: form,
+    /**
+     * Upload a single file as multipart/form-data.
+     *
+     * `fetch` has no upload progress event, so this uses XHR: only
+     * `xhr.upload.onprogress` knows how many bytes have actually reached the
+     * server, which is what the upload dialog draws. The bearer token is set
+     * by hand because `fetchWithAuth` is fetch-only; same-origin cookies still
+     * ride along, as they did before.
+     */
+    upload(path, file, onProgress) {
+      return new Promise((resolve, reject) => {
+        const xhr = new XMLHttpRequest();
+        xhr.open("POST", buildUrl("upload", { path }));
+        const token = hass && hass.auth && hass.auth.accessToken;
+        if (token) xhr.setRequestHeader("Authorization", `Bearer ${token}`);
+        if (typeof onProgress === "function") {
+          xhr.upload.addEventListener("progress", (event) => {
+            if (event.lengthComputable) onProgress(event.loaded, event.total);
+          });
+        }
+        xhr.addEventListener("load", () => {
+          let result;
+          try {
+            result = JSON.parse(xhr.responseText);
+          } catch (_err) {
+            result = { code: xhr.status, msg: xhr.statusText };
+          }
+          if (xhr.status >= 200 && xhr.status < 300) {
+            resolve(result);
+          } else {
+            reject(new Error((result && result.msg) || `Upload failed (${xhr.status})`));
+          }
+        });
+        xhr.addEventListener("error", () => reject(new Error("Upload failed")));
+        xhr.addEventListener("abort", () => reject(new Error("Upload cancelled")));
+        const form = new FormData();
+        form.append("file", file, file.name);
+        xhr.send(form);
       });
-      return response.json();
     },
 
     /** Create a file ("file") or a folder ("folder"). */

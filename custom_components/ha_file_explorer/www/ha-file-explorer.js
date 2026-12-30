@@ -219,6 +219,8 @@ class HaFileExplorerPanel extends HTMLElement {
     this._editor = { path: "", name: "", value: "", dirty: false };
     this._dialog = null;
     this._preview = null;
+    // Live upload state; while it is set the panel is modal — nothing else runs.
+    this._upload = null;
     // Drop targets collect here; nothing is written until the queue is confirmed.
     this._queue = [];
     this._menu = false;
@@ -363,6 +365,7 @@ class HaFileExplorerPanel extends HTMLElement {
         <div class="fe-boot" id="boot"><span class="fe-spin" aria-hidden="true"></span><span class="fe-boot-text">${esc(this._t("loading"))}</span></div>
         <div class="fe-menu-layer" id="menu-layer" data-action="close-menu"></div>
         <div class="fe-dialog-layer" id="dialog-layer"></div>
+        <div class="fe-upload-layer" id="upload-layer"></div>
         <div class="fe-toast-container" id="toast-root"></div>
         <div class="fe-progress" id="loading" hidden></div>
       </div>
@@ -460,7 +463,13 @@ class HaFileExplorerPanel extends HTMLElement {
   _canDrop() {
     // Adding to the upload queue while it is open is the expected behaviour.
     const queueOpen = Boolean(this._dialog && this._dialog.queue);
-    return this._ready && this._view !== "editor" && !this._preview && (!this._dialog || queueOpen);
+    return (
+      this._ready &&
+      this._view !== "editor" &&
+      !this._preview &&
+      !this._upload &&
+      (!this._dialog || queueOpen)
+    );
   }
 
   _showDropHint(on) {
@@ -589,25 +598,198 @@ class HaFileExplorerPanel extends HTMLElement {
     const rows = this._queue.length;
     this._queue = [];
     if (!tasks.length) return;
-    let success = 0;
-    this._setLoading(true);
-    for (const task of tasks) {
-      try {
-        const result = await this._api.upload(joinPath(splitPath(this._path), task.relative), task.file);
-        if (result && result.code === 0) success += 1;
-      } catch (_err) {
-        /* keep going, report the failed count at the end */
-      }
-      this._setLoadingText(this._t("queueProgress", success, tasks.length));
-    }
-    this._setLoading(false);
+    const result = await this._runUploads(tasks, this._path);
     this._toast(
-      this._t("uploadSuccess", tasks.length, success),
-      success === tasks.length ? "info" : "error"
+      this._t("uploadSuccess", result.total, result.done),
+      result.done === result.total ? "info" : "error"
     );
     // eslint-disable-next-line no-console
     if (rows && tasks.length) console.info("[file-explorer] queue finished", { rows, files: tasks.length });
     await this._load();
+  }
+
+  /**
+   * Send every task in order, with the progress dialog on screen.
+   *
+   * The dialog is modal and has no dismiss: nothing else in the panel may be
+   * touched until the last file lands, so a stray click cannot navigate away
+   * and leave half a folder behind. Progress is counted in files (that is the
+   * "37 / 123" the user reads); bytes only drive the speed and the ETA.
+   */
+  async _runUploads(tasks, target) {
+    const total = tasks.length;
+    const progress = {
+      target,
+      total,
+      totalBytes: tasks.reduce((sum, task) => sum + (task.file ? task.file.size : 0), 0),
+      index: 0,
+      done: 0,
+      failed: 0,
+      doneBytes: 0,
+      loaded: 0,
+      size: 0,
+      name: "",
+      samples: [{ at: Date.now(), bytes: 0 }],
+      speed: 0,
+      paintedAt: 0,
+    };
+    this._upload = progress;
+    this._paintUpload();
+    for (let i = 0; i < tasks.length; i += 1) {
+      const task = tasks[i];
+      progress.index = i;
+      progress.name = task.relative;
+      progress.size = task.file ? task.file.size : 0;
+      progress.loaded = 0;
+      this._paintUpload();
+      try {
+        const result = await this._api.upload(
+          joinPath(splitPath(target), task.relative),
+          task.file,
+          (loaded) => this._onUploadBytes(progress, loaded)
+        );
+        if (result && result.code === 0) progress.done += 1;
+        else progress.failed += 1;
+      } catch (_err) {
+        /* keep going, report the failed count at the end */
+      }
+      progress.doneBytes += progress.size;
+      progress.loaded = progress.size;
+      this._paintUpload();
+    }
+    this._upload = null;
+    this._paintUpload();
+    return { total, done: progress.done, failed: progress.failed };
+  }
+
+  /** Byte callback from one file: advance the speed window and repaint. */
+  _onUploadBytes(progress, loaded) {
+    if (this._upload !== progress) return;
+    progress.loaded = loaded;
+    const bytes = progress.doneBytes + loaded;
+    const now = Date.now();
+    progress.samples.push({ at: now, bytes });
+    // A 4 second window smooths out the start/stop of small files.
+    while (progress.samples.length > 2 && now - progress.samples[0].at > 4000) {
+      progress.samples.shift();
+    }
+    const first = progress.samples[0];
+    const span = (now - first.at) / 1000;
+    if (span > 0.25) progress.speed = (bytes - first.bytes) / span;
+    // On a fast LAN `progress` fires far more often than the eye can follow.
+    if (now - progress.paintedAt >= 80) {
+      progress.paintedAt = now;
+      this._paintUpload();
+    }
+  }
+
+  _uploadMarkup(progress) {
+    const single = progress.total <= 1;
+    return `
+      <div class="fe-backdrop">
+        <div class="fe-dialog fe-upload${single ? " single" : ""}" role="dialog" aria-modal="true">
+          <h3>${esc(this._t("uploading"))}<small>${esc(this._t("uploadTarget"))} ${esc(
+            progress.target || this._t("haRoot")
+          )}</small></h3>
+          <div class="fe-dialog-body">
+            ${
+              single
+                ? ""
+                : `<div class="fe-upload-count"><span class="fe-upload-now">1</span><span class="fe-upload-of">${esc(
+                    this._t("uploadOfFiles", progress.total)
+                  )}</span><span class="fe-upload-pct">0%</span></div>
+            <div class="fe-upload-bar"><i></i></div>`
+            }
+            <div class="fe-upload-current">
+              <div class="fe-upload-file"><span class="fe-upload-name"></span><span class="fe-upload-bytes"></span></div>
+              <div class="fe-upload-bar small"><i></i></div>
+            </div>
+            <div class="fe-upload-stat">
+              <span class="fe-upload-done"></span>
+              <span class="fe-upload-sep">·</span>
+              <span class="fe-upload-failed"></span>
+              <span class="fe-upload-eta"></span>
+              <span class="fe-upload-speed"></span>
+            </div>
+          </div>
+        </div>
+      </div>`;
+  }
+
+  /** Draw or refresh the modal. Called often, so the skeleton is built once. */
+  _paintUpload() {
+    const layer = this.shadowRoot.querySelector("#upload-layer");
+    if (!layer) return;
+    const progress = this._upload;
+    if (!progress) {
+      layer.classList.remove("show");
+      layer.innerHTML = "";
+      return;
+    }
+    if (!layer.classList.contains("show")) {
+      layer.innerHTML = this._uploadMarkup(progress);
+      layer.classList.add("show");
+    }
+    const q = (selector) => layer.querySelector(selector);
+    const total = progress.total;
+    const single = total <= 1;
+    const index = Math.min(progress.index + 1, total);
+    const fraction = progress.size ? Math.min(progress.loaded / progress.size, 1) : 0;
+    // Files finished plus the share of the one in flight, so the bar moves
+    // as a big file lands instead of jumping only between files.
+    const overall = total ? Math.min((progress.index + fraction) / total, 1) : 0;
+    const percent = Math.round((single ? fraction : overall) * 100);
+    if (!single) {
+      const now = q(".fe-upload-now");
+      if (now) now.textContent = String(index);
+      const pct = q(".fe-upload-pct");
+      if (pct) pct.textContent = `${percent}%`;
+      const bar = q(".fe-upload-bar > i");
+      if (bar) bar.style.width = `${overall * 100}%`;
+    }
+    const nameEl = q(".fe-upload-name");
+    if (nameEl) {
+      const cut = progress.name.lastIndexOf("/") + 1;
+      const dir = progress.name.slice(0, cut);
+      const base = progress.name.slice(cut);
+      nameEl.innerHTML = `${dir ? `<em>${esc(dir)}</em>` : ""}${esc(base)}`;
+    }
+    const bytesEl = q(".fe-upload-bytes");
+    if (bytesEl) {
+      bytesEl.textContent = `${formatSize(progress.loaded)} / ${formatSize(progress.size)}`;
+    }
+    const fileBar = q(".fe-upload-bar.small > i");
+    if (fileBar) fileBar.style.width = `${fraction * 100}%`;
+    const doneEl = q(".fe-upload-done");
+    if (doneEl) doneEl.textContent = this._t("uploadDone", progress.done);
+    const failedEl = q(".fe-upload-failed");
+    if (failedEl) {
+      failedEl.textContent = this._t("uploadFailed", progress.failed);
+      failedEl.classList.toggle("bad", progress.failed > 0);
+    }
+    const remaining = progress.totalBytes - progress.doneBytes - progress.loaded;
+    const etaEl = q(".fe-upload-eta");
+    if (etaEl) {
+      etaEl.textContent =
+        progress.speed > 1024 && remaining > 0
+          ? `· ${this._t("uploadRemaining", this._timeText(remaining / progress.speed))}`
+          : "";
+      etaEl.style.display = etaEl.textContent ? "" : "none";
+    }
+    const speedEl = q(".fe-upload-speed");
+    if (speedEl) {
+      speedEl.textContent =
+        progress.speed > 1024 ? this._t("uploadSpeed", formatSize(progress.speed)) : "";
+    }
+  }
+
+  /** "41 seconds" / "2 minutes 10 seconds" / "1 hour 5 minutes", localized. */
+  _timeText(seconds) {
+    const whole = Math.max(1, Math.round(seconds));
+    if (whole < 60) return this._t("timeSeconds", whole);
+    const minutes = Math.floor(whole / 60);
+    if (minutes < 60) return this._t("timeMinutes", minutes, whole % 60);
+    return this._t("timeHours", Math.floor(minutes / 60), minutes % 60);
   }
 
   /* ---------- rendering ---------- */
@@ -2431,6 +2613,12 @@ class HaFileExplorerPanel extends HTMLElement {
   }
 
   _onKeyDown(event) {
+    // Uploading is modal and cannot be paused: swallow every shortcut so it
+    // cannot navigate away or save over a half-written file.
+    if (this._upload) {
+      event.preventDefault();
+      return;
+    }
     if ((event.ctrlKey || event.metaKey) && (event.key || "").toLowerCase() === "s") {
       if (this._view === "editor") {
         event.preventDefault();
@@ -2684,26 +2872,14 @@ class HaFileExplorerPanel extends HTMLElement {
           this._toast(this._t("noFiles"), "error");
           return false;
         }
-        let success = 0;
-        this._setLoading(true);
-        for (const file of files) {
-          const relative = directory
-            ? file.webkitRelativePath || file.name
-            : file.name;
-          try {
-            const result = await this._api.upload(
-              joinPath(splitPath(this._path), relative),
-              file
-            );
-            if (result && result.code === 0) success += 1;
-          } catch (_err) {
-            /* keep going, report the failed count at the end */
-          }
-        }
-        this._setLoading(false);
+        const tasks = Array.from(files).map((file) => ({
+          relative: directory ? file.webkitRelativePath || file.name : file.name,
+          file,
+        }));
+        const result = await this._runUploads(tasks, this._path);
         this._toast(
-          this._t("uploadSuccess", files.length, success),
-          success === files.length ? "info" : "error"
+          this._t("uploadSuccess", result.total, result.done),
+          result.done === result.total ? "info" : "error"
         );
         await this._load();
         return true;

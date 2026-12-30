@@ -535,6 +535,50 @@ textarea.fe-code::selection { color: transparent; background: color-mix(in srgb,
 .fe-info-value { text-align: right; word-break: break-all; }
 .fe-info-item a { color: var(--fe-accent); word-break: break-all; }
 
+/* -------------------------------------------------------- upload progress */
+/* Sits above the dialog layer and below the toasts: while a folder uploads
+   nothing else may be reached, so the backdrop eats every click. */
+.fe-upload-layer { position: absolute; inset: 0; z-index: 35; display: none; }
+.fe-upload-layer.show { display: block; }
+.fe-upload h3 small {
+  display: block; margin-top: 4px;
+  font-size: var(--fe-font-xs); font-weight: 400; color: var(--fe-sub);
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.fe-upload .fe-dialog-body { padding: 18px 20px 20px; }
+.fe-upload-count { display: flex; align-items: baseline; gap: 7px; margin-bottom: 10px; }
+.fe-upload-now { font-size: 26px; font-weight: 600; line-height: 1; }
+.fe-upload-of { font-size: var(--fe-font-s); color: var(--fe-sub); }
+.fe-upload-pct {
+  margin-left: auto; font-size: var(--fe-font-s); color: var(--fe-sub);
+  font-variant-numeric: tabular-nums;
+}
+.fe-upload-bar { height: 6px; border-radius: 3px; background: var(--fe-line); overflow: hidden; }
+.fe-upload-bar > i {
+  display: block; height: 100%; width: 0; border-radius: 3px;
+  background: var(--fe-accent); transition: width .12s linear;
+}
+.fe-upload-bar.small { height: 4px; margin-top: 8px; }
+.fe-upload-bar.small > i {
+  border-radius: 2px; background: color-mix(in srgb, var(--fe-accent) 70%, var(--fe-surface));
+}
+.fe-upload-current { margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--fe-line); }
+.fe-upload.single .fe-upload-current { margin-top: 0; padding-top: 0; border-top: 0; }
+.fe-upload-file { display: flex; align-items: center; gap: 8px; font-size: var(--fe-font-s); }
+.fe-upload-name { flex: 1 1 auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fe-upload-name em { font-style: normal; color: var(--fe-sub); }
+.fe-upload-bytes {
+  flex: none; color: var(--fe-sub); font-variant-numeric: tabular-nums;
+}
+.fe-upload-stat {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  margin-top: 16px; font-size: var(--fe-font-xs); color: var(--fe-sub);
+  font-variant-numeric: tabular-nums;
+}
+.fe-upload-stat .fe-upload-sep { opacity: .5; }
+.fe-upload-stat .bad { color: var(--fe-danger); }
+.fe-upload-speed { margin-left: auto; }
+
 .fe-toast-container {
   position: absolute; right: 24px; bottom: 24px;
   display: flex; flex-direction: column; gap: 8px;
